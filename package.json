@@ -1,6 +1,6 @@
 {
-  "homepage": "https://mapadelapolicia.com/",
-  "name": "mapadelapolicia",
+  "homepage": "https://mapadelapolicia-mdp.com/",
+  "name": "mapadelapolicia-mdp",
   "private": true,
   "version": "0.0.1",
   "type": "module",
@@ -37,7 +37,7 @@
     "eslint-plugin-react": "^7.34.1",
     "eslint-plugin-react-hooks": "^4.6.0",
     "eslint-plugin-react-refresh": "^0.4.6",
-    "gh-pages": "^6.1.1",
+    "gh-pages": "^6.3.0",
     "prettier": "^3.2.5",
     "typescript": "^5.5.4",
     "typescript-plugin-css-modules": "^5.0.2",
