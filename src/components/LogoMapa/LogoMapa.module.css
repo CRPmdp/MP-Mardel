@@ -20,7 +20,7 @@
 }
 
 .isotipo {
-  height: 2.5rem;
+  height: 2.5 rem;
   flex-shrink: 0; /* 🚀 Clave: impide que el logo se deforme si se achica la pantalla */
 }
 
@@ -52,7 +52,7 @@
   }
 
   .isotipo {
-    height: 4rem;
+    height: 10rem;
   }
 
   .LogoTitulo {

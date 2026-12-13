@@ -1,38 +1,89 @@
+/* ============================================================
+   FUENTES
+   ============================================================ */
+@font-face {
+  font-family: "CYN Modulator";
+  src: url("/fonts/CYNModulator-DemiBold.woff2") format("woff2"),
+       url("/fonts/CYNModulator-DemiBold.woff")  format("woff");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "CYN Modulator";
+  src: url("/fonts/CYNModulator-Book.woff2") format("woff2"),
+       url("/fonts/CYNModulator-Book.woff")  format("woff");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Disket Mono";
+  src: url("/fonts/DisketMono-Regular.woff2") format("woff2"),
+       url("/fonts/DisketMono-Regular.woff")  format("woff");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* ============================================================
+   BASE
+   ============================================================ */
 body {
   margin: 0;
   padding: 0;
-  font-family: "Ronnia Thin Condensed", sans-serif;
+  background-color: var(--fondo-menu-herramientas);
+  color: var(--nombre-iconos-herramientas);
+  font-family: var(--font-cuerpo);
+  font-weight: 400;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
 }
 
-@font-face {
-  font-family: "Ronnia Heavy";
-  src: url("/fonts/RonniaHeavy.otf") format("opentype");
-}
-
-@font-face {
-  font-family: "Ronnia Bold Condensed";
-  src: url("/fonts/RonniaCondBold.otf") format("woff");
-}
-
-@font-face {
-  font-family: "Ronnia Thin Condensed";
-  src: url("/fonts/RonniaCondLight.otf") format("woff2");
-}
-
+/* ============================================================
+   TIPOGRAFÍA POR ETIQUETA
+   ============================================================ */
 h1 {
-  font-family: "Ronnia Heavy", sans-serif;
+  font-family: var(--font-titulo);
+  font-weight: 600;
+  margin: 0 0 0.5em 0;
+  line-height: 1.1;
 }
 
 h2 {
-  font-family: "Ronnia Bold Condensed", sans-serif;
+  font-family: var(--font-subtitulo);
+  font-weight: 400;
+  margin: 0 0 0.5em 0;
+  line-height: 1.2;
+}
+
+h3 {
+  font-family: var(--font-subtitulo);
+  font-weight: 400;
+  margin: 0 0 0.5em 0;
+  line-height: 1.25;
 }
 
 h4 {
-  font-family: "Ronnia Thin Condensed";
+  font-family: var(--font-subtitulo);
+  font-weight: 400;
+  margin: 0 0 0.5em 0;
+  line-height: 1.3;
 }
 
 p {
-  font-family: "Ronnia Bold Condensed", sans-serif;
+  font-family: var(--font-cuerpo);
+  font-weight: 400;
+  line-height: 1.6;
+  margin: 0 0 1em 0;
+}
+
+code, pre, kbd, samp {
+  font-family: var(--font-cuerpo);
+  font-weight: 400;
+  letter-spacing: -0.01em;
 }
 
 main {
@@ -40,69 +91,116 @@ main {
   color: var(--main-font);
 }
 
-/* Eliminar los estilos por defecto de ul */
 ul {
   list-style: none;
   margin: 0;
   padding: 0;
 }
 
-/* Eliminar los estilos por defecto de li */
 li {
   margin: 0;
   padding: 0;
 }
 
-/* Eliminar los estilos por defecto de a (enlaces) */
 a {
   text-decoration: none;
-  /* Elimina la subrayado de los enlaces */
   color: inherit;
-  /* Heredar el color del texto por defecto */
 }
 
-
+/* ============================================================
+   VARIABLES GLOBALES
+   ============================================================ */
 html {
-  --mapa-verde-claro: #2cb54d;
-  --mapa-verde-oscuro: #2a8842;
+  /* ---------- Paleta base Mapa ---------- */
   --mapa-verde-fluo: #b9ff39;
-  
-  --mapa-violeta: #7b4baf;
-  --mapa-naranja: #d94d2c;
-  --mapa-mandarina: #db8821;
-  --mapa-oscuro: #231c26;
-  --mapa-negro: #131313;
-  --mapa-blanco: #f8f8f8;
-  --mapa-gris: #232128;
+  --mapa-violeta:    #7b4baf;
+  --mapa-naranja:    #d94d2c;
+  --mapa-mandarina:  #db8821;
+  --mapa-oscuro:     #231c26;
+  --mapa-negro:      #131313;
+  --mapa-blanco:     #f8f8f8;
+  --mapa-gris:       #232128;
   --mapa-gris-claro: #504f51;
-  --mapa-rosa: rgb(230, 115, 234);
+  --mapa-rosa:       #FF00FF;
 
-  /* Colores identitarios MAPA */
-  --main-identidad: #2cb54d;
-  --mardel-identidad: rgb(230, 115, 234);
+  /* ---------- Fuentes ---------- */
+  --font-titulo:    "CYN Modulator", sans-serif;
+  --font-subtitulo: "CYN Modulator", sans-serif;
+  --font-cuerpo:    "Disket Mono", monospace;
+  --font-mono:      var(--font-cuerpo); /* alias semántico */
 
-  /* Colores main (no se donde afectan aun) */
-  --main-fondo: #232128;
-  --main-font: white;
-  
-  /* Colores marcas Mapa */
-  --alerta-gatillo: #D90429;
-  --alerta-comisarias: #1F51FF;
-  --alerta-reportes: #f5f50d;
-  --alerta-seleccion: #db8821;
-  
-  /* Colores datos seleccion*/
+  /* ---------- Colores de fuente ---------- */
+  --font-color-titulo:    #F8F8FA;
+  --font-color-subtitulo: #FF00FF;
+  --font-color-cuerpo:    #F8F8FA;
+  --main-font:            #F8F8FA;
+
+  /* ---------- Main ---------- */
+  --main-fondo:     #030503;
+  --main-identidad: #2cb54d; /* verde apagado (uso interno) */
+  --mardel-identidad: #FF00FF;
+
+  /* ============================================================
+     SISTEMA CYBER — verde rector
+     ============================================================ */
+  /* Color rector (ya existía) */
+  --ficha-cyber: #00FF2A;
+
+  /* Verdes estáticos del sistema (armonizan con #00FF2A) */
+  --cyber-claro:    #7dffb0; /* texto secundario y títulos sobre fondo oscuro */
+  --cyber-tenue:    #5ec97a; /* metadatos / fechas / indicadores apagados */
+  --cyber-oscuro:   #021a0f; /* texto e íconos sobre fondo verde puro */
+  --cyber-medio:    #00a63c; /* extremo oscuro para gradientes verdes */
+  --cyber-disabled: #2a3a33; /* bordes / botones deshabilitados */
+
+  /* Superficies oscuras del sistema cyber */
+  --cyber-bg:      #050807;
+  --cyber-panel:   #0a0f0d;
+  --cyber-panel-2: #0e1612;
+  --cyber-muted:   #7c948a;
+
+  /* Derivados dinámicos del verde rector (siguen a --ficha-cyber) */
+  --cyber-glow:   color-mix(in srgb, var(--ficha-cyber) 45%, transparent);
+  --cyber-soft:   color-mix(in srgb, var(--ficha-cyber) 12%, transparent);
+  --cyber-border: color-mix(in srgb, var(--ficha-cyber) 38%, transparent);
+  --cyber-grid:   color-mix(in srgb, var(--ficha-cyber) 5%,  transparent);
+
+  /* ============================================================
+     SISTEMA MAGENTA — magenta rector
+     ============================================================ */
+  --magenta-claro:   #ff66ff;
+  --magenta-bg:      #12001a;
+  --magenta-panel:   #1a0022;
+
+  --magenta-glow:    color-mix(in srgb, var(--mardel-identidad) 50%, transparent);
+  --magenta-soft:    color-mix(in srgb, var(--mardel-identidad) 12%, transparent);
+  --magenta-border:  color-mix(in srgb, var(--mardel-identidad) 45%, transparent);
+  --magenta-grid:    color-mix(in srgb, var(--mardel-identidad) 5%,  transparent);
+
+  /* ============================================================
+     SISTEMA AMARILLO — acento de acción
+     ============================================================ */
+  --amarillo-glow: color-mix(in srgb, var(--alerta-reportes) 55%, transparent);
+  --amarillo-soft: color-mix(in srgb, var(--alerta-reportes) 15%, transparent);
+
+  /* ---------- Colores marcas Mapa ---------- */
+  --alerta-gatillo:     #FF3B30;
+  --alerta-comisarias:  #00FFFF;
+  --alerta-reportes:    #FFFF00;
+  --alerta-seleccion:   #FF00FF;
+
+  /* ---------- Colores datos ---------- */
   --info-bloque: red;
 
-  /* Colores barra lateral */
-  --fondo-barra-lateral: #131313;
-  --iconos-barra-lateral:   rgb(230, 115, 234);
-  --active-barra-lateral: white;
+  /* ---------- Barra lateral ---------- */
+  --fondo-barra-lateral:  #131313;
+  --iconos-barra-lateral: #FF00FF;
+  --active-barra-lateral: #ffffff;
 
-  /* Colores menu herramientas */
-  --fondo-menu-herramientas:  #131313;
-  --fondo-iconos-herramientas:  #D90429;
-  --fondo-seleccion-iconos-herramientas:  #b9ff39;
-  --color-iconos-herramientas:  #131313;
-  --nombre-iconos-herramientas:  #b9ff39;
+  /* ---------- Menú herramientas ---------- */
+  --fondo-menu-herramientas:            #030503;
+  --fondo-iconos-herramientas:          #FF00FF;
+  --fondo-seleccion-iconos-herramientas:#FFFF00;
+  --color-iconos-herramientas:          #030503;
+  --nombre-iconos-herramientas:         #FFFF00;
 }

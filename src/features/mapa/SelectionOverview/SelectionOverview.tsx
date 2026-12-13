@@ -29,6 +29,7 @@ type SelectionOverviewData = {
   caseId?: string;
   grade?: string;
   authority?: string;
+  authorityTitle?: string; // ← NUEVO: título de la sección superior
   level?: string;
 };
 
@@ -36,13 +37,13 @@ const getSelectionOverviewDataForCase =
   (cargos: Cargo[]) =>
   (caso: Caso | null): SelectionOverviewData => {
     const title = caso?.properties.Nombre ?? "Elegí una dependencia o un caso";
-    
+
     if (caso !== null) {
       if (casoIsCasoDependencia(caso)) {
         const oficialAsociado = cargos.find((cargo) => {
           return cargo.C_Dependencia === caso.properties.Nombre;
         });
-        
+
         return {
           title,
           caseId: caso.properties.Contador,
@@ -50,8 +51,9 @@ const getSelectionOverviewDataForCase =
           address: caso.properties.Dirección,
           phone: caso.properties.Teléfono,
           grade: oficialAsociado?.C_GRADO,
-          // Condicional de seguridad por si la comisaría no tiene oficial asignado
-          authority: oficialAsociado?.C_Efectivo_AyN ?? "Comisario no cargado",
+          // Si querés, podés agregar acá:
+          authorityTitle: "Comisario:",
+          authority: oficialAsociado?.C_Efectivo_AyN ?? "No cargado",
         };
       } else if (casoIsCasoGatillo(caso)) {
         return {
@@ -60,6 +62,7 @@ const getSelectionOverviewDataForCase =
           caseId: caso.properties.Contador,
           circs: caso.properties.cronica,
           authority: caso.properties.policia_involucrado,
+          authorityTitle: "Efectivo(s) denunciado(s):", // ← NUEVO
         };
       } else if (casoIsCasoReportes(caso)) {
         return {
@@ -68,10 +71,11 @@ const getSelectionOverviewDataForCase =
           circs: caso.properties.cronica,
           caseId: caso.properties.Contador,
           authority: caso.properties.policia_involucrado,
+          authorityTitle: "Efectivo(s) denunciado(s):", // ← NUEVO
         };
       }
     }
-    
+
     return { title };
   };
 
@@ -95,32 +99,23 @@ const SelectionOverview = ({ caso, onClose }: Props) => {
     caseId,
     grade,
     authority,
+    authorityTitle, // ← NUEVO
     level,
   } = selectionOverviewData;
 
-  // Evaluamos el tipo de caso para inyectar la clase de color correspondiente
   let colorClass = "";
   if (casoIsCasoDependencia(caso)) colorClass = styles.esComisaria ?? "";
   if (casoIsCasoGatillo(caso)) colorClass = styles.esGatillo ?? "";
   if (casoIsCasoReportes(caso)) colorClass = styles.esReporte ?? "";
 
-  console.log("%c🔍 DIAGNÓSTICO OVERVIEW", "color: #00ffcc; font-weight: bold; font-size: 12px;");
-  console.log("1. Datos crudos del caso cliqueado:", caso?.properties);
-  console.log("2. Evaluaciones lógicas de las funciones:");
-  console.log("   - ¿Es Dependencia/Comisaría?:", casoIsCasoDependencia(caso));
-  console.log("   - ¿Es Gatillo Fácil?:", casoIsCasoGatillo(caso));
-  console.log("   - ¿Es Reporte?:", casoIsCasoReportes(caso));
-  console.log("3. Mapeo de CSS Modules (Si da 'undefined', hay un error de tipeo en el CSS):");
-  console.log("   - Objeto styles completo:", styles);
-  console.log("   - Valor de styles.esComisaria:", styles.esComisaria);
-  console.log("4. Clase final que se va a aplicar al HTML:", colorClass);
-  console.log("%c-----------------------", "color: #00ffcc;");
-  
   return (
     <section className={`${styles.SelectionOverview} ${colorClass}`}>
-      {/* Sección Superior: Información de la Autoridad */}
+      {/* Sección Superior: Autoridad / Responsables */}
       {(grade || authority) && (
         <section className={styles.autoridadData}>
+          {authorityTitle && (
+            <h4 className={styles.authorityTitle}>{authorityTitle}</h4>
+          )}
           {grade && <h3 className={styles.grade}>{grade}</h3>}
           {authority && (
             <LinesEllipsis
@@ -142,9 +137,9 @@ const SelectionOverview = ({ caso, onClose }: Props) => {
         <button type="button" className={styles.closeButton} onClick={onClose}>
           <IoIosCloseCircleOutline size={20} />
         </button>
-        
+
         {level && <h3>{level}</h3>}
-        
+
         {title && (
           <LinesEllipsis
             text={title}
@@ -157,12 +152,12 @@ const SelectionOverview = ({ caso, onClose }: Props) => {
             title={title}
           />
         )}
-        
+
         {date && <p className={styles.date}>{date}</p>}
         {address && <p className={styles.address}>{address}</p>}
         {phone && <p className={styles.phone}>{phone}</p>}
         {age && <p className={styles.age}>{age}</p>}
-        
+
         {circs && (
           <LinesEllipsis
             text={circs}
@@ -174,7 +169,7 @@ const SelectionOverview = ({ caso, onClose }: Props) => {
             className={styles.circs}
           />
         )}
-        
+
         {caseId && (
           <Link className={styles.moreButton} to={`/ficha/${caseId}`}>
             <span>Ver +</span>

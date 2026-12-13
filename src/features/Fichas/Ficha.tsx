@@ -1,40 +1,37 @@
 import { useParams } from "react-router-dom";
 import { useContext } from "react";
 
-import type { CasoDependencia, DataDeCasos } from "../../../models/casos";
+import type { CasoDependencia, DataDeCasos } from "../../models/casos";
 import {
   casoIsCasoDependencia,
   casoIsCasoGatillo,
   casoIsCasoReportes,
-} from "../../../models/casos";
-import type { Cargo } from "../../../models/cargos";
+} from "../../models/casos";
+import type { Cargo } from "../../models/cargos";
 import {
   CargosContext,
   CasosDependenciaContext,
   CasosGatilloContext,
   CasosReportesContext,
-} from "../../../routes/Root";
+} from "../../routes/Root";
 
 import styles from "./Ficha.module.css";
 
 type TipoDeCaso = "dependencias" | "gatillo" | "reportes";
 
-// Determinar el tipo de caso según el primer carácter del parámetro de la URL `Contador`
-const getTipoDeCasoByContadorParam = (contador: string) => {
-  if (contador[0] === "d") {
-    return "dependencias";
-  } else if (contador[0] === "g") {
-    return "gatillo";
-  } else if (contador[0] === "r") {
-    return "reportes";
-  } else {
-    return "no encontrado";
-  }
+const getTipoDeCasoByContadorParam = (
+  contador: string,
+): TipoDeCaso | "no encontrado" => {
+  if (contador.startsWith("mdp-d-")) return "dependencias";
+  if (contador.startsWith("mdp-g-")) return "gatillo";
+  if (contador.startsWith("mdp-r-")) return "reportes";
+  return "no encontrado";
 };
 
+
 const titleByTipoCaso: Record<TipoDeCaso, string> = {
-  gatillo: "Caso de gatillo fácil",
-  dependencias: "dependencia policial",
+  gatillo: "Muerte por violencia policial",
+  dependencias: "Dependencia policial",
   reportes: "Reporte de violencia policial",
 };
 
@@ -138,6 +135,18 @@ const Ficha = () => {
               <li className={styles.cronica}>
                 Crónica: {caso.properties.cronica}
               </li>
+              {caso.properties.link && (
+                <li>
+                  <a
+                    className={styles.linkCronica}
+                    href={caso.properties.link}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    [Ver crónica en medios]
+                  </a>
+                </li>
+              )}
             </>
           )}
           {casoIsCasoReportes(caso) && (
@@ -158,25 +167,37 @@ const Ficha = () => {
       {thereIsPoliceData && (
         <div className={styles.policeData}>
           {casoIsCasoGatillo(caso) && (
-            <>
-              <li className={styles.number}>
-                Fuerza: {caso.properties.fuerza_involucrada}
-              </li>
-              <li className={styles.number}>
-                Imputados: {caso.properties.policia_involucrado}
-              </li>
-            </>
-          )}
+                <dl className={styles.policeList}>
+                  <div className={styles.policeItem}>
+                    <dt className={styles.policeLabel}>Fuerza</dt>
+                    <dd className={styles.policeValue}>
+                      {caso.properties.fuerza_involucrada}
+                    </dd>
+                  </div>
+                  <div className={styles.policeItem}>
+                    <dt className={styles.policeLabel}>Imputados</dt>
+                    <dd className={styles.policeValue}>
+                      {caso.properties.policia_involucrado}
+                    </dd>
+                  </div>
+                </dl>
+              )}
           {casoIsCasoReportes(caso) && (
-            <>
-              <li className={styles.number}>
-                Fuerza: {caso.properties.fuerza_involucrada}
-              </li>
-              <li className={styles.number}>
-                Imputados: {caso.properties.policia_involucrado}
-              </li>
-            </>
-          )}
+                <dl className={styles.policeList}>
+                  <div className={styles.policeItem}>
+                    <dt className={styles.policeLabel}>Fuerza</dt>
+                    <dd className={styles.policeValue}>
+                      {caso.properties.fuerza_involucrada}
+                    </dd>
+                  </div>
+                  <div className={styles.policeItem}>
+                    <dt className={styles.policeLabel}>Imputados</dt>
+                    <dd className={styles.policeValue}>
+                      {caso.properties.policia_involucrado}
+                    </dd>
+                  </div>
+                </dl>
+              )}
           {casoIsCasoDependencia(caso) && dependenciaOfficerData && (
             <>
               <li className={styles.number}>

@@ -22,12 +22,11 @@ import App from "./App";
 // Bloque Denuncias
 import DenunciaForm from "./features/denuncias/DenunciaForm/DenunciaForm";
 import Denuncias from "./features/denuncias/Denuncias";
+import Terminos from "./features/denuncias/Terminos/Terminos";
 
 // Bloque Reportes
 import Reportes from "./features/reportes/Reportes";
-import CuartoReporte from "./features/reportes/CuartoReporte";
-import QuintoReporte from "./features/reportes/QuintoReporte";
-import SextoReporte from "./features/reportes/SextoReporte";
+import ReporteCero from "./features/reportes/ReporteCero";
 
 // Bloque Investigaciones
 import Investigaciones from "./features/investigaciones/Investigaciones";
@@ -45,7 +44,7 @@ import Organizate from "./features/recursero/Recursos/Organizate";
 import Nosotrxs from "./components/Nosotrxs/Nosotrxs";
 import Menu from "./components/Menu/Menu";
 import GatilloFacil from "./features/gatilloFacil/GatilloFacil";
-import Ficha from "./features/gatilloFacil/Fichas/Ficha";
+import Ficha from "./features/Fichas/Ficha";
 
 // ==========================================
 // CONFIGURACIÓN DE ENRUTAMIENTO (HashRouter)
@@ -58,11 +57,18 @@ const router = createHashRouter([
       { path: "/", element: <App /> },
       { path: "/denuncias", element: <Denuncias /> },
       { path: "/form-denuncia", element: <DenunciaForm /> },
+      { path: "/terminos-y-condiciones", element: <Terminos /> },
       { path: "/recursos", element: <Recursos /> },
       { path: "/nosotrxs", element: <Nosotrxs /> },
       { path: "/menu", element: <Menu /> },
       { path: "/gatillo-facil", element: <GatilloFacil /> },
       { path: "/recursos/:dominio", element: <Recurso /> },
+
+      // 👇 RUTAS DE REPORTES — antes del comodín
+      { path: "/reportes", element: <Reportes /> },
+      { path: "/reporte-cero", element: <ReporteCero /> },
+
+      // 👇 comodín SIEMPRE al final
       { path: "/:enlaceVer", element: <FichaAutorxs /> },
       { path: "/ficha/:Contador", element: <Ficha /> },
     ],

@@ -1,260 +1,400 @@
+/* ============================================================
+   RECURSOS — Recursero.module.css
+   "Consola magenta + alerta amarilla"
+   Paleta local: #FF00FF (identidad) + #FFFF00 (acción)
+   ============================================================ */
+
+/* ============================================================
+   BASE (Mobile)
+   ============================================================ */
+
 .recursosContainer {
+  /* Paleta local */
+  --magenta:        #ff00ff;
+  --magenta-claro:  #ff66ff;
+  --magenta-glow:   rgba(255, 0, 255, 0.5);
+  --magenta-soft:   rgba(255, 0, 255, 0.12);
+  --magenta-border: rgba(255, 0, 255, 0.5);
+  --magenta-bg:     #12001a;
+  --magenta-panel:  #1a0022;
+  --magenta-grid:   rgba(255, 0, 255, 0.05);
+  --amarillo:       #ffff00;
+  --amarillo-glow:  rgba(255, 255, 0, 0.55);
+  --amarillo-soft:  rgba(255, 255, 0, 0.15);
+  --mono:           "JetBrains Mono", ui-monospace, "SF Mono", Menlo, monospace;
+
+  position: fixed;
+  inset: 0;
+  z-index: 3000;
+  display: flex;
   flex-direction: column;
   align-items: center;
   justify-content: center;
-  grid-template-columns: 1fr;
-  width: 100vw;
-  max-width: 98vw;
+  width: 98vw;
   height: 90vh;
-  max-height: 90vh;
   margin: auto;
   padding: 2vh 1vw;
-  gap: 2vh 0vw;
-  background-color: #9e5cdc;
-  position: fixed;
-  z-index: 3000;
+  gap: 2vh 0;
+  box-sizing: border-box;
+  color: var(--amarillo);
+
+  background:
+    /* grilla sutil magenta */
+    linear-gradient(var(--magenta-grid) 1px, transparent 1px) 0 0 / 100% 28px,
+    linear-gradient(90deg, var(--magenta-grid) 1px, transparent 1px) 0 0 / 28px 100%,
+    /* halo radial magenta */
+    radial-gradient(80% 60% at 50% 40%, var(--magenta-soft), transparent 70%),
+    var(--magenta-bg);
+
+  border: 1px solid var(--magenta-border);
+  clip-path: polygon(
+    0 16px, 16px 0,
+    calc(100% - 16px) 0, 100% 16px,
+    100% calc(100% - 16px), calc(100% - 16px) 100%,
+    16px 100%, 0 calc(100% - 16px)
+  );
+  box-shadow:
+    0 0 40px var(--magenta-glow),
+    inset 0 0 60px rgba(0, 0, 0, 0.4);
 }
 
+/* ----- Header del módulo ----- */
 .titleContainer {
+  position: relative;
   display: grid;
   grid-template-columns: 4fr 1fr;
   width: 95%;
-  margin: auto;
-  max-width: 100%;
   height: 35vh;
-  max-height: 60vh;
-  padding: 0;
-  border-radius: 14px;
-  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
-  background-color: #232128;
-  color: #9e5cdc;
+  margin: auto;
+  background: var(--magenta-panel);
+  border: 1px solid var(--magenta-border);
+  box-shadow:
+    0 0 24px var(--magenta-soft),
+    inset 0 0 40px rgba(0, 0, 0, 0.35);
+  clip-path: polygon(
+    0 12px, 12px 0,
+    calc(100% - 12px) 0, 100% 12px,
+    100% calc(100% - 12px), calc(100% - 12px) 100%,
+    12px 100%, 0 calc(100% - 12px)
+  );
+  overflow: hidden;
+}
+
+/* Scanline magenta en la parte superior */
+.titleContainer::before {
+  content: "";
+  position: absolute;
+  inset: 0 0 auto 0;
+  height: 2px;
+  background: linear-gradient(90deg, transparent, var(--magenta), transparent);
+  box-shadow: 0 0 12px var(--magenta);
+  animation: rec-scan 4.5s ease-in-out infinite;
+  opacity: 0.85;
+  pointer-events: none;
+}
+
+@keyframes rec-scan {
+  0%, 100% { transform: translateX(-25%); opacity: 0.4; }
+  50%      { transform: translateX(25%);  opacity: 1; }
 }
 
 .headerIcon {
+  align-self: center;
+  justify-self: center;
   padding: 3vh 8vw;
+  color: var(--amarillo);
+  filter: drop-shadow(0 0 10px var(--amarillo-glow));
 }
 
 .title {
   position: relative;
   bottom: 10px;
-  padding-left: 2vw;
-  font-size: 40px;
   margin: 0;
-  padding-top: 10vh;
-  padding-left: 5vh;
+  padding: 10vh 0 0 5vh;
+  font-family: var(--font-titulo);
+  font-weight: 600;
+  font-size: 40px;
+  color: var(--magenta);
+  text-shadow: 0 0 16px var(--magenta-glow);
 }
 
 .subTitle {
-  padding-left: 2vw;
-  color: white;
-  font-size: 18px;
   position: relative;
-  border-radius: 14px;
   margin: 0;
   padding-left: 5vh;
+  font-family: var(--font-subtitulo);
+  font-weight: 400;
+  font-size: 18px;
+  color: var(--amarillo);
+  text-shadow: 0 0 10px var(--amarillo-glow);
 }
 
+/* Botón "organizate" — acción amarilla */
 .organizate {
+  position: absolute;
+  top: 23vh;
+  right: 10vw;
   width: 25vw;
   height: 3vh;
-  border-radius: 14px;
-  background-color: #232128;
-  border: solid 1px #9e5cdc;
-  position: absolute;
-  right: 10vw;
-  top: 23vh;
-  box-shadow: 3px 3px 0 1px #9e5cdc;
   padding: 1vh 1vw;
+  font-family: var(--font-subtitulo);
+  font-weight: 400;
   text-align: center;
+  color: var(--amarillo);
+  background: transparent;
+  border: 1px solid var(--amarillo);
+  cursor: pointer;
+  clip-path: polygon(
+    8px 0, 100% 0,
+    100% calc(100% - 8px), calc(100% - 8px) 100%,
+    0 100%, 0 8px
+  );
+  box-shadow: 0 0 14px var(--amarillo-soft);
+  transition:
+    background 0.2s ease,
+    color 0.2s ease,
+    box-shadow 0.2s ease;
 }
 
+.organizate:hover {
+  background: var(--amarillo);
+  color: var(--magenta-bg);
+  box-shadow: 0 0 20px var(--amarillo-glow);
+}
+
+/* ----- Listado de recursos ----- */
 .recursos {
-  width: 94%;
-  margin: auto;
   display: grid;
   grid-template-columns: 1fr 1fr;
-  gap: 0.2vw;
+  gap: 0.6vh 0.6vw;
+  width: 94%;
+  margin: auto;
 }
 
 .recursoContainer {
   display: grid;
   grid-template-columns: 3fr 1fr;
   height: 10vh;
-  background-color: #9e5cdc;
-  border-radius: 14px;
-  border: solid 2px #232128;
-  border-color: #232128;
-  color: #b9ff39;
   margin: 0.6vh 1vw;
-  box-shadow: 5px 5px 0 3px #232128;
+  background: var(--magenta-panel);
+  border: 1px solid var(--magenta-border);
+  border-left: 3px solid var(--magenta);
+  color: var(--amarillo);
+  cursor: pointer;
+  clip-path: polygon(0 8px, 8px 0, 100% 0, 100% 100%, 0 100%);
+  transition:
+    background 0.2s ease,
+    border-color 0.2s ease,
+    box-shadow 0.2s ease;
 }
 
 .recursoContainer:hover {
-  background-color: #b9ff39;
-  color: #9e5cdc;
-  box-shadow: 0px 0px 0px;
+  background: color-mix(in srgb, var(--magenta) 18%, var(--magenta-panel));
+  border-color: var(--amarillo);
+  border-left-color: var(--amarillo);
+  box-shadow:
+    0 0 20px var(--amarillo-glow),
+    inset 0 0 20px var(--amarillo-soft);
 }
 
 .icon {
-  padding: 0vh 2vw;
   margin-top: 2vh;
+  padding: 0 2vw;
   text-align: right;
+  color: var(--amarillo);
+  filter: drop-shadow(0 0 6px var(--amarillo-glow));
 }
 
 .iconName {
-  color: black;
-  font-size: 1rem;
-  padding: 0vh 3vw;
-  margin: 0;
   align-self: center;
+  margin: 0;
+  padding: 0 3vw;
+  font-family: var(--font-cuerpo);
+  font-weight: 400;
+  font-size: 1rem;
+  color: var(--magenta-claro);
+  letter-spacing: 0.02em;
+  text-shadow: 0 0 8px var(--magenta-glow);
 }
 
+/* ============================================================
+   DESKTOP
+   ============================================================ */
+
 @media (min-width: 768px) {
-  .recursosContainer {
-    border: solid 6vh;
-    border-right: solid 17vw;
-    background-color: rgba(0, 0, 0, 0);
-    border-color: #9e5cdc;
-    position: fixed;
-    z-index: 1500;
-    top: 20vh;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    grid-template-columns: 1fr 1fr;
-    width: 50vw;
-    max-width: 90vw;
-    height: 35vh;
-    max-height: 100vh;
-    margin: auto;
-    padding: 2vh 1vw;
-    gap: 2vh 0vw;
-    left: 15vw;
-    /* From https://css.glass */
-    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
-    backdrop-filter: blur(11.2px);
+  .mapBlur {
+    position: absolute;
+    inset: 0;
+    z-index: 2000;
+    backdrop-filter: blur(10px);
     -webkit-backdrop-filter: blur(11.2px);
+    background-color: rgba(255, 0, 255, 0.08);
+    box-shadow:
+      0 4px 30px rgba(0, 0, 0, 0.1),
+      inset 0 0 80px rgba(255, 0, 255, 0.06);
   }
 
+  .recursosContainer {
+    inset: unset;
+    top: 20vh;
+    left: 15vw;
+    z-index: 2500;
+    width: 50vw;
+    height: 35vh;
+    padding: 2vh 1vw;
+    border: 6vh solid var(--magenta);
+    border-right-width: 17vw;
+    background: transparent;
+    backdrop-filter: blur(11.2px);
+    -webkit-backdrop-filter: blur(11.2px);
+    clip-path: none;
+    box-shadow:
+      0 0 40px var(--magenta-glow),
+      0 4px 30px rgba(0, 0, 0, 0.3);
+  }
+
+  /* Panel de identidad en magenta puro */
   .titleContainer {
     position: absolute;
     left: -10px;
     width: 30vw;
-    padding-top: 3vh;
     height: 40vh;
-    max-height: 60vh;
-    border-radius: 0px;
-    box-shadow: 0 4px 30px rgba(0, 0, 0, 0);
-    background-color: #9e5cdc;
+    padding-top: 3vh;
+    border: 1px solid var(--magenta);
+    background: linear-gradient(180deg, var(--magenta) 0%, #b800b8 100%);
+    box-shadow:
+      0 0 30px var(--magenta-glow),
+      inset 0 0 60px rgba(0, 0, 0, 0.25);
+    clip-path: polygon(0 14px, 14px 0, 100% 0, 100% 100%, 0 100%);
   }
 
-  .title {
-    position: relative;
-    bottom: 0vh;
-    padding-left: 4vw;
-    font-size: 40px;
-    color: #232128;
-  }
-
-  .subTitle {
-    padding-left: 4vw;
-    padding-top: 2vh;
-  }
-
-  .organizate {
-    position: absolute;
-    top: 1vh;
-    left: 31.2vw;
-    max-height: 32vh;
-    border-radius: 2px;
-    background-color: #232128;
-    color: #b9ff39;
-    border-color: #9e5cdc;
-    box-shadow: 0px 0px 0;
-    padding: 10vh 2vw 0vh 2vw;
-    width: 16vw;
-    height: 23vh;
-    text-align: left;
-    font-size: 1.5rem;
-  }
-
-  .mapBlur {
-    position: absolute;
-    z-index: 2000;
-    width: 100vw;
-    height: 100vh;
-    /* From https://css.glass */
-    border-radius: 0px;
-    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
-    backdrop-filter: blur(10px);
-    -webkit-backdrop-filter: blur(11.2px);
-  }
-
-  .recursos {
-    position: absolute;
-    width: 5vw;
-    margin: auto;
-    display: grid;
-    grid-template-columns: 1fr 1fr 1fr 1fr 1fr 1fr 1fr;
-    gap: 0vw;
-    top: 40vh;
-    left: 0vw;
-  }
-
-  .iconName {
-    position: absolute;
-    top: 12vh;
-    width: 6vw;
-    color: white;
-    font-size: 1rem;
-    padding: 0vh 0vw;
-    margin: 0;
-    align-self: center;
-    text-align: center;
-  }
-
-  .recursoContainer {
-    display: grid;
-    background-color: rgba(0, 0, 0, 0);
-    border: none;
-    box-shadow: 0px 0px 0 0px #232128;
-  }
-
-  .recursoContainer:hover {
-    display: grid;
-    background-color: rgba(0, 0, 0, 0);
-    border: none;
-    box-shadow: 0px 0px 0 0px #232128;
-  }
-
-  .icon {
-    height: 8vh;
-    padding: 0vh 1.5vw;
-    margin-top: 2vh;
-    text-align: right;
-    border: solid 2px #232128;
-    border-color: #232128;
-    color: #b9ff39;
-    background-color: #232128;
-    border-radius: 360px;
-    margin: 0.1vh 0vw;
-    padding-top: 2vh;
-  }
-
-  .icon:hover {
-    background-color: #b9ff39;
-    color: #232128;
-    box-shadow: 0px 0px 0px;
-    border-color: #b9ff39;
-    font-size: 1rem;
+  /* Scanline amarilla sobre el bloque magenta */
+  .titleContainer::before {
+    background: linear-gradient(90deg, transparent, var(--amarillo), transparent);
+    box-shadow: 0 0 14px var(--amarillo);
   }
 
   .headerIcon {
     position: absolute;
-    padding: 0vh 0vw;
-    color: #232128;
+    top: 0;
     left: 4vw;
-    top: 0vh;
+    padding: 0;
+    color: var(--magenta-bg);
+    filter: drop-shadow(0 0 4px rgba(0, 0, 0, 0.35));
   }
+
+  .title {
+    bottom: 0;
+    padding-left: 4vw;
+    color: var(--magenta-bg);
+    text-shadow: 0 0 8px rgba(255, 255, 255, 0.25);
+  }
+
+  .subTitle {
+    padding: 2vh 0 0 4vw;
+    color: var(--magenta-bg);
+    text-shadow: none;
+  }
+
+  /* Callout lateral amarillo */
+  .organizate {
+    top: 1vh;
+    right: auto;
+    left: 31.2vw;
+    width: 16vw;
+    height: 23vh;
+    max-height: 32vh;
+    padding: 10vh 2vw 0 2vw;
+    border: 1px solid var(--amarillo);
+    background: var(--magenta-panel);
+    box-shadow: 0 0 20px var(--amarillo-soft);
+    font-size: 1.5rem;
+    text-align: left;
+    color: var(--amarillo);
+  }
+
+  .organizate:hover {
+    background: var(--amarillo);
+    color: var(--magenta-bg);
+    box-shadow: 0 0 30px var(--amarillo-glow);
+  }
+
+  .recursos {
+    position: absolute;
+    top: 40vh;
+    left: 0;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 2vw;
+    width: 100%;
+    padding: 0 2vw;
+    box-sizing: border-box;
+  }
+
+  .recursoContainer {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 1vh;
+    height: auto;
+    margin: 0;
+    border: none;
+    background: transparent;
+    box-shadow: none;
+    color: inherit;
+    clip-path: none;
+  }
+
+  .recursoContainer:hover {
+    background: transparent;
+    box-shadow: none;
+    border-color: transparent;
+  }
+
+  /* Íconos circulares: contorno amarillo con halo */
+  .recursoContainer .icon {
+    order: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 5rem;
+    height: 5rem;
+    margin: 0;
+    padding: 0;
+    border-radius: 50%;
+    border: 2px solid var(--amarillo);
+    background: var(--magenta-panel);
+    color: var(--amarillo);
+    box-sizing: border-box;
+    filter: drop-shadow(0 0 8px var(--amarillo-soft));
+    transition:
+      background-color 0.15s ease,
+      color 0.15s ease,
+      border-color 0.15s ease,
+      box-shadow 0.15s ease;
+  }
+
+  .recursoContainer .icon:hover {
+    background: var(--amarillo);
+    color: var(--magenta-bg);
+    border-color: var(--amarillo);
+    box-shadow: 0 0 22px var(--amarillo-glow);
+    filter: none;
+  }
+
+  .recursoContainer .iconName {
+    order: 2;
+    width: 100%;
+    padding: 0;
+    font-size: 0.85rem;
+    line-height: 1.2;
+    text-align: center;
+    color: var(--magenta-claro);
+    text-shadow: 0 0 8px var(--magenta-glow);
+  }
+}
+
+/* Accesibilidad */
+@media (prefers-reduced-motion: reduce) {
+  .titleContainer::before { animation: none; }
 }

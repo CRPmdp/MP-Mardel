@@ -22,13 +22,17 @@ import {
 import { IoAppsOutline } from "react-icons/io5";
 
 import { PiReadCvLogoBold } from "react-icons/pi";
+import { MdOutlineCrisisAlert } from "react-icons/md";
+
+
+
 
 const iconComponents = {
 
   // Gatillo Facil
-  gatillo_mapa: <GiGunshot />,
-  Gatillo: <GiGunshot />, // En opciones
-  gatillo: <GiGunshot />, // En opciones
+  gatillo_mapa: <MdOutlineCrisisAlert />,
+  Gatillo: <MdOutlineCrisisAlert />, // En opciones
+  gatillo: <MdOutlineCrisisAlert />, // En opciones
 
   // Reportes
   reportes_mapa: <TbAlertTriangle />, // En el mapa

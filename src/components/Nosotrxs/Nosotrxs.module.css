@@ -1,116 +1,164 @@
 /* ==========================================================================
-   1. CONTENEDOR GENERAL (CON TU VARIABLE DE FONDO MARDEL)
+   1. CONTENEDOR GENERAL
+   Página de identidad → familia magenta del sistema
    ========================================================================== */
 .nosotrxsContainer {
+  position: relative;
   width: 100vw;
+  min-height: 100vh;
   height: 100vh;
-  background-color: var(--mardel-identidad); /* 🎯 Tu paleta de color clara asignada */
-  color: #1a1a1a; 
+  overflow-y: auto;
   box-sizing: border-box;
   padding: 40px 24px;
-  
+
   display: flex;
   flex-direction: column;
-  align-items: center; 
+  align-items: center;
   justify-content: flex-start;
   gap: 30px;
-  overflow-y: auto;
+
+  color: var(--main-font);
+  background:
+    linear-gradient(var(--magenta-grid) 1px, transparent 1px) 0 0 / 100% 36px,
+    linear-gradient(90deg, var(--magenta-grid) 1px, transparent 1px) 0 0 / 36px 100%,
+    radial-gradient(80% 60% at 50% 0%, var(--magenta-soft), transparent 70%),
+    var(--magenta-bg);
 }
 
 /* ==========================================================================
-   2. SECCIÓN TÍTULOS
+   2. TÍTULOS
    ========================================================================== */
 .header {
   text-align: center;
-  max-width: 600px;
+  max-width: 640px;
 }
 
 .mainTitle {
-  font-family: "Ronnia Bold Condensed", sans-serif;
+  font-family: var(--font-titulo);
+  font-weight: 600;
   font-size: 2.2rem;
-  margin: 0 0 6px 0;
-  letter-spacing: 1px;
+  margin: 0 0 10px 0;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--mardel-identidad);
+  text-shadow: 0 0 22px var(--magenta-glow);
 }
 
 .subTitle {
-  font-family: "Ronnia Thin Condensed", sans-serif;
+  font-family: var(--font-subtitulo);
+  font-weight: 400;
   font-size: 1.05rem;
   margin: 0;
-  opacity: 0.85;
-  font-weight: 400;
+  letter-spacing: 0.06em;
+  color: var(--magenta-claro);
+  opacity: 0.9;
+}
+.subTitle::before {
+  content: "// ";
+  color: var(--mardel-identidad);
+  opacity: 0.6;
 }
 
 /* ==========================================================================
-   3. TEXTO BAJADA
+   3. BAJADA
    ========================================================================== */
 .bajadaContainer {
-  max-width: 550px;
+  max-width: 580px;
   text-align: center;
+  padding: 1.25rem 1.5rem;
+  background: color-mix(in srgb, var(--magenta-panel) 70%, transparent);
+  border: 1px solid var(--magenta-border);
+  border-left: 3px solid var(--mardel-identidad);
+  clip-path: polygon(
+    0 8px, 8px 0,
+    100% 0,
+    100% calc(100% - 8px), calc(100% - 8px) 100%,
+    0 100%
+  );
 }
 
 .bajada {
   margin: 0;
-  font-size: 0.95rem;
-  line-height: 1.6;
-  color: #222222;
+  font-family: var(--font-cuerpo);
+  font-size: 0.9rem;
+  line-height: 1.65;
+  letter-spacing: 0.01em;
+  color: var(--main-font);
+  opacity: 0.9;
 }
 
 /* ==========================================================================
-   4. REDES (CÍRCULOS OSCUROS)
+   4. REDES — círculos outline que se llenan al hover
    ========================================================================== */
 .redesContainer {
   display: flex;
-  gap: 16px;
+  gap: 14px;
   justify-content: center;
+  flex-wrap: wrap;
 }
 
 .socialCircle {
-  width: 42px;
-  height: 42px;
-  border-radius: 50%;
-  background-color: #1a1a1a; /* Contraste con el fondo claro */
-  color: var(--mardel-identidad); /* El icono toma el color de tu fondo */
-  display: flex;
+  width: 44px;
+  height: 44px;
+  display: inline-flex;
   align-items: center;
   justify-content: center;
-  font-size: 1.25rem;
   text-decoration: none;
-  transition: transform 0.2s ease;
+
+  background: transparent;
+  color: var(--mardel-identidad);
+  border: 1px solid var(--magenta-border);
+  border-radius: 50%;
+  font-size: 1.2rem;
+
+  box-shadow: 0 0 14px var(--magenta-soft);
+  transition:
+    background 0.2s ease,
+    color 0.2s ease,
+    border-color 0.2s ease,
+    box-shadow 0.2s ease,
+    transform 0.15s ease;
 }
 
-.socialCircle:hover {
+.socialCircle:hover,
+.socialCircle:focus-visible {
+  background: var(--mardel-identidad);
+  color: var(--magenta-bg);
+  border-color: var(--mardel-identidad);
+  box-shadow: 0 0 24px var(--magenta-glow);
   transform: scale(1.08);
+  outline: none;
 }
 
 /* ==========================================================================
-   5. ORGANIZACIONES EN CÍRCULOS (DESARMANDO EL LOGOS.MODULE.CSS VIEJO)
+   5. ORGANIZACIONES EN CÍRCULOS
    ========================================================================== */
 .organizacionesContainer {
   display: flex;
-  justify-content: center; 
+  justify-content: center;
   align-items: center;
   width: 100%;
   margin-top: 5px;
 }
 
-/* 🎯 NEUTRALIZACIÓN DIRECTA: Desactivamos el .logosList de raíz */
+/* Neutralización del .logosList viejo (sigue vigente) */
 .logosCircularesWrapper > div {
-  position: relative !important;  /* Cambia el absolute que lo tiraba al demonio */
-  bottom: auto !important;        /* Anula el bottom: 15vh y 5vh */
-  left: auto !important;          /* Anula el left: 8vw */
-  border: none !important;        /* 🔥 CHAU AL RECUADRO RECTANGULAR NEGRO */
-  border-radius: 0 !important;    /* Borra el radio del rectángulo viejo */
-  padding: 0 !important;          /* Limpia paddings del componente */
-  background: none !important;    /* Asegura que no tenga fondos raros */
-  
-  /* Lo transformamos en un contenedor alineado y centrado */
+  position: relative !important;
+  bottom: auto !important;
+  left: auto !important;
+  border: none !important;
+  border-radius: 0 !important;
+  padding: 0 !important;
+  background: none !important;
+
   display: flex !important;
   justify-content: center !important;
   align-items: center !important;
-  gap: 16px;
+  flex-wrap: wrap !important;
+  gap: 16px !important;
 }
 
-/* 🔴 LAS BURBUJAS: Convertimos los links en círculos perfectos */
+/* Burbujas: círculos outline magenta */
 .logosCircularesWrapper a,
 .logosCircularesWrapper :global(a) {
   display: flex !important;
@@ -118,50 +166,74 @@
   justify-content: center !important;
   width: 64px !important;
   height: 64px !important;
-  border-radius: 50% !important; /* Círculo perfecto absoluto */
-  background-color: #1a1a1a !important; /* Fondo oscuro de contraste */
+  border-radius: 50% !important;
   padding: 12px !important;
   box-sizing: border-box !important;
-  transition: transform 0.2s ease !important;
+
+  background: color-mix(in srgb, var(--magenta-panel) 80%, transparent) !important;
+  border: 1px solid var(--magenta-border) !important;
+  box-shadow: 0 0 14px var(--magenta-soft) !important;
+
+  transition:
+    background 0.2s ease,
+    border-color 0.2s ease,
+    box-shadow 0.2s ease,
+    transform 0.15s ease !important;
 }
 
 .logosCircularesWrapper a:hover,
 .logosCircularesWrapper :global(a):hover {
+  background: var(--mardel-identidad) !important;
+  border-color: var(--mardel-identidad) !important;
+  box-shadow: 0 0 24px var(--magenta-glow) !important;
   transform: scale(1.08) !important;
 }
 
-/* 🖼️ LAS IMÁGENES: Rompemos el alto fijo de 3vh y el margen rústico */
+/* Imágenes: blanco tiza sobre el círculo, invierten a oscuro en hover */
 .logosCircularesWrapper img,
 .logosCircularesWrapper :global(img) {
-  height: auto !important;        /* Anula el height: 3vh viejo */
+  height: auto !important;
   width: auto !important;
   max-width: 100% !important;
   max-height: 100% !important;
-  margin: 0 !important;           /* Anula el margin: 1.1vw viejo */
+  margin: 0 !important;
   object-fit: contain !important;
-  
-  /* Filtro para que el logo se pinte color tiza claro sobre el fondo negro */
-  filter: grayscale(1) brightness(5) !important;
-  opacity: 0.9 !important;
+
+  filter: brightness(0) invert(1) !important;
+  opacity: 0.92 !important;
+  transition: filter 0.2s ease, opacity 0.2s ease !important;
+}
+
+.logosCircularesWrapper a:hover img,
+.logosCircularesWrapper :global(a):hover img {
+  filter: brightness(0) !important;
+  opacity: 1 !important;
 }
 
 /* ==========================================================================
    6. FOOTER
    ========================================================================== */
 .footer {
-  margin-top: auto; 
+  margin-top: auto;
   padding-top: 20px;
+  border-top: 1px solid var(--magenta-border);
+  width: 100%;
+  max-width: 400px;
+  text-align: center;
 }
 
 .develop {
   margin: 0;
-  font-size: 0.75rem;
-  letter-spacing: 1px;
-  opacity: 0.4;
+  font-family: var(--font-cuerpo);
+  font-size: 0.7rem;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--mardel-identidad);
+  opacity: 0.5;
 }
 
 /* ==========================================================================
-   7. RESPONSIVO ESCRITORIO
+   7. DESKTOP
    ========================================================================== */
 @media (min-width: 768px) {
   .nosotrxsContainer {
@@ -174,24 +246,38 @@
   }
 
   .subTitle {
-    font-size: 1.25rem;
+    font-size: 1.2rem;
   }
 
   .bajada {
-    font-size: 1.05rem;
-  }
-  
-  .socialCircle {
-    width: 46px;
-    height: 46px;
-    font-size: 1.35rem;
+    font-size: 1rem;
   }
 
-  /* Burbujas un toque más grandes en PC para que luzcan los logos */
+  .bajadaContainer {
+    padding: 1.5rem 2rem;
+  }
+
+  .socialCircle {
+    width: 48px;
+    height: 48px;
+    font-size: 1.3rem;
+  }
+
   .logosCircularesWrapper a,
   .logosCircularesWrapper :global(a) {
     width: 76px !important;
     height: 76px !important;
     padding: 14px !important;
+  }
+}
+
+/* ==========================================================================
+   8. ACCESIBILIDAD
+   ========================================================================== */
+@media (prefers-reduced-motion: reduce) {
+  .socialCircle,
+  .logosCircularesWrapper a,
+  .logosCircularesWrapper :global(a) {
+    transition: none !important;
   }
 }

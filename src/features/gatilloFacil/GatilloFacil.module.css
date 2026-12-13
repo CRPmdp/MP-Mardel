@@ -1,109 +1,211 @@
-/* GatilloFacil.module.css */
+/* GatilloFacil.module.css — "Vigilancia Cyberpunk"
+   ---------------------------------------------------------
+   Variables globales esperadas (index.css):
+     --ficha-cyber      verde neón principal (fallback #22ff88)
+     --main-fondo       #232128
+     --main-font        white
+     --mapa-negro       #131313
+     --alerta-gatillo   #FF3B30
+     --alerta-reportes  #FFFF00
+   --------------------------------------------------------- */
+
+/* ----- Contenedor: consola de vigilancia ----- */
 .gatilloContainer {
+  --cyber: var(--ficha-cyber, #22ff88);
+  --cyber-mono: "JetBrains Mono", ui-monospace, "SF Mono", Menlo, monospace;
+  --cyber-grid: color-mix(in srgb, var(--cyber) 5%, transparent);
+
   position: fixed;
+  top: 0;
+  left: 0;
   width: 100vw;
-  min-height: 100vh;
-  background-color: var(--mardel-identidad);
+  height: 100vh;
   padding: 4vh 4vw;
-  overflow-y: auto; /* Permite el desplazamiento vertical */
   box-sizing: border-box;
+  overflow-y: auto;
+  color: var(--main-font);
+  background:
+    linear-gradient(var(--cyber-grid) 1px, transparent 1px) 0 0 / 100% 32px,
+    linear-gradient(90deg, var(--cyber-grid) 1px, transparent 1px) 0 0 / 32px 100%,
+    radial-gradient(
+      140% 60% at 50% 0%,
+      color-mix(in srgb, var(--cyber) 8%, transparent),
+      transparent 60%
+    ),
+    var(--main-fondo);
 }
 
+/* ----- Header: puesto de vigilancia ----- */
 .header {
-  height: 10vh;
-  border: solid 2px #131313;
-  background-color: var(--mardel-identidad);
-  border-radius: 14px;
-  padding: 5vh 5vw;
+  position: relative;
+  min-height: 10vh;
+  margin: 0 auto;
+  padding: 3vh 3vw;
+  box-sizing: border-box;
   display: grid;
   grid-template-columns: 4fr 1fr;
-  margin: auto;
+  align-items: center;
+  gap: 2vw;
+  background:
+    radial-gradient(
+      120% 100% at 50% -30%,
+      color-mix(in srgb, var(--cyber) 14%, transparent),
+      transparent 60%
+    ),
+    var(--mapa-negro);
+  border: 1px solid var(--cyber);
+  clip-path: polygon(
+    0 14px, 14px 0,
+    calc(100% - 14px) 0, 100% 14px,
+    100% calc(100% - 14px), calc(100% - 14px) 100%,
+    14px 100%, 0 calc(100% - 14px)
+  );
+  box-shadow: 0 0 24px color-mix(in srgb, var(--cyber) 15%, transparent);
+  overflow: hidden;
+}
+
+/* Línea de escaneo superior */
+.header::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 2px;
+  background: linear-gradient(90deg, transparent, var(--cyber), transparent);
+  box-shadow: 0 0 12px var(--cyber);
+  animation: cyber-scan 4.5s ease-in-out infinite;
+  opacity: 0.85;
+}
+
+@keyframes cyber-scan {
+  0%, 100% { transform: translateX(-35%); opacity: 0.4; }
+  50%      { transform: translateX(35%);  opacity: 1; }
 }
 
 .title {
   margin: 0;
-  color: #131313;
+  font-family: var(--cyber-mono);
   font-size: 2rem;
-  align-self: center;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  color: var(--main-font);
+  text-shadow: 0 0 14px color-mix(in srgb, var(--cyber) 40%, transparent);
 }
 
 .headerIcon {
   text-align: right;
+  color: var(--cyber);
+  filter: drop-shadow(0 0 8px color-mix(in srgb, var(--cyber) 55%, transparent));
 }
 
+/* ----- Listado ----- */
 .listContainer {
-  position: absolute;
+  position: relative;
   box-sizing: border-box;
+  margin-top: 4vh;
 }
 
 .list {
-  padding: 3vh 0vw;
+  padding: 3vh 0;
   display: grid;
   grid-template-columns: 1fr 1fr;
   justify-content: center;
   justify-items: center;
+  gap: 2vh 2vw;
 }
+
 .item {
   width: 35vw;
-  margin: 0;
-  padding: 0.5vh 0;
+  padding: 3vh 2vw;
+  box-sizing: border-box;
   display: grid;
   grid-template-columns: 1fr 1fr;
-  border: solid 1px #131313;
-  border-radius: 14px;
-  padding: 3vh 2vw;
-  margin: 1vh 1vw;
-  background-color: #131313;
-  color: aliceblue;
   align-items: end;
+  gap: 0.75rem 1rem;
+  background: var(--mapa-negro);
+  color: var(--main-font);
+  border: 1px solid color-mix(in srgb, var(--cyber) 35%, var(--mapa-negro));
+  clip-path: polygon(
+    0 10px, 10px 0,
+    100% 0,
+    100% calc(100% - 10px), calc(100% - 10px) 100%,
+    0 100%
+  );
+  transition: border-color 0.2s ease, box-shadow 0.2s ease, transform 0.15s ease;
+}
+
+.item:hover {
+  border-color: var(--cyber);
+  box-shadow: 0 0 20px color-mix(in srgb, var(--cyber) 22%, transparent);
+  transform: translateY(-2px);
 }
 
 .itemName {
   margin: 0;
-  font-size: 1.1rem;
-  color: var(--mardel-identidad);
+  font-family: var(--cyber-mono);
+  font-size: 1.05rem;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  color: var(--cyber);
+  text-shadow: 0 0 10px color-mix(in srgb, var(--cyber) 40%, transparent);
 }
 
 .itemData {
   margin: 0;
-  font-size: 0.9rem;
+  font-family: var(--cyber-mono);
+  font-size: 0.85rem;
+  letter-spacing: 0.02em;
+  color: color-mix(in srgb, var(--main-font) 70%, transparent);
 }
 
+/* ----- Botón "ver más" ----- */
 .moreButton {
   margin: 0;
-  border: solid 1px var(--mardel-identidad);
-  border-radius: 14px;
-  padding: 0.5vh 2vw;
+  padding: 0.5vh 1.2vw;
+  width: fit-content;
+  min-width: 6rem;
   text-align: center;
-  width: 10vw;
-  box-shadow: 1px 1px 0 1pxvar(--mardel-identidad);
-}
-.moreButton:hover {
-  color: #232128;
-  background-color: var(--mardel-identidad);
+  background: transparent;
+  color: var(--cyber);
+  font-family: var(--cyber-mono);
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  border: 1px solid var(--cyber);
+  clip-path: polygon(
+    8px 0, 100% 0,
+    100% calc(100% - 8px), calc(100% - 8px) 100%,
+    0 100%, 0 8px
+  );
+  cursor: pointer;
+  transition: background 0.2s ease, color 0.2s ease, box-shadow 0.2s ease;
 }
 
-/*  PC SCREEN */
+.moreButton:hover {
+  background: var(--cyber);
+  color: #021a0f;
+  box-shadow: 0 0 16px color-mix(in srgb, var(--cyber) 55%, transparent);
+}
+
+/* ----- PC ----- */
 @media (min-width: 1080px) {
-  .header {
-    height: 15vh;
-    width: 70vw;
-  }
+  .header { width: 70vw; }
 
   .gatilloContainer {
+    left: 10vw;
     width: 90vw;
-    margin-left: 10vw;
   }
 
-  .list {
-    grid-template-columns: 1fr 1fr 1fr;
-  }
+  .list { grid-template-columns: 1fr 1fr 1fr; }
 
-  .item {
-    width: 15vw;
-  }
+  .item { width: 15vw; }
 
-  .moreButton {
-    width: 3vw;
-  }
+  .moreButton { min-width: 0; }
+}
+
+/* ----- Accesibilidad: menos movimiento ----- */
+@media (prefers-reduced-motion: reduce) {
+  .header::before { animation: none; }
 }

@@ -25,3 +25,5 @@ storage.rules
 *.sw?
 .env
 .yarn/install-state.gz
+
+
