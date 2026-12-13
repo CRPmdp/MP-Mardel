@@ -89,4 +89,6 @@ const Icons: React.FC<Props> = ({ icon, className, iconSize }) => {
   );
 };
 
+export type IconName = keyof typeof iconComponents;
 export default Icons;
+
