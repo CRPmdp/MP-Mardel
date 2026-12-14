@@ -11,22 +11,22 @@
             "type": "Feature",
             "properties": {
                 "Contador": "mdp-g-1",
-                "Nombre": "Nahuel Ezequiel Olmos",
-                "Edad": 27.0,
-                "Año": "2023",
-                "Fecha": "29/08/2023",
-                "cronica": "Nahuel Olmos (27 años) fue aprehendido el 19 de junio de 2023 en la vía pública en estado de excitación y trasladado a la Subcomisaría Casino sin recibir atención médica. Ingresó golpeado y fue alojado solo en una celda, donde se descompensó (la policía alegó intento de suicidio). Fue derivado al HIGA, donde ingresó sin signos vitales y falleció el 29 de agosto de 2023. La causa fue archivada por el fiscal Alejandro Pellegrinelli por inexistencia de delito sin investigar la responsabilidad policial ni cumplir protocolos de salud mental. La familia, acompañada por la CPM, solicitó la nulidad y el desarchivo, pero el Juzgado de Garantías N° 1 y la Cámara de Apelaciones y Garantías confirmaron el archivo en septiembre de 2025.",
+                "Nombre": "Brandon Romero",
+                "Edad": 18,
+                "Año": "2020",
+                "Fecha": "05/07/2020",
+                "cronica": "Brandon Romero (18 años) fue asesinado de siete disparos en la madrugada del 5 de julio de 2020 en la Ruta 226 a la altura del kilómetro 6 cuando circulaba en moto junto a amigos y fue interceptado por el oficial Pedro Arcángel Bogado. Mientras la defensa del efectivo alegó haber actuado en legítima defensa ante un supuesto intento de robo, la familia y organizaciones denunciaron un caso de gatillo fácil y ejecución extrajudicial. En mayo de 2023 se llevó a cabo el juicio por jurados en el Tribunal Oral en lo Criminal N° 1 de Mar del Plata (presidido por el juez subrogante Juan Manuel Sueyro), instancia en la que el jurado popular declaró \"no culpable\" al policía Bogado, absolviéndolo pese a las apelaciones y protestas de su madre, Romina Vergara, y organismos de derechos humanos.",
                 "Barrio": "",
-                "Direccion": "Subcomisaría Casino, Mar del Plata, Provincia de Buenos Aires",
-                "link": "https://quedigital.com.ar/tag/nahuel-olmos/",
-                "policia_involucrado": "Personal policial de guardia involucrado: Oficial Daniela Cascio, Franco Lalli, Daniel Cepeda, Daniela Sassi, Ivana Valentini, bajo el mando de la jefa María Belén Serra y el segundo jefe Cristian Brito",
-                "fuerza_involucrada": "Policía de la Provincia de Buenos Aires"
+                "Direccion": "Ruta 226 (kilómetro 6, zona Hipódromo), Mar del Plata, Provincia de Buenos Aires",
+                "link": "https://quedigital.com.ar/judiciales/declaran-no-culpable-al-policia-juzgado-por-el-homicidio-de-brandon-romero/ ",
+                "policia_involucrado": "Pedro Arcángel Bogado (declarado no culpable por jurado popular)",
+                "fuerza_involucrada": "Policía de la Provincia de Buenos Aires (Policía Bonaerense)"
             },
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    -57.541893,
-                    -38.004879
+                    -57.640526,
+                    -37.949253
                 ]
             }
         },
@@ -34,215 +34,8 @@
             "type": "Feature",
             "properties": {
                 "Contador": "mdp-g-2",
-                "Nombre": "José Ignacio Sallago",
-                "Edad": 33.0,
-                "Año": "2023",
-                "Fecha": "22/10/2023",
-                "cronica": "José Ignacio Sallago, atleta y maratonista oriundo de Bahía Blanca residente en Mar del Plata, falleció a las 2 AM tras chocar con su moto Bajaj Rouser 200 contra la puerta del copiloto de una camioneta patrullero Ford Ranger que interpuso su marcha cruzándose en la avenida durante una persecución policial. El operativo se inició al eludir un control policial por circular en una moto con pedido de captura robada previamente (vehículo que había comprado de buena fe para trabajar). El hecho fue investigado bajo la carátula de homicidio culposo a cargo del fiscal Rodolfo Moure. Posteriormente, la Justicia dictó el sobreseimiento del efectivo policial que conducía el patrullero al considerar que actuó en cumplimiento del deber.",
-                "Barrio": "",
-                "Direccion": "Avenida Independencia y Vieytes, Mar del Plata, Provincia de Buenos Aires",
-                "link": " https://quedigital.com.ar/judiciales/persecucion-mortal-sobreseyeron-al-policia-por-la-muerte-de-ignacio-sallago/",
-                "policia_involucrado": "Oficial de policía que conducía la camioneta Ford Ranger patrullero",
-                "fuerza_involucrada": "Policía de la Provincia de Buenos Aires"
-            },
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    -57.569886,
-                    -38.016959
-                ]
-            }
-        },
-        {
-            "type": "Feature",
-            "properties": {
-                "Contador": "mdp-g-3",
-                "Nombre": "Matías Paredes",
-                "Edad": 26.0,
-                "Año": "2025",
-                "Fecha": "06/02/2025",
-                "cronica": "Matías Paredes (26 años, albañil y padre de una niña) regresaba de madrugada en un Fiat Palio junto a dos amigos tras asistir a la presentación de la camiseta del club Alvarado. Fueron perseguidos y emboscados por cinco policías de la Bonaerense vestidos de civil que circulaban en dos vehículos particulares no identificados y sin patente (un VW Bora y una Ford EcoSport). Creyendo que se trataba de un asalto, los jóvenes intentaron escapar y los efectivos acribillaron el vehículo con al menos siete disparos; Matías recibió cuatro balazos (dos letales en el tórax y la escápula) y falleció poco después. Trascendió que la policía los persiguió y disparó tras confundirlo con el prófugo del crimen de un kiosquero por llevar puesta la camiseta de Alvarado. Los cinco policías fueron detenidos e imputados: Juan Molina por homicidio doblemente agravado (autor del disparo) y los otros cuatro como partícipes necesarios.",
-                "Barrio": "",
-                "Direccion": "Barrio Bosque Grande (Esquina de Polonia y Fortunato de la Plaza), Mar del Plata, Provincia de Buenos Aires",
-                "link": " https://quedigital.com.ar/judiciales/caso-matias-paredes-rechazan-pedido-de-arresto-domiciliario-para-uno-de-los-policias/",
-                "policia_involucrado": "Juan Molina (imputado como autor del disparo letal) y los efectivos Héctor Murray, Julio Rufino, Yancamil Masía y Emilio Flores (imputados como partícipes necesarios)",
-                "fuerza_involucrada": "Policía de la Provincia de Buenos Aires (Comisaría Décimo Sexta)"
-            },
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    -57.603594,
-                    -38.020429
-                ]
-            }
-        },
-        {
-            "type": "Feature",
-            "properties": {
-                "Contador": "mdp-g-4",
-                "Nombre": "Emanuel Márquez",
-                "Edad": 23.0,
-                "Año": "2024",
-                "Fecha": "16/08/2024",
-                "cronica": "Emanuel Márquez (23 años, reciclador y padre de familia) se encontraba en el Predio de Disposición Final de Residuos de Mar del Plata cuando se desató un incidente violento en el que intervinieron efectivos policiales de consigna. En medio de la confrontación, un oficial de la Policía Bonaerense le disparó a quemarropa en la cabeza. Los compañeros lo trasladaron de urgencia en un vehículo particular al hospital, donde ingresó sin vida. Mientras la versión policial adujo legítima defensa ante un presunto ataque, su familia y testigos denunciaron que Márquez solo tenía un palo de escoba en la mano y exigieron justicia negando el accionar defensivo. La causa penal continuó en investigación judicial hasta ser elevada a juicio oral contra el efectivo imputado por el homicidio.",
-                "Barrio": "",
-                "Direccion": "Predio de Disposición Final de Residuos (Basural), Mar del Plata, Provincia de Buenos Aires",
-                "link": "https://quedigital.com.ar/judiciales/crimen-de-emanuel-marquez-elevaron-a-juicio-la-causa-contra-uno-de-los-policias",
-                "policia_involucrado": "Efectivo policial imputado (disparó en la cabeza; la defensa alegó legítima defensa mientras que la querella y testigos sostienen que la víctima portaba un palo de escoba)",
-                "fuerza_involucrada": "Policía de la Provincia de Buenos Aires"
-            },
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    -57.649207,
-                    -38.066622
-                ]
-            }
-        },
-        {
-            "type": "Feature",
-            "properties": {
-                "Contador": "mdp-g-5",
-                "Nombre": "Daniel Ponce de León",
-                "Edad": 29.0,
-                "Año": "2022",
-                "Fecha": "05/08/2022",
-                "cronica": "Daniel Ponce de León (29 años) falleció el 5 de agosto de 2022 tras ser violentamente reducido por personal policial de la Comisaría 11ª en la vía pública (Juan B. Justo y Jauretche), luego de que vecinos alertaran al 911 sobre un hombre exaltado golpeando puertas en unos edificios. Según la versión oficial, se desvaneció y murió en la vereda durante la confrontación. El informe preliminar de la autopsia indicó que la causa de muerte fue un paro cardiorrespiratorio, constatando además lesiones y rasguños. La fiscal Andrea Gómez caratuló el expediente como averiguación de causales de muerte y ordenó pericias histopatológicas, toxicológicas y análisis de cámaras de seguridad (COM y privadas) para determinar responsabilidades del personal policial en el procedimiento.",
-                "Barrio": "",
-                "Direccion": "Avenida Juan B. Justo y Jauretche, Mar del Plata, Provincia de Buenos Aires",
-                "link": " https://quedigital.com.ar/policiales/muerte-de-daniel-ponce-de-leon-paro-cardiaco-dudas-y-mas-estudios/",
-                "policia_involucrado": "Efectivos de la Comisaría 11ª (intervinieron en el operativo de reducción)",
-                "fuerza_involucrada": "Policía de la Provincia de Buenos Aires"
-            },
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    -57.607282,
-                    -37.991585
-                ]
-            }
-        },
-        {
-            "type": "Feature",
-            "properties": {
-                "Contador": "mdp-g-6",
-                "Nombre": "Alan Emanuel Romero",
-                "Edad": 21.0,
-                "Año": "2026",
-                "Fecha": "29/01/2026",
-                "cronica": "Alan Emanuel Romero (21 años) falleció el 29 de enero de 2026 tras impactar de frente con su moto Bajaj Rouser NS200 contra una camioneta patrullero de la Policía Bonaerense en la intersección de la Avenida Luro y Angelelli, en Mar del Plata. El joven había evadido un control vehicular preventivo (por carecer de registro y casco) y, tras girar en la zona del Hipódromo, colisionó de frente contra el móvil que circulaba en sentido contrario. Mientras versiones preliminares intentaron estigmatizarlo como \"motochorro\", la familia rechazó de plano estas acusaciones, remarcando que era un joven sin antecedentes penales que trabajaba honestamente. Asimismo, los allegados denunciaron públicamente presunto abandono de persona y accionar negligente tras el impacto (alegando demora en la asistencia médica y malos tratos mientras agonizaba), quedando la causa penal caratulada como homicidio culposo bajo investigación judicial.",
-                "Barrio": "",
-                "Direccion": "Avenida Luro y Angelelli, Mar del Plata, Provincia de Buenos Aires",
-                "link": " https://quedigital.com.ar/judiciales/piden-cerrar-la-investigacion-y-llevar-a-juicio-al-policia-imputado-por-la-muerte-de-alan-romero/",
-                "policia_involucrado": "Efectivo policial conductor del patrullero involucrado en el choque frontal",
-                "fuerza_involucrada": "Policía de la Provincia de Buenos Aires"
-            },
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    57.624538,
-                    -37.958633
-                ]
-            }
-        },
-        {
-            "type": "Feature",
-            "properties": {
-                "Contador": "mdp-g-7",
-                "Nombre": "Iván Lentino",
-                "Edad": 39.0,
-                "Año": "2026",
-                "Fecha": "23/08/2026",
-                "cronica": "Iván Lentino (39 años, auxiliar de máquinas en buques pesqueros) falleció el 23 de agosto de 2026 en el barrio El Progreso de Mar del Plata durante un operativo policial. El hombre atravesaba un mal momento anímico y se encontraba en la vía pública cuando vecinos llamaron a una ambulancia; posteriormente arribaron varios móviles policiales. Según la denuncia de su madre y testimonios de vecinos, los efectivos habrían ejercido violencia física contra Iván (testigos afirmaron haberlo escuchado gritar que tenía asma y pedir que no le peguen), tras lo cual se desplomó y murió. La causa es investigada por la UFI N° 4 bajo la carátula de averiguación de causales de muerte, mientras la familia exige que se investigue un presunto caso de violencia institucional (\"a la policía se le fue la mano\") y solicita testigos.",
-                "Barrio": "",
-                "Direccion": "Barrio El Progreso (intersección de las calles Talcahuano y Bouchard), Mar del Plata, Provincia de Buenos Aires",
-                "link": " https://quedigital.com.ar/sociedad/sigue-la-busqueda-de-testigos-por-el-caso-ivan-lentino-a-la-policia-se-le-fue-la-mano/ ",
-                "policia_involucrado": "Efectivos policiales intervinientes en el operativo (UFI N° 4 a cargo del fiscal Berlingeri)",
-                "fuerza_involucrada": "Policía de la Provincia de Buenos Aires"
-            },
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    -57.577347,
-                    -38.032316
-                ]
-            }
-        },
-        {
-            "type": "Feature",
-            "properties": {
-                "Contador": "mdp-g-8",
-                "Nombre": "Luciano Quiroga",
-                "Edad": 29.0,
-                "Año": "2024",
-                "Fecha": "15/11/2024",
-                "cronica": "Luciano Quiroga (29 años), quien se encontraba en situación de calle, fue hallado baleado en la madrugada del 14 de noviembre de 2024 en el barrio Malvinas Argentinas de Mar del Plata. Fue trasladado al HIGA con un disparo en el abdomen/cadera y falleció al día siguiente tras someterse a intervenciones quirúrgicas. Aunque la causa fue caratulada de oficio como homicidio agravado por el uso de arma de fuego bajo la instrucción de la fiscal María Florencia Salas y la Comisaría 6ª, la familia de la víctima reclama justicia y denuncia públicamente sospechas hacia el accionar de la Policía Bonaerense en torno a la agresión armada.",
-                "Barrio": "",
-                "Direccion": "alrededores del Monte Varela -Gascón y 184- en el barrio Coronel Dorrego",
-                "link": " https://quedigital.com.ar/sociedad/homicidio-de-luciano-quiroga-la-familia-reclama-justicia-y-apunta-a-la-policia/",
-                "policia_involucrado": "Efectivos policiales en investigación / Personal del Comando de Patrullas que intervino en el hallazgo (La familia apunta a la policía)",
-                "fuerza_involucrada": "Policía de la Provincia de Buenos Aires (Comisaría Sexta)"
-            },
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    -57.598334,
-                    -37.978781
-                ]
-            }
-        },
-        {
-            "type": "Feature",
-            "properties": {
-                "Contador": "mdp-g-9",
-                "Nombre": "Brandon Décima",
-                "Edad": 18.0,
-                "Año": "2024",
-                "Fecha": "12/12/2024",
-                "cronica": "Brandon Décima (18 años) falleció en la tarde del 12 de diciembre de 2024 tras impactar de frente contra un vehículo particular Toyota Etios en la intersección de las calles Génova y Einstein durante una persecución policial a alta velocidad. El procedimiento comenzó cuando la policía persiguió la moto en la que circulaba junto a un acompañante de la misma edad (quien resultó con heridas graves e internado en el HIGA), alegando una sospecha de robo. Tras el siniestro, la familia desmintió la versión oficial de que la moto fuera robada, aclarando que pertenecía a su madre. La investigación judicial tramitó en la Fiscalía de Delitos Culposos para determinar las responsabilidades del operativo y del choque.",
-                "Barrio": "",
-                "Direccion": "Génova y Einstein, Barrio Colinas de Peralta Ramos, Mar del Plata, Provincia de Buenos Aires",
-                "link": "https://www.lacapitalmdp.com/murio-un-motociclista-al-chocar-un-auto-mientras-escapaba-a-contramano-de-la-policia/",
-                "policia_involucrado": "Personal policial del Comando de Patrullas que intervino en la persecución (imputada preventivamente en la causa por homicidio culposo la conductora del vehículo particular)",
-                "fuerza_involucrada": "Policía de la Provincia de Buenos Aires (Comisaría Tercera / Comando de Patrullas)"
-            },
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    -57.559512,
-                    -38.058979
-                ]
-            }
-        },
-        {
-            "type": "Feature",
-            "properties": {
-                "Contador": "mdp-g-10",
-                "Nombre": "Federico Couñago",
-                "Edad": 31.0,
-                "Año": "2026",
-                "Fecha": "16/09/2026",
-                "cronica": "Federico Couñago (31 años) falleció el 16 de septiembre de 2026 tras permanecer dos meses internado en el HIGA a raíz de las graves heridas sufridas el 14 de julio de 2026. El hecho ocurrió cuando la motocicleta Honda XR 150 cc que conducía por la Avenida Luro (con luz verde a favor) colisionó contra un patrullero de la Policía Bonaerense que cruzó la intersección con calle España en rojo y con la sirena encendida para acudir a un llamado de emergencia. La investigación del siniestro quedó radicada en la Fiscalía de Delitos Culposos a cargo del fiscal Germán Vera Tapia para establecer responsabilidades penales. En tanto, la oficial que conducía el móvil policial fue desafectada mientras la familia denunció falta de contención institucional y exigió justicia en el marco de la causa.",
-                "Barrio": "",
-                "Direccion": "Avenida Luro y España, Mar del Plata, Provincia de Buenos Aires",
-                "link": " https://www.lacapitalmdp.com/murio-un-joven-que-habia-chocado-su-motocicleta-contra-un-patrullero/",
-                "policia_involucrado": "Efectivo policial femenino que conducía el patrullero (desafectada de la fuerza)",
-                "fuerza_involucrada": "Policía de la Provincia de Buenos Aires"
-            },
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    -57.555326,
-                    -37.993814
-                ]
-            }
-        },
-        {
-            "type": "Feature",
-            "properties": {
-                "Contador": "mdp-g-11",
                 "Nombre": "Ángel Ariztimuño",
-                "Edad": 37.0,
+                "Edad": 37,
                 "Año": "2021",
                 "Fecha": "2/11/2021",
                 "cronica": "Condenado a 2 años de prisión en suspenso y 4 años de inhabilitación para ejercer cargos públicos por el delito de vejaciones en acto de servicio agravadas por haber causado un grave daño en la salud (causa tramitada en el Juzgado en lo Correccional N°1 a cargo del juez subrogante Leonardo Celsi). Observaciones: Ariztimuño sufrió una hemorragia subdural con meses en terapia intensiva, traqueotomía y secuelas permanentes como convulsiones y falta de fuerza en cuerdas vocales. La otra policía imputada, Florencia Marcchioli (por falsedad ideológica en el acta), fue sobreseída antes del juicio.",
@@ -263,32 +56,55 @@
         {
             "type": "Feature",
             "properties": {
-                "Contador": "mdp-g-12",
-                "Nombre": "Walter Gabriel Miracco",
-                "Edad": 25.0,
-                "Año": "2023",
-                "Fecha": "25/12/2023",
-                "cronica": "Causa penal calificada inicialmente como \"homicidio culposo\" en la Fiscalía N° 11 de Delitos Culposos a cargo del fiscal Pablo Cistoldi, y derivada al CATI para garantizar imparcialidad. Observaciones: La Comisión Provincial por la Memoria (CPM) se presentó como particular damnificado denunciando un uso indebido del móvil policial como arma de encierro, frente a la versión inicial de la fuerza que sostenía que el hecho se debió a una pérdida de control al evadir un control.",
+                "Contador": "mdp-g-3",
+                "Nombre": "Claudio Toro Flores",
+                "Edad": 36,
+                "Año": "2022",
+                "Fecha": "17/04/2022",
+                "cronica": "Claudio Toro Flores (36 años) fue aprehendido por una contravención menor el 17 de abril de 2022 y alojado en la Comisaría Quinta de Mar del Plata, donde fue hallado sin vida horas después en el sector de calabozos. La versión policial inicial catalogó el hecho como suicidio por ahorcamiento; sin embargo, la familia y la CPM denunciaron severas fallas en el deber de custodia estatal, signos de violencia física previa en el cuerpo y presuntas torturas. La investigación penal preparatoria tramita bajo la carátula de averiguación de causales de muerte a cargo de la Fiscalía de Violencia Institucional, sin contar a la fecha con policías imputados. La familia y organismos de derechos humanos se movilizaron en reiteradas ocasiones exigiendo el apartamiento de la guardia y el cambio de calificación a torturas o abandono de persona seguido de muerte.",
                 "Barrio": "",
-                "Direccion": "Benito Lynch y Castex, Barrio Lomas del Golf, Mar del Plata, Provincia de Buenos Aires",
-                "link": "https://quedigital.com.ar/sociedad/hablo-el-sobreviviente-de-la-persecucion-policial-nos-tiraron-dos-tiros/",
-                "policia_involucrado": "No trascendió (Comisaría Quinta)",
+                "Direccion": "Comisaría Quinta (Barrio El Progreso), Mar del Plata, Provincia de Buenos Aires",
+                "link": " Comunicados/Informes de la Comisión Provincial por la Memoria (CPM) | Expediente Fiscalía especializada en Violencia Institucional (Mar del Plata)",
+                "policia_involucrado": "Efectivos policiales de guardia en la Comisaría Quinta (sin imputados ni procesados en el expediente)",
                 "fuerza_involucrada": "Policía de la Provincia de Buenos Aires"
             },
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    -57.600336,
-                    -38.037264
+                    -57.552097,
+                    -38.061803
                 ]
             }
         },
         {
             "type": "Feature",
             "properties": {
-                "Contador": "mdp-g-13",
+                "Contador": "mdp-g-4",
+                "Nombre": "Daniel Ponce de León",
+                "Edad": 29,
+                "Año": "2022",
+                "Fecha": "05/08/2022",
+                "cronica": "Daniel Ponce de León (29 años) falleció el 5 de agosto de 2022 tras ser violentamente reducido por personal policial de la Comisaría 11ª en la vía pública (Juan B. Justo y Jauretche), luego de que vecinos alertaran al 911 sobre un hombre exaltado golpeando puertas en unos edificios. Según la versión oficial, se desvaneció y murió en la vereda durante la confrontación. El informe preliminar de la autopsia indicó que la causa de muerte fue un paro cardiorrespiratorio, constatando además lesiones y rasguños. La fiscal Andrea Gómez caratuló el expediente como averiguación de causales de muerte y ordenó pericias histopatológicas, toxicológicas y análisis de cámaras de seguridad (COM y privadas) para determinar responsabilidades del personal policial en el procedimiento.",
+                "Barrio": "",
+                "Direccion": "Avenida Juan B. Justo y Jauretche, Mar del Plata, Provincia de Buenos Aires",
+                "link": " https://quedigital.com.ar/policiales/muerte-de-daniel-ponce-de-leon-paro-cardiaco-dudas-y-mas-estudios/",
+                "policia_involucrado": "Efectivos de la Comisaría 11ª (intervinieron en el operativo de reducción)",
+                "fuerza_involucrada": "Policía de la Provincia de Buenos Aires"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -57.607282,
+                    -37.991585
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "Contador": "mdp-g-5",
                 "Nombre": "Nahuel Lagos",
-                "Edad": 20.0,
+                "Edad": 20,
                 "Año": "2023",
                 "Fecha": "14/07/2023",
                 "cronica": "Juzgado de Garantías N.º 4 dispuso la elevación a juicio; las defensas apelaron y el expediente se radicó en la Sala II de la Cámara de Apelación y Garantías; imputados por lesiones gravísimas agravadas, vejaciones e incumplimiento de los deberes de funcionario público; la víctima falleció en mayo de 2024 tras internación (causa por su muerte investigada por separado). ",
@@ -309,9 +125,147 @@
         {
             "type": "Feature",
             "properties": {
-                "Contador": "mdp-g-14",
+                "Contador": "mdp-g-6",
+                "Nombre": "Nahuel Ezequiel Olmos",
+                "Edad": 27,
+                "Año": "2023",
+                "Fecha": "29/08/2023",
+                "cronica": "Nahuel Olmos (27 años) fue aprehendido el 19 de junio de 2023 en la vía pública en estado de excitación y trasladado a la Subcomisaría Casino sin recibir atención médica. Ingresó golpeado y fue alojado solo en una celda, donde se descompensó (la policía alegó intento de suicidio). Fue derivado al HIGA, donde ingresó sin signos vitales y falleció el 29 de agosto de 2023. La causa fue archivada por el fiscal Alejandro Pellegrinelli por inexistencia de delito sin investigar la responsabilidad policial ni cumplir protocolos de salud mental. La familia, acompañada por la CPM, solicitó la nulidad y el desarchivo, pero el Juzgado de Garantías N° 1 y la Cámara de Apelaciones y Garantías confirmaron el archivo en septiembre de 2025.",
+                "Barrio": "",
+                "Direccion": "Subcomisaría Casino, Mar del Plata, Provincia de Buenos Aires",
+                "link": "https://quedigital.com.ar/tag/nahuel-olmos/",
+                "policia_involucrado": "Personal policial de guardia involucrado: Oficial Daniela Cascio, Franco Lalli, Daniel Cepeda, Daniela Sassi, Ivana Valentini, bajo el mando de la jefa María Belén Serra y el segundo jefe Cristian Brito",
+                "fuerza_involucrada": "Policía de la Provincia de Buenos Aires"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -57.541893,
+                    -38.004879
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "Contador": "mdp-g-7",
+                "Nombre": "José Ignacio Sallago",
+                "Edad": 33,
+                "Año": "2023",
+                "Fecha": "22/10/2023",
+                "cronica": "José Ignacio Sallago, atleta y maratonista oriundo de Bahía Blanca residente en Mar del Plata, falleció a las 2 AM tras chocar con su moto Bajaj Rouser 200 contra la puerta del copiloto de una camioneta patrullero Ford Ranger que interpuso su marcha cruzándose en la avenida durante una persecución policial. El operativo se inició al eludir un control policial por circular en una moto con pedido de captura robada previamente (vehículo que había comprado de buena fe para trabajar). El hecho fue investigado bajo la carátula de homicidio culposo a cargo del fiscal Rodolfo Moure. Posteriormente, la Justicia dictó el sobreseimiento del efectivo policial que conducía el patrullero al considerar que actuó en cumplimiento del deber.",
+                "Barrio": "",
+                "Direccion": "Avenida Independencia y Vieytes, Mar del Plata, Provincia de Buenos Aires",
+                "link": " https://quedigital.com.ar/judiciales/persecucion-mortal-sobreseyeron-al-policia-por-la-muerte-de-ignacio-sallago/",
+                "policia_involucrado": "Oficial de policía que conducía la camioneta Ford Ranger patrullero",
+                "fuerza_involucrada": "Policía de la Provincia de Buenos Aires"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -57.569886,
+                    -38.016959
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "Contador": "mdp-g-8",
+                "Nombre": "Walter Gabriel Miracco",
+                "Edad": 25,
+                "Año": "2023",
+                "Fecha": "25/12/2023",
+                "cronica": "Causa penal calificada inicialmente como \"homicidio culposo\" en la Fiscalía N° 11 de Delitos Culposos a cargo del fiscal Pablo Cistoldi, y derivada al CATI para garantizar imparcialidad. Observaciones: La Comisión Provincial por la Memoria (CPM) se presentó como particular damnificado denunciando un uso indebido del móvil policial como arma de encierro, frente a la versión inicial de la fuerza que sostenía que el hecho se debió a una pérdida de control al evadir un control.",
+                "Barrio": "",
+                "Direccion": "Benito Lynch y Castex, Barrio Lomas del Golf, Mar del Plata, Provincia de Buenos Aires",
+                "link": "https://quedigital.com.ar/sociedad/hablo-el-sobreviviente-de-la-persecucion-policial-nos-tiraron-dos-tiros/",
+                "policia_involucrado": "No trascendió (Comisaría Quinta)",
+                "fuerza_involucrada": "Policía de la Provincia de Buenos Aires"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -57.600336,
+                    -38.037264
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "Contador": "mdp-g-9",
+                "Nombre": "Emanuel Márquez",
+                "Edad": 23,
+                "Año": "2024",
+                "Fecha": "16/08/2024",
+                "cronica": "Emanuel Márquez (23 años, reciclador y padre de familia) se encontraba en el Predio de Disposición Final de Residuos de Mar del Plata cuando se desató un incidente violento en el que intervinieron efectivos policiales de consigna. En medio de la confrontación, un oficial de la Policía Bonaerense le disparó a quemarropa en la cabeza. Los compañeros lo trasladaron de urgencia en un vehículo particular al hospital, donde ingresó sin vida. Mientras la versión policial adujo legítima defensa ante un presunto ataque, su familia y testigos denunciaron que Márquez solo tenía un palo de escoba en la mano y exigieron justicia negando el accionar defensivo. La causa penal continuó en investigación judicial hasta ser elevada a juicio oral contra el efectivo imputado por el homicidio.",
+                "Barrio": "",
+                "Direccion": "Predio de Disposición Final de Residuos (Basural), Mar del Plata, Provincia de Buenos Aires",
+                "link": "https://quedigital.com.ar/judiciales/crimen-de-emanuel-marquez-elevaron-a-juicio-la-causa-contra-uno-de-los-policias",
+                "policia_involucrado": "Efectivo policial imputado (disparó en la cabeza; la defensa alegó legítima defensa mientras que la querella y testigos sostienen que la víctima portaba un palo de escoba)",
+                "fuerza_involucrada": "Policía de la Provincia de Buenos Aires"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -57.649207,
+                    -38.066622
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "Contador": "mdp-g-10",
+                "Nombre": "Luciano Quiroga",
+                "Edad": 29,
+                "Año": "2024",
+                "Fecha": "15/11/2024",
+                "cronica": "Luciano Quiroga (29 años), quien se encontraba en situación de calle, fue hallado baleado en la madrugada del 14 de noviembre de 2024 en el barrio Malvinas Argentinas de Mar del Plata. Fue trasladado al HIGA con un disparo en el abdomen/cadera y falleció al día siguiente tras someterse a intervenciones quirúrgicas. Aunque la causa fue caratulada de oficio como homicidio agravado por el uso de arma de fuego bajo la instrucción de la fiscal María Florencia Salas y la Comisaría 6ª, la familia de la víctima reclama justicia y denuncia públicamente sospechas hacia el accionar de la Policía Bonaerense en torno a la agresión armada.",
+                "Barrio": "",
+                "Direccion": "alrededores del Monte Varela -Gascón y 184- en el barrio Coronel Dorrego",
+                "link": " https://quedigital.com.ar/sociedad/homicidio-de-luciano-quiroga-la-familia-reclama-justicia-y-apunta-a-la-policia/",
+                "policia_involucrado": "Efectivos policiales en investigación / Personal del Comando de Patrullas que intervino en el hallazgo (La familia apunta a la policía)",
+                "fuerza_involucrada": "Policía de la Provincia de Buenos Aires (Comisaría Sexta)"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -57.598334,
+                    -37.978781
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "Contador": "mdp-g-11",
+                "Nombre": "Brandon Décima",
+                "Edad": 18,
+                "Año": "2024",
+                "Fecha": "12/12/2024",
+                "cronica": "Brandon Décima (18 años) falleció en la tarde del 12 de diciembre de 2024 tras impactar de frente contra un vehículo particular Toyota Etios en la intersección de las calles Génova y Einstein durante una persecución policial a alta velocidad. El procedimiento comenzó cuando la policía persiguió la moto en la que circulaba junto a un acompañante de la misma edad (quien resultó con heridas graves e internado en el HIGA), alegando una sospecha de robo. Tras el siniestro, la familia desmintió la versión oficial de que la moto fuera robada, aclarando que pertenecía a su madre. La investigación judicial tramitó en la Fiscalía de Delitos Culposos para determinar las responsabilidades del operativo y del choque.",
+                "Barrio": "",
+                "Direccion": "Génova y Einstein, Barrio Colinas de Peralta Ramos, Mar del Plata, Provincia de Buenos Aires",
+                "link": "https://www.lacapitalmdp.com/murio-un-motociclista-al-chocar-un-auto-mientras-escapaba-a-contramano-de-la-policia/",
+                "policia_involucrado": "Personal policial del Comando de Patrullas que intervino en la persecución (imputada preventivamente en la causa por homicidio culposo la conductora del vehículo particular)",
+                "fuerza_involucrada": "Policía de la Provincia de Buenos Aires (Comisaría Tercera / Comando de Patrullas)"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -57.559512,
+                    -38.058979
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "Contador": "mdp-g-12",
                 "Nombre": "Guadalupe Mena",
-                "Edad": 23.0,
+                "Edad": 23,
                 "Año": "2025",
                 "Fecha": "01/01/2025",
                 "cronica": "Guadalupe Mena (23 años, integrante de la Policía Bonaerense) falleció el 1 de enero de 2025 tras recibir un disparo en la cabeza en una vivienda. Inicialmente, su pareja y colega Fabián Vázquez (22) intentó instalar la versión de un accidente mientras limpiaba un arma, pero las pericias balísticas determinaron que el tiro letal provino de su arma reglamentaria. Vázquez fue detenido e imputado por homicidio triplemente agravado (por el vínculo, por mediar violencia de género y por el uso de arma de fuego). A más de un año y medio del femicidio, su familia y agrupaciones de Madres Unidas por el Dolor se han movilizado exigiendo celeridad en la causa y la elevación definitiva a juicio oral.",
@@ -332,23 +286,92 @@
         {
             "type": "Feature",
             "properties": {
-                "Contador": "mdp-g-17",
-                "Nombre": "Claudio Toro Flores",
-                "Edad": 36.0,
-                "Año": "2022",
-                "Fecha": "17/04/2022",
-                "cronica": "Claudio Toro Flores (36 años) fue aprehendido por una contravención menor el 17 de abril de 2022 y alojado en la Comisaría Quinta de Mar del Plata, donde fue hallado sin vida horas después en el sector de calabozos. La versión policial inicial catalogó el hecho como suicidio por ahorcamiento; sin embargo, la familia y la CPM denunciaron severas fallas en el deber de custodia estatal, signos de violencia física previa en el cuerpo y presuntas torturas. La investigación penal preparatoria tramita bajo la carátula de averiguación de causales de muerte a cargo de la Fiscalía de Violencia Institucional, sin contar a la fecha con policías imputados. La familia y organismos de derechos humanos se movilizaron en reiteradas ocasiones exigiendo el apartamiento de la guardia y el cambio de calificación a torturas o abandono de persona seguido de muerte.",
+                "Contador": "mdp-g-13",
+                "Nombre": "Matías Paredes",
+                "Edad": 26,
+                "Año": "2025",
+                "Fecha": "06/02/2025",
+                "cronica": "Matías Paredes (26 años, albañil y padre de una niña) regresaba de madrugada en un Fiat Palio junto a dos amigos tras asistir a la presentación de la camiseta del club Alvarado. Fueron perseguidos y emboscados por cinco policías de la Bonaerense vestidos de civil que circulaban en dos vehículos particulares no identificados y sin patente (un VW Bora y una Ford EcoSport). Creyendo que se trataba de un asalto, los jóvenes intentaron escapar y los efectivos acribillaron el vehículo con al menos siete disparos; Matías recibió cuatro balazos (dos letales en el tórax y la escápula) y falleció poco después. Trascendió que la policía los persiguió y disparó tras confundirlo con el prófugo del crimen de un kiosquero por llevar puesta la camiseta de Alvarado. Los cinco policías fueron detenidos e imputados: Juan Molina por homicidio doblemente agravado (autor del disparo) y los otros cuatro como partícipes necesarios.",
                 "Barrio": "",
-                "Direccion": "Comisaría Quinta (Barrio El Progreso), Mar del Plata, Provincia de Buenos Aires",
-                "link": " Comunicados/Informes de la Comisión Provincial por la Memoria (CPM) | Expediente Fiscalía especializada en Violencia Institucional (Mar del Plata)",
-                "policia_involucrado": "Efectivos policiales de guardia en la Comisaría Quinta (sin imputados ni procesados en el expediente)",
+                "Direccion": "Barrio Bosque Grande (Esquina de Polonia y Fortunato de la Plaza), Mar del Plata, Provincia de Buenos Aires",
+                "link": " https://quedigital.com.ar/judiciales/caso-matias-paredes-rechazan-pedido-de-arresto-domiciliario-para-uno-de-los-policias/",
+                "policia_involucrado": "Juan Molina (imputado como autor del disparo letal) y los efectivos Héctor Murray, Julio Rufino, Yancamil Masía y Emilio Flores (imputados como partícipes necesarios)",
+                "fuerza_involucrada": "Policía de la Provincia de Buenos Aires (Comisaría Décimo Sexta)"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -57.603594,
+                    -38.020429
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "Contador": "mdp-g-14",
+                "Nombre": "Alan Emanuel Romero",
+                "Edad": 21,
+                "Año": "2026",
+                "Fecha": "29/01/2026",
+                "cronica": "Alan Emanuel Romero (21 años) falleció el 29 de enero de 2026 tras impactar de frente con su moto Bajaj Rouser NS200 contra una camioneta patrullero de la Policía Bonaerense en la intersección de la Avenida Luro y Angelelli, en Mar del Plata. El joven había evadido un control vehicular preventivo (por carecer de registro y casco) y, tras girar en la zona del Hipódromo, colisionó de frente contra el móvil que circulaba en sentido contrario. Mientras versiones preliminares intentaron estigmatizarlo como \"motochorro\", la familia rechazó de plano estas acusaciones, remarcando que era un joven sin antecedentes penales que trabajaba honestamente. Asimismo, los allegados denunciaron públicamente presunto abandono de persona y accionar negligente tras el impacto (alegando demora en la asistencia médica y malos tratos mientras agonizaba), quedando la causa penal caratulada como homicidio culposo bajo investigación judicial.",
+                "Barrio": "",
+                "Direccion": "Avenida Luro y Angelelli, Mar del Plata, Provincia de Buenos Aires",
+                "link": " https://quedigital.com.ar/judiciales/piden-cerrar-la-investigacion-y-llevar-a-juicio-al-policia-imputado-por-la-muerte-de-alan-romero/",
+                "policia_involucrado": "Efectivo policial conductor del patrullero involucrado en el choque frontal",
                 "fuerza_involucrada": "Policía de la Provincia de Buenos Aires"
             },
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    -57.552097,
-                    -38.061803
+                    57.624538,
+                    -37.958633
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "Contador": "mdp-g-15",
+                "Nombre": "Iván Lentino",
+                "Edad": 39,
+                "Año": "2026",
+                "Fecha": "23/08/2026",
+                "cronica": "Iván Lentino (39 años, auxiliar de máquinas en buques pesqueros) falleció el 23 de agosto de 2026 en el barrio El Progreso de Mar del Plata durante un operativo policial. El hombre atravesaba un mal momento anímico y se encontraba en la vía pública cuando vecinos llamaron a una ambulancia; posteriormente arribaron varios móviles policiales. Según la denuncia de su madre y testimonios de vecinos, los efectivos habrían ejercido violencia física contra Iván (testigos afirmaron haberlo escuchado gritar que tenía asma y pedir que no le peguen), tras lo cual se desplomó y murió. La causa es investigada por la UFI N° 4 bajo la carátula de averiguación de causales de muerte, mientras la familia exige que se investigue un presunto caso de violencia institucional (\"a la policía se le fue la mano\") y solicita testigos.",
+                "Barrio": "",
+                "Direccion": "Barrio El Progreso (intersección de las calles Talcahuano y Bouchard), Mar del Plata, Provincia de Buenos Aires",
+                "link": " https://quedigital.com.ar/sociedad/sigue-la-busqueda-de-testigos-por-el-caso-ivan-lentino-a-la-policia-se-le-fue-la-mano/ ",
+                "policia_involucrado": "Efectivos policiales intervinientes en el operativo (UFI N° 4 a cargo del fiscal Berlingeri)",
+                "fuerza_involucrada": "Policía de la Provincia de Buenos Aires"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -57.577347,
+                    -38.032316
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "Contador": "mdp-g-16",
+                "Nombre": "Federico Couñago",
+                "Edad": 31,
+                "Año": "2026",
+                "Fecha": "16/09/2026",
+                "cronica": "Federico Couñago (31 años) falleció el 16 de septiembre de 2026 tras permanecer dos meses internado en el HIGA a raíz de las graves heridas sufridas el 14 de julio de 2026. El hecho ocurrió cuando la motocicleta Honda XR 150 cc que conducía por la Avenida Luro (con luz verde a favor) colisionó contra un patrullero de la Policía Bonaerense que cruzó la intersección con calle España en rojo y con la sirena encendida para acudir a un llamado de emergencia. La investigación del siniestro quedó radicada en la Fiscalía de Delitos Culposos a cargo del fiscal Germán Vera Tapia para establecer responsabilidades penales. En tanto, la oficial que conducía el móvil policial fue desafectada mientras la familia denunció falta de contención institucional y exigió justicia en el marco de la causa.",
+                "Barrio": "",
+                "Direccion": "Avenida Luro y España, Mar del Plata, Provincia de Buenos Aires",
+                "link": " https://www.lacapitalmdp.com/murio-un-joven-que-habia-chocado-su-motocicleta-contra-un-patrullero/",
+                "policia_involucrado": "Efectivo policial femenino que conducía el patrullero (desafectada de la fuerza)",
+                "fuerza_involucrada": "Policía de la Provincia de Buenos Aires"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -57.555326,
+                    -37.993814
                 ]
             }
         }
