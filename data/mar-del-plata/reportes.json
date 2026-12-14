@@ -1,49 +1,954 @@
 {
-  "type": "FeatureCollection",
-  "crs": {
-    "type": "name",
-    "properties": {
-      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
-    }
-  },
-  "features": [
-    {
-      "type": "Feature",
-      "properties": {
-        "Contador": "mdp-r-1",
-        "Fecha": "15/3/2026",
-        "Hora": "22:15:00",
-        "Barrio": "Centro",
-        "Direccion": "Avenida Luro y Mitre",
-        "Lugar": "Plaza San Martín",
-        "fuerza_involucrada": "Policía de la Provincia de Buenos Aires",
-        "Nombre": "Hostigamiento - Pedido injustificado de antecedentes - Amenazas verbales",
-        "policia_involucrado": "Efectivos de la Comisaría Primera",
-        "cronica": "Un grupo de jóvenes se encontraba en la plaza cuando dos oficiales se acercaron de forma intimidante exigiendo documentación sin motivo aparente. Ante la pregunta de los jóvenes bajo qué causa legal se realizaba el procedimiento, los oficiales respondieron de manera agresiva con amenazas de traslado a la dependencia por 'averiguación de antecedentes' e insultos."
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [-57.5501, -38.0003]
-      }
+    "type": "FeatureCollection",
+    "crs": {
+        "type": "name",
+        "properties": {
+            "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+        }
     },
-    {
-      "type": "Feature",
-      "properties": {
-        "Contador":  "mdp-r-2",
-        "Fecha": "04/5/2026",
-        "Hora": "18:40:00",
-        "Barrio": "Puerto",
-        "Direccion": "Avenida Edison y Vertiz",
-        "Lugar": "en la vía pública",
-        "fuerza_involucrada": "Prefectura Naval Argentina",
-        "Nombre": "Uso desproporcionado de la fuerza - Detención arbitraria - Impedir filmar",
-        "policia_involucrado": "Efectivos no identificados (sin identificación visible)",
-        "cronica": "Un repartidor fue interceptado al salir de un local por un control de Prefectura. Al cuestionar la violencia del cacheo físico, un transeúnte intentó filmar la situación con su teléfono celular. Los efectivos agredieron verbalmente al testigo e intentaron confiscarle el dispositivo móvil, mientras demoraron al trabajador de manera injustificada durante más de dos horas en el lugar."
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [-57.5615, -38.0354]
-      }
-    }
-  ]
+    "features": [
+        {
+            "type": "Feature",
+            "properties": {
+                "Contador": "mdp-r-1",
+                "Nombre": "GOLPIZA",
+                "Edad": 0,
+                "Año": 2020,
+                "Fecha": "2020-01-22 00:00:00",
+                "cronica": "El Comisario Mayor Christian Marcozzi (jefe de la Jefatura Distrital de Mar del Plata), el oficial subayudante Alan Braian Harkan y el teniente 1° Walter Almaraz sometieron a severas torturas físicas y psicológicas a un joven esposado dentro de una comisaría. El hecho incluyó golpes en la cabeza, tirones de oreja e insultos mientras la víctima permanecía indefensa, quedando grabado en video.",
+                "Barrio": "",
+                "Direccion": "Comisaría / Jefatura Distrital, Mar del Plata",
+                "link": "https://www.facebook.com/frente.antirrepresivomdp/posts/pfbid0CgroxisB2K512GssdyudnsTfcFRsUaznnUhpArb8a9aBYF1RXR8CWGtYFWtxRniYl",
+                "policia_involucrado": "No Identificados",
+                "fuerza_involucrada": "P. BONAERENSE"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -57.581012,
+                    -37.992354
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "Contador": "mdp-r-2",
+                "Nombre": "GOLPIZA, TORTURAS",
+                "Edad": 0,
+                "Año": 2020,
+                "Fecha": "2020-01-22 00:00:00",
+                "cronica": "El entonces jefe de la Policía Departamental de Mar del Plata, comisario mayor Christian Marcozzi, junto al teniente primero Walter Almaraz y un tercer efectivo no identificado, golpearon y torturaron a un hombre colombiano de 30 años que se encontraba aprehendido y esposado en un hotel alojamiento de la calle Gascón al 2000 durante un operativo por robo de celulares. Mientras lo interrogaban bajo amenazas verbales y expresiones xenófobas para que confesara el destino del dinero y los dispositivos, Almaraz le propinó cuatro cachetadas en el rostro y ambos le retorcieron las orejas, en tanto que Marcozzi le apretó las tetillas y lo golpeó en la cara con un guante de goma de limpieza. El hecho quedó registrado en un video viralizado días después, lo que motivó el relevo inmediato de los agentes por parte de la Auditoría General de Asuntos Internos.",
+                "Barrio": "",
+                "Direccion": "Gascón al 1970 (hotel alojamiento), Mar del Plata",
+                "link": "https://www.ellitoral.com/sucesos/desplazan-jefe-policia-mar-plata-apremios-ilegales_0_UbuJhwgorc.html | https://quedigital.com.ar/judiciales/confirmaron-la-condena-del-ex-jefe-de-policia-marcozzi-por-golpear-a-un-detenido/",
+                "policia_involucrado": "No Identificados",
+                "fuerza_involucrada": "P. BONAERENSE"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -57.545716,
+                    -38.008882
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "Contador": "mdp-r-3",
+                "Nombre": "REPRESIÓN EN MOVILIZACIÓN",
+                "Edad": 0,
+                "Año": 2020,
+                "Fecha": "2020-02-27 00:00:00",
+                "cronica": "Unos cincuenta efectivos de la Policía Bonaerense reprimieron brutalmente a un grupo de trabajadores pesqueros precarizados que reclamaban la reincorporación de un compañero sobreseído en una causa judicial armada. La represión en la puerta de la pesquera dejó a varias trabajadoras con heridas de consideración y ensangrentadas.",
+                "Barrio": "",
+                "Direccion": "San Salvador y Alejandro Korn (Puerto), Mar del Plata",
+                "link": "https://quedigital.com.ar/sociedad/puerto-otra-cooperativa-una-causa-judicial-y-un-reclamo-que-termino-con-represion/",
+                "policia_involucrado": "No Identificados",
+                "fuerza_involucrada": "P. BONAERENSE"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -57.560408,
+                    -38.037853
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "Contador": "mdp-r-4",
+                "Nombre": "GOLPIZA, AMENAZAS/AMEDRENTAMIENTO",
+                "Edad": 0,
+                "Año": 2020,
+                "Fecha": "2020-03-30 00:00:00",
+                "cronica": "Dos efectivos de la Policía Bonaerense interceptaron a una pareja de jóvenes en la vía pública durante la cuarentena, los obligaron a arrodillarse y el agente gatilló repetidamente en el rostro del chico mientras los amenazaba. Tras amedrentar a una vecina que intentó intervenir, sustrajeron las pertenencias del joven antes de dejarlos ir.",
+                "Barrio": "",
+                "Direccion": "Soler y Juana Manso (Barrio El Progreso), Mar del Plata",
+                "link": "https://www.andaragencia.org/mar-del-plata-otro-simulacro-de-fusilamiento-en-cuarentena/",
+                "policia_involucrado": "No Identificados",
+                "fuerza_involucrada": "P. BONAERENSE"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -57.583255,
+                    -38.031741
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "Contador": "mdp-r-5",
+                "Nombre": "GOLPIZA",
+                "Edad": 0,
+                "Año": 2020,
+                "Fecha": "2020-06-10 00:00:00",
+                "cronica": "Personal de la Comisaría Sexta agredió y detuvo violentamente a una pareja y a un familiar en una plaza del barrio Florentino Ameghino. La violencia física y verbal continuó luego en el domicilio familiar con la llegada de múltiples patrulleros. Las víctimas estuvieron detenidas hasta ser liberadas un día después.",
+                "Barrio": "",
+                "Direccion": "Plaza del barrio Florentino Ameghino y domicilio familiar, Mar del Plata",
+                "link": "https://quedigital.com.ar/policiales/denuncian-violencia-policial-contra-una-familia-en-una-plaza-del-barrio-ameghino/",
+                "policia_involucrado": "No Identificados",
+                "fuerza_involucrada": "P. BONAERENSE"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -57.624678,
+                    -37.955765
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "Contador": "mdp-r-6",
+                "Nombre": "GOLPIZA",
+                "Edad": 0,
+                "Año": 2020,
+                "Fecha": "2020-09-11 00:00:00",
+                "cronica": "Romina Vergara, madre de Brandon Romero (joven asesinado por la policía), fue agredida con empujones y patadas por efectivos policiales frente a la Comisaría Primera tras recriminarles por el crimen de su hijo. Su hija adolescente también fue agredida y le destruyeron el celular al intentar filmar el ataque.",
+                "Barrio": "",
+                "Direccion": "Frente a la Comisaría Primera, Mar del Plata",
+                "link": "https://www.andaragencia.org/mar-del-plata-policias-golpearon-a-la-madre-de-brandon-romero/",
+                "policia_involucrado": "No Identificados",
+                "fuerza_involucrada": "P. BONAERENSE"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -57.553465,
+                    -37.996560
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "Contador": "mdp-r-7",
+                "Nombre": "GOLPIZA",
+                "Edad": 0,
+                "Año": 2020,
+                "Fecha": "2020-11-30 00:00:00",
+                "cronica": "Dos efectivos de la Policía Bonaerense pertenecientes a la Comisaría 4° agredieron físicamente a dos mujeres trans en la vía pública, provocándole heridas en el rostro a una de ellas. El colectivo Trans Migrantes Mar del Plata denunció que el episodio se enmarca en un hostigamiento diario y sistemático de la fuerza policial en la Zona Roja.",
+                "Barrio": "",
+                "Direccion": "Pedro Luro y Uruguay, Mar del Plata",
+                "link": "https://www.facebook.com/watch/?v=989398284878916",
+                "policia_involucrado": "No Identificados",
+                "fuerza_involucrada": "P. BONAERENSE"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -57.573407,
+                    -37.984639
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "Contador": "mdp-r-8",
+                "Nombre": "AMENAZAS/AMEDRENTAMIENTO",
+                "Edad": 0,
+                "Año": 2020,
+                "Fecha": "2020-12-26 00:00:00",
+                "cronica": "Agentes de la Patrulla Municipal y efectivos policiales agredieron a golpes y desalojaron violentamente a una artesana y a artistas callejeros que realizaban una intervención en la peatonal, destruyendo sus pertenencias y materiales de trabajo.",
+                "Barrio": "",
+                "Direccion": "Peatonal San Martín, Mar del Plata",
+                "link": "https://quedigital.com.ar/cultura/repudian-las-agresiones-contra-una-artesana-y-artistas-callejeros-en-la-peatonal/",
+                "policia_involucrado": "No Identificados",
+                "fuerza_involucrada": "PATRULLA MUNICIPAL, P. BONAERENSE"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -57.544996,
+                    -38.000318
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "Contador": "mdp-r-9",
+                "Nombre": "otro, DETENCION ILEGAL",
+                "Edad": 0,
+                "Año": 2021,
+                "Fecha": "2021-01-20 00:00:00",
+                "cronica": "Efectivos de la Delegación de Investigaciones del Tráfico de Drogas Ilícitas aprehendieron a dos mujeres trans acusadas de comercializar cocaína en la vía pública. Una de las aprehendidas fue trasladada al HIGA para realizarle estudios médicos ante la sospecha de haber ingerido droga, hipótesis que fue descartada. Ambas personas quedaron detenidas y citadas a declarar ante la Justicia.",
+                "Barrio": "",
+                "Direccion": "Av. Luro y Uruguay, Mar del Plata",
+                "link": "https://www.lacapitalmdp.com/dos-trans-quisieron-esconder-entre-las-plantas-la-droga-que-vendian-en-la-zona-roja/",
+                "policia_involucrado": "No Identificados",
+                "fuerza_involucrada": "P. BONAERENSE"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -57.574244,
+                    -37.983481
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "Contador": "mdp-r-10",
+                "Nombre": "TORTURAS, GOLPIZA, DETENCION ILEGAL",
+                "Edad": 0,
+                "Año": 2021,
+                "Fecha": "2021-04-12 00:00:00",
+                "cronica": "Efectivos de la Policía Bonaerense de la Comisaría 4° detuvieron arbitrariamente a un militante del Movimiento Teresa Rodríguez (MTR) por interceder verbalmente a favor de un repartidor a domicilio. Ya dentro de la seccional —sitio histórico que funcionó como ex centro clandestino de detención—, los agentes amedrentaron a la víctima haciéndole escuchar marchas militares, profirieron amenazas explicitly negando la vigencia de derechos, le propinaron golpes en las costillas y se fotografiaron con él esposado a modo de trofeo.",
+                "Barrio": "",
+                "Direccion": "Chile y Alberti (Barrio Bernardino Rivadavia / Comisaría 4°), Mar del Plata",
+                "link": "https://quedigital.com.ar/sociedad/organizaciones-protestaron-en-la-comisaria-cuarta-y-denunciaron-abuso-policial/",
+                "policia_involucrado": "No Identificados",
+                "fuerza_involucrada": "P. BONAERENSE"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -57.581457,
+                    -37.990849
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "Contador": "mdp-r-11",
+                "Nombre": "otro",
+                "Edad": 0,
+                "Año": 2021,
+                "Fecha": "2021-04-14 00:00:00",
+                "cronica": "Un informe judicial detalló que cerca de 150 mujeres trans fueron detenidas y procesadas por venta de estupefacientes en el marco de constantes operativos policiales en la vía pública entre 2014 y 2021. Los procedimientos incluyeron aprehensiones en flagrancia y allanamientos masivos con secuestro de cocaína. Las intervenciones sistemáticas afectaron de forma directa a un colectivo vulnerable expuesto al narcomenudeo.",
+                "Barrio": "",
+                "Direccion": "Avenidas Champagnat y Jara, entre Luro y Rivadavia, Zona Roja, Mar del Plata",
+                "link": "https://www.lacapitalmdp.com/zona-roja-en-8-anos-condenaron-a-150-trans-por-venta-de-droga/",
+                "policia_involucrado": "No Identificados",
+                "fuerza_involucrada": "P. BONAERENSE"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -57.584162,
+                    -37.980315
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "Contador": "mdp-r-12",
+                "Nombre": "REPRESIÓN EN MOVILIZACIÓN",
+                "Edad": 0,
+                "Año": 2021,
+                "Fecha": "2021-04-17 00:00:00",
+                "cronica": "Efectivos del Grupo de Policía Motorizado (GPM) ingresaron con violencia a la casa de la referente de Barrios de Pie, Lorena Quiroga, tras golpear y casi asfixiar hasta el desmayo a su pareja, Javier Aguirre, además de agredir a sus hijos y provocar daños materiales.",
+                "Barrio": "",
+                "Direccion": "190 y Mario Bravo (barrio Las Heras), Mar del Plata",
+                "link": "https://quedigital.com.ar/politica/violencia-contra-militantes-de-barrios-de-pie-piden-informes-a-la-policia-y-la-justicia/",
+                "policia_involucrado": "No Identificados",
+                "fuerza_involucrada": "Grupo de Prevención Motorizado (GPM) de la Policía Bonaerense"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -57.624042,
+                    -38.01923
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "Contador": "mdp-r-13",
+                "Nombre": "GOLPIZA, DETENCION ILEGAL",
+                "Edad": 0,
+                "Año": 2021,
+                "Fecha": "2021-04-17 00:00:00",
+                "cronica": "Seis efectivos del Grupo de Prevención Motorizado (GPM) de la Policía Bonaerense irrumpieron sin orden judicial ni aviso previo en el patio delantero de una vivienda en Mar del Plata, donde agredieron brutalmente a golpes de puño, patadas y con un casco a Javier Aguirre, además de rociar con gas pimienta a su pareja y a sus hijos menores. Aguirre fue posteriormente detenido y mantenido durante horas en el interior de un patrullero en la Comisaría 16°.",
+                "Barrio": "",
+                "Direccion": "Calle Olazar y Mario Bravo, Mar del Plata",
+                "link": "https://www.andaragencia.org/la-cpm-denuncio-violenta-irrupcion-y-golpiza-policial-en-mar-del-plata/",
+                "policia_involucrado": "No Identificados",
+                "fuerza_involucrada": "Grupo de Prevención Motorizado (GPM) de la Policía Bonaerense"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -57.623781,
+                    -38.020035
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "Contador": "mdp-r-14",
+                "Nombre": "DETENCION ILEGAL, GOLPIZA",
+                "Edad": 0,
+                "Año": 2021,
+                "Fecha": "2021-04-24 00:00:00",
+                "cronica": "Personal de la Policía Bonaerense y de Inspección General llevó a cabo un operativo en el centro de la ciudad que derivó en la aprehensión y el hostigamiento hasta la madrugada de tres trabajadores (un artesano y dos músicos callejeros) tras negarse a levantar su puesto de trabajo en la vía pública.",
+                "Barrio": "",
+                "Direccion": "San Martín y Santa Fe (Centro), Mar del Plata",
+                "link": "https://www.elmarplatense.com/tras-detenciones-y-hostigamientos-artistas-callejeros-exigen-politicas-de-inclusion-al-municipio",
+                "policia_involucrado": "No Identificados",
+                "fuerza_involucrada": "P. BONAERENSE, PATRULLA MUNICIPAL"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -57.545339,
+                    -37.999059
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "Contador": "mdp-r-15",
+                "Nombre": "GOLPIZA, REPRESIÓN EN MOVILIZACIÓN",
+                "Edad": 0,
+                "Año": 2021,
+                "Fecha": "2021-07-17 00:00:00",
+                "cronica": "Efectivos de la Policía Bonaerense desplegaron una serie de allanamientos ilegales en el barrio La Herradura tras el homicidio de Lautaro Gómez, irrrumpiendo violentamente en al menos cuatro viviendas. Durante los procedimientos golpearon a los ocupantes —entre ellos una militante del MTR a la que lesionaron tras empujarla contra una silla— y sustrajeron el dinero de su cobro social sin confeccionar ni asentar la correspondiente acta de secuestro.",
+                "Barrio": "",
+                "Direccion": "Barrio La Herradura, Mar del Plata",
+                "link": "https://www.facebook.com/permalink.php?story_fbid=pfbid0F4TtJ5qCma2yPSXi69DgTJC8GuMFyaJhQVtEzNFS3CRUriC3uZHXYW4FTwkBHUUCl&id=100066690691233 https://quedigital.com.ar/policiales/homicidio-en-la-herradura-allanamientos-represion-y-una-casa-incendiada/",
+                "policia_involucrado": "No Identificados",
+                "fuerza_involucrada": "P. BONAERENSE"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -57.642968,
+                    -37.950751
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "Contador": "mdp-r-16",
+                "Nombre": "GOLPIZA",
+                "Edad": 0,
+                "Año": 2021,
+                "Fecha": "2021-08-22 00:00:00",
+                "cronica": "Un efectivo de la Policía Bonaerense fue detenido y desafectado de la fuerza tras golpear a su pareja y retener a su hija menor para impedir que se fuera de la vivienda. El hecho ocurrió en el barrio Alto Camet y la víctima presentaba heridas en el rostro.",
+                "Barrio": "",
+                "Direccion": "Barrio Alto Camet",
+                "link": "https://quedigital.com.ar/policiales/un-policia-golpeo-a-su-pareja-lo-detuvieron-y-lo-desafectaron-de-la-fuerza/",
+                "policia_involucrado": "No Identificados",
+                "fuerza_involucrada": "P. BONAERENSE"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -57.549902,
+                    -37.941971
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "Contador": "mdp-r-17",
+                "Nombre": "REPRESIÓN EN MOVILIZACIÓN",
+                "Edad": 0,
+                "Año": 2021,
+                "Fecha": "2021-10-28 00:00:00",
+                "cronica": "Efectivos de la Policía Federal reprimieron una manifestación de organizaciones sociales frente a la sede del Ministerio de Desarrollo Social de la Nación, arrojando como saldo tres militantes del MTR Histórico detenidos y una manifestante en riesgo de perder la vista por un disparo de bala de goma en el rostro.",
+                "Barrio": "",
+                "Direccion": "Ministerio de Desarrollo Social de la Nación, Mar del Plata",
+                "link": "https://www.facebook.com/CORREPIMarDelPlata/posts/pfbid028epb9BZz6eq9kejQ2oD6XhmJRtydP4zffJwx2sosop5tnLVEJC524JAhnKLP4DGbl",
+                "policia_involucrado": "No Identificados",
+                "fuerza_involucrada": "P. FEDERAL"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -57.546545,
+                    -37.979929
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "Contador": "mdp-r-18",
+                "Nombre": "DESALOJO",
+                "Edad": 0,
+                "Año": 2021,
+                "Fecha": "2021-10-31 00:00:00",
+                "cronica": "Efectivos de la Policía Bonaerense y Prefectura irrumpieron violentamente a patadas y golpes en un taller de mosaiquismo del centro barrial \"Vientos de Libertad\" (MTE), agrediendo a jóvenes y compañeros, en el marco de un operativo tras un robo cometido por un adolescente.",
+                "Barrio": "",
+                "Direccion": "Tierra del Fuego al 3100 (Complejo Centenario), Mar del Plata",
+                "link": "https://quedigital.com.ar/sociedad/centro-barrial-del-centenario-la-contencion-social-por-sobre-la-violencia-policial/",
+                "policia_involucrado": "No Identificados",
+                "fuerza_involucrada": "P. BONAERENSE"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -57.586165,
+                    -37.993124
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "Contador": "mdp-r-19",
+                "Nombre": "DETENCION ILEGAL",
+                "Edad": 0,
+                "Año": 2021,
+                "Fecha": "2021-11-10 00:00:00",
+                "cronica": "Efectivos policiales ingresaron sin orden judicial a una vivienda aduciendo una restricción de acercamiento sobre una jubilada de 73 años. Durante el procedimiento, la oficial subayudante Milagro Belén Álvarez agredió físicamente a la abogada Rosana de los Ángeles Martínez y a su madre Rosa Gil Benítez, amenazándolas e impidiendo la atención médica de la anciana. La abogada fue violentada, despojada de sus pertenencias y detenida arbitrariamente durante varias horas en patrulleros y dependencias policiales.",
+                "Barrio": "",
+                "Direccion": "Av. Fortunato de la Plaza 7024, barrio El Martillo, Mar del Plata",
+                "link": "MESA DE ENTRADAS VIRTUAL  JUZGADO CONTENCIOSO ADMINISTRATIVO N 2: Datos del Expediente\n\nCarátula:  GIL BENITEZ ROSA Y OTROS C/ POLICIA DE LA PROVINCIA DE BUENOS AIRES - MINISTERIO DE SEGURIDAD S/ PRETENSION INDEMNIZATORI\n\nFecha inicio:  11/11/2024\n\nNº de Receptoría:  MP - 32920 - 2024\n\nNº de Expediente:  O - 32618",
+                "policia_involucrado": "No Identificados",
+                "fuerza_involucrada": "P. BONAERENSE"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -57.59231,
+                    -38.027534
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "Contador": "mdp-r-20",
+                "Nombre": "GOLPIZA",
+                "Edad": 0,
+                "Año": 2021,
+                "Fecha": "2021-12-09 00:00:00",
+                "cronica": "Efectivos de la Policía Bonaerense y agentes de Inspección General agredieron a golpes y despojaron de su mercadería a un vendedor ambulante en pleno centro de la ciudad para expulsarlo del espacio público.",
+                "Barrio": "",
+                "Direccion": "Centro (peatonal/vía pública), Mar del Plata",
+                "link": "https://www.facebook.com/watch/?v=1175851696227297",
+                "policia_involucrado": "No Identificados",
+                "fuerza_involucrada": "P. BONAERENSE, PATRULLA MUNICIPAL"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -57.545397,
+                    -37.99973
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "Contador": "mdp-r-21",
+                "Nombre": "REPRESIÓN EN MOVILIZACIÓN",
+                "Edad": 0,
+                "Año": 2024,
+                "Fecha": "2024-02-23 00:00:00",
+                "cronica": "Efectivos de la Prefectura Naval Argentina reprimieron con postas de goma y gases lacrimógenos a trabajadores precarizados de la planta pesquera Fishing Mart S.A. (grupo La Bella) en el Puerto de Mar del Plata, quienes realizaban una protesta gremial junto al SOIP reclamando el cumplimiento de un acuerdo paritario. El operativo federal, supervisado en el lugar por el funcionario nacional Gustavo Jara sin orden judicial previa, dejó como saldo varios trabajadores heridos por perdigones, dos mujeres descompensadas —incluida una dirigente sindical de 61 años golpeada en la cabeza— y generó el masivo repudio de las centrales sindicales (CGT y CTA).",
+                "Barrio": "",
+                "Direccion": "Planta Fishing Mart S.A. (Figueroa Alcorta 1095, cruce con San Salvador, Puerto), Mar del Plata",
+                "link": "https://quedigital.com.ar/sociedad/represion-de-prefectura-en-el-puerto-no-hubo-ninguna-orden-de-un-juez/",
+                "policia_involucrado": "No Identificados",
+                "fuerza_involucrada": "PREFECTURA NAVAL"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -57.551225,
+                    -38.048318
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "Contador": "mdp-r-22",
+                "Nombre": "hostigamiento / amenazas",
+                "Edad": 0,
+                "Año": 2024,
+                "Fecha": "2024-05-17 00:00:00",
+                "cronica": "Efectivos de la Policía Bonaerense y la Patrulla Municipal brindaron custodia durante la instalación de un alambrado por parte de la empresa Rivan S.A. en la UTF Arroyo Lobería. Vecinos y asambleístas autoconvocados se manifestaron en el lugar para frenar el cercamiento del predio público en medio de momentos de tensión y despliegue policial intimidatorio. La resistencia comunitaria logró pausar la obra de vallado.",
+                "Barrio": "",
+                "Direccion": "Ruta 11 Km 540, UTF Arroyo Lobería, Chapadmalal, Mar del Plata",
+                "link": "https://quedigital.com.ar/sociedad/manantiales-otro-operativo-policial-y-tension-por-la-colocacion-del-alambrado/",
+                "policia_involucrado": "No Identificados",
+                "fuerza_involucrada": "P. BONAERENSE\nPATRULLA MUNICIPAL"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -57.638366,
+                    -38.167589
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "Contador": "mdp-r-23",
+                "Nombre": "allanamiento ilegal",
+                "Edad": 0,
+                "Año": 2024,
+                "Fecha": "2024-08-13 00:00:00",
+                "cronica": "Efectivos de fuerzas especiales de la Policía Bonaerense irrumpieron violentamente en una vivienda del barrio San Eduardo de Chapadmalal ejecutando una orden de allanamiento errónea. Durante el operativo, destrozaron accesos, encañonaron a una mujer de 53 años exigiendo la entrega de armas y revolvieron la propiedad. Producto del nivel de estrés y la violencia ejercida en el procedimiento irregular, la víctima sufrió un infarto pocas horas después, debiendo ser internada en el Hospital Houssay.",
+                "Barrio": "",
+                "Direccion": "Barrio San Eduardo de Chapadmalal, Mar del Plata",
+                "link": "https://quedigital.com.ar/sociedad/lo-allanaron-por-error-y-su-pareja-tuvo-un-infarto-es-por-portacion-de-cara/",
+                "policia_involucrado": "No Identificados",
+                "fuerza_involucrada": "P. BONAERENSE"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -57.701863,
+                    -38.205973
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "Contador": "mdp-r-24",
+                "Nombre": "DISPAROS",
+                "Edad": 0,
+                "Año": 2024,
+                "Fecha": "2024-08-16 00:00:00",
+                "cronica": "Fernando, hermano del joven asesinado Emanuel Márquez, resultó herido de bala durante el violento operativo policial en el basural municipal. Sufrió el impacto de una bala de goma cerca del ojo izquierdo y un disparo de arma 9 milímetros en su pierna izquierda. El abogado de la familia solicitó formalmente que el primer policía detenido sea imputado por estas lesiones graves.",
+                "Barrio": "",
+                "Direccion": "Predio de disposición final de residuos municipal (basural), Mar del Plata",
+                "link": "https://quedigital.com.ar/judiciales/crimen-en-el-basural-mas-testimonios-sobre-la-violencia-policial-y-nuevos-pedidos/",
+                "policia_involucrado": "No Identificados",
+                "fuerza_involucrada": "P. BONAERENSE"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -57.650726,
+                    -38.064864
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "Contador": "mdp-r-25",
+                "Nombre": "allanamiento ilegal",
+                "Edad": 0,
+                "Año": 2024,
+                "Fecha": "2024-11-21 00:00:00",
+                "cronica": "Efectivos del Gabinete Técnico Operativo (GTO) de la Comisaría 16° y del Grupo de Apoyo Departamental (GAD) irrumpieron por error en una vivienda del barrio Pueyrredon ejecutando una orden de allanamiento con dirección equivocada emitida en el marco de una causa por robo de motos. Durante el operativo, los agentes destruyeron la entrada, dispararon postas de goma (dejando 21 perdigones en el lugar y provocando graves heridas al perro de la familia), arrojaron gas pimienta en los dormitorios, arrastraron y precintaron a una mujer mientras le apuntaban a la cabeza, golpearon en las costillas y esposaron a su hermano, e insultaron con expresiones discriminatorias a la dueña de casa mientras su hijo de 4 años dormía.",
+                "Barrio": "",
+                "Direccion": "Barrio Pueyrredon, Mar del Plata",
+                "link": "https://quedigital.com.ar/sociedad/vivimos-un-infierno-otro-allanamiento-por-error-disparos-y-golpes/",
+                "policia_involucrado": "No Identificados",
+                "fuerza_involucrada": "P. BONAERENSE"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -57.604782,
+                    -38.027859
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "Contador": "mdp-r-26",
+                "Nombre": "DESALOJO",
+                "Edad": 0,
+                "Año": 2024,
+                "Fecha": "2024-11-22 00:00:00",
+                "cronica": "El intendente de General Pueyrredón, Guillermo Montenegro, difundió a través de sus redes sociales un video institucional en el que se observa un operativo municipal de desalojo contra una pareja en situación de calle que descansaba sobre un colchón en la vía pública. En las imágenes se escucha a un agente afirmar \"Se terminó el diálogo. Basta\" antes de obligar a los ciudadanos a retirarse del lugar y proceder a requisar y retirar sus pertenencias, una estrategia de comunicación oficial que generó un fuerte repudio y críticas de diversos sectores sociales y políticos por la criminalización de la pobreza.",
+                "Barrio": "",
+                "Direccion": "Mar del Plata (ZONA GUEMES)",
+                "link": "https://www.perfil.com/noticias/politica/polemica-en-mar-del-plata-por-el-video-del-intendente-sobre-un-desalojo-de-una-pareja-en-la-calle-se-termino.phtml",
+                "policia_involucrado": "No Identificados",
+                "fuerza_involucrada": "PATRULLA MUNICIPAL"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -57.543337,
+                    -38.017078
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "Contador": "mdp-r-27",
+                "Nombre": "GOLPIZA",
+                "Edad": 0,
+                "Año": 2025,
+                "Fecha": "2025-01-01 00:00:00",
+                "cronica": "E.E.G. denunció que personal municipal encapuchado y una efectiva policial lo agredieron con cachetadas, golpes de puño y patadas mientras dormía, robándole su colcha.",
+                "Barrio": "",
+                "Direccion": "Banco Columbia ubicado en Avenida Luro y Santiago del Estero",
+                "link": "Informe especial CPM (Abril 2025) / IPP-08-00-002016-25[cite: 14]",
+                "policia_involucrado": "No Identificados",
+                "fuerza_involucrada": "PATRULLA MUNICIPAL"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -57.545164,
+                    -37.998956
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "Contador": "mdp-r-28",
+                "Nombre": "GOLPIZA",
+                "Edad": 0,
+                "Año": 2025,
+                "Fecha": "2025-01-03 00:00:00",
+                "cronica": "E.E.G. fue agredido con cachetadas en la cara y cuello por una mujer policía, y amenazado por personal municipal con un decreto que prohibía dormir en la calle y la amenaza de hacerlo desaparecer.",
+                "Barrio": "",
+                "Direccion": "Plaza pública en calle Córdoba y diagonal Alberdi",
+                "link": "Informe especial CPM (Abril 2025) / IPP-08-00-000891-25[cite: 14]",
+                "policia_involucrado": "No Identificados",
+                "fuerza_involucrada": "PATRULLA MUNICIPAL"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -57.545913,
+                    -37.997988
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "Contador": "mdp-r-29",
+                "Nombre": "DETENCION ILEGAL/INJUSTIFICADA\nGOLPIZA",
+                "Edad": 0,
+                "Año": 2025,
+                "Fecha": "2025-01-17 00:00:00",
+                "cronica": "Agentes de la Patrulla Municipal llevaron a cabo un operativo de desalojo contra un hombre de 32 años en situación de calle. Luego de que la persona intentara defenderse agrediendo a un agente y fuera inmediatamente reducida y retenida por dos inspectores, un tercer efectivo de la Patrulla Municipal le asestó un golpe de puño en la cabeza estando inmovilizada, previa aprehensión por parte del Comando de Patrullas de la Policía Bonaerense.",
+                "Barrio": "",
+                "Direccion": "Alsina y Rawson, Mar del Plata",
+                "link": "https://quedigital.com.ar/politica/agentes-municipales-golpearon-a-un-hombre-tras-reducirlo-montenegro-lo-celebro/",
+                "policia_involucrado": "No Identificados",
+                "fuerza_involucrada": "PATRULLA MUNICIPAL\nP. BONAERENSE"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -57.54266,
+                    -38.012449
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "Contador": "mdp-r-30",
+                "Nombre": "GOLPIZA",
+                "Edad": 0,
+                "Año": 2025,
+                "Fecha": "2025-01-27 00:00:00",
+                "cronica": "Una vecina observó un operativo en el que funcionarios municipales maltrataron a dos personas, pateando sus mochilas y tirando al piso a una mujer para esposarla a pesar de tener una discapacidad.",
+                "Barrio": "",
+                "Direccion": "Plaza de avenida Luro y Entre Ríos",
+                "link": "Informe especial CPM (Abril 2025) / IPP 08-00-4316-25[cite: 13]",
+                "policia_involucrado": "No Identificados",
+                "fuerza_involucrada": "PATRULLA MUNICIPAL"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -57.542305,
+                    -38.000421
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "Contador": "mdp-r-31",
+                "Nombre": "GOLPIZA\nAMENAZAS/AMEDRENTAMIENTO\nDETENCION ILEGAL/INJUSTIFICADA",
+                "Edad": 0,
+                "Año": 2026,
+                "Fecha": "2026-01-30 00:00:00",
+                "cronica": "Un cuidacoches de la zona del Paseo Dávila denunció haber sido golpeado en dos oportunidades consecutivas por agentes del Cuerpo de Patrulla Municipal durante operativos de control urbano y labrado de actas contravencionales. Al intentar radicar la denuncia acompañado por una profesional del Patronato de Liberados, la víctima fue aprehendida en la esquina de Córdoba y San Martín por efectivos de la Policía Bonaerense y trasladada a la Comisaría 1° bajo la acusación de generar disturbios en la vía pública. Una revisión médica posterior constató hematomas en el muslo derecho y edemas en ambas manos compatibles con las agresiones denunciadas.",
+                "Barrio": "",
+                "Direccion": "Paseo Dávila y Córdoba y San Martín (Comisaría 1°), Mar del Plata",
+                "link": "https://quedigital.com.ar/judiciales/patrulla-municipal-denunciaron-otra-golpiza-y-la-justicia-hizo-lugar-a-otro-habeas-corpus/",
+                "policia_involucrado": "No Identificados",
+                "fuerza_involucrada": "P. BONAERENSE\nPATRULLA MUNICIPAL"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -57.546905,
+                    -37.999452
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "Contador": "mdp-r-32",
+                "Nombre": "AMENAZAS/AMEDRENTAMIENTO\nDETENCIÓN VIOLENTA",
+                "Edad": 0,
+                "Año": 2026,
+                "Fecha": "2026-02-11 00:00:00",
+                "cronica": "Un cuidacoches del Paseo Dávila —que previamente había obtenido una resolución favorable de habeas corpus tras denunciar golpes y apremios ilegales por parte del Cuerpo de Patrulla Municipal— fue nuevamente aprehendido en un operativo desplegado por inspectores municipales y la Policía Bonaerense. Tras su detención y traslado a la Comisaría 1°, el gobierno municipal encabezado por el intendente Agustín Neme argumentó oficialmente que la víctima \"se autolesionó golpeándose contra el patrullero\", en el marco de una política de amedrentamiento y hostigamiento contra trabajadores informales y personas en situación de calle.",
+                "Barrio": "",
+                "Direccion": "Paseo Dávila (zona céntrica / Comisaría 1°), Mar del Plata",
+                "link": "https://quedigital.com.ar/policiales/patrulla-municipal-volvieron-a-detener-al-cuidacoches-que-denuncio-una-golpiza/",
+                "policia_involucrado": "No Identificados",
+                "fuerza_involucrada": "P. BONAERENSE\nPATRULLA MUNICIPAL"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -57.542263,
+                    -37.995705
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "Contador": "mdp-r-33",
+                "Nombre": "GOLPIZA",
+                "Edad": 0,
+                "Año": 2026,
+                "Fecha": "2026-02-24 00:00:00",
+                "cronica": "Efectivos de la Patrulla Municipal y un agente de la Policía Bonaerense redujeron y agredieron brutalmente a un vecino en la zona oeste de la ciudad tras pedir la identificación de un grupo de jóvenes, provocándole heridas en la cabeza, pérdida del conocimiento y lesiones mandibulares.",
+                "Barrio": "",
+                "Direccion": "20 de Septiembre y Moreno",
+                "link": "https://www.facebook.com/reel/927786319788012 https://www.0223.com.ar/nota/2026-2-27-21-41-0-denunciaron-a-policias-que-golpearon-brutalmente-a-un-chico-en-plena-calle ",
+                "policia_involucrado": "No Identificados",
+                "fuerza_involucrada": "P. BONAERENSE\nPATRULLA MUNICIPAL"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -57553286.0,
+                    -37.996917
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "Contador": "mdp-r-34",
+                "Nombre": "DESALOJO",
+                "Edad": 0,
+                "Año": 2026,
+                "Fecha": "2026-03-12 00:00:00",
+                "cronica": "En el marco del desalojo llevado a cabo en el barrio José Hernández, familiares y defensores reclamaron la relocalización urgente de una mujer con discapacidad afectada por la orden judicial. El operativo policial avanzó sobre el predio sin dar contención ni solución habitacional previa a la persona vulnerable. La situación evidenció la falta de asistencia estatal ante el inminente desmantelamiento de las precarias casillas.",
+                "Barrio": "",
+                "Direccion": "Barrio José Hernández, Mar del Plata",
+                "link": "https://quedigital.com.ar/judiciales/desalojo-en-jose-hernandez-reclaman-la-relocalizacion-de-una-mujer-con-discapacidad/",
+                "policia_involucrado": "No Identificados",
+                "fuerza_involucrada": "P. FEDERAL"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -57.619205,
+                    -37.990542
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "Contador": "mdp-r-35",
+                "Nombre": "DESALOJO",
+                "Edad": 0,
+                "Año": 2026,
+                "Fecha": "2026-03-12 00:00:00",
+                "cronica": "La Policía Federal desplegó un operativo para ejecutar el desalojo de viviendas precarias instaladas bajo líneas de alta tensión en el barrio José Hernández. Durante el procedimiento se procedió al derribo y retiro de construcciones en la franja de seguridad de la Estación Transformadora. El accionar policial afectó a familias vulnerables desprotegidas en el marco de la crisis habitacional en la zona.",
+                "Barrio": "",
+                "Direccion": "Franja de alta tensión, barrio José Hernández, Mar del Plata",
+                "link": "https://quedigital.com.ar/sociedad/amplio-operativo-policial-para-desalojar-casas-instaladas-bajo-lineas-de-alta-tension/",
+                "policia_involucrado": "No Identificados",
+                "fuerza_involucrada": "P. FEDERAL"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -57.616906,
+                    -37.997054
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "Contador": "mdp-r-36",
+                "Nombre": "GOLPIZA",
+                "Edad": 0,
+                "Año": 2026,
+                "Fecha": "2026-03-20 00:00:00",
+                "cronica": "Un subteniente de la Policía Bonaerense insultó, empujó y agredió físicamente a una mujer que acudió a la Comisaría 16° para radicar una denuncia por estafa, luego de negarse a tomar el trámite y reaccionar violentamente al ser filmada.",
+                "Barrio": "",
+                "Direccion": "Comisaría 16°, Mar del Plata",
+                "link": "https://quedigital.com.ar/policiales/investigan-a-un-policia-por-agredir-a-una-mujer-que-fue-a-hacer-una-denuncia/",
+                "policia_involucrado": "No Identificados",
+                "fuerza_involucrada": "P. BONAERENSE"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -57.596475,
+                    -38.020583
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "Contador": "mdp-r-37",
+                "Nombre": "DESTRUCCIÓN DE PUESTOS \nDESALOJO",
+                "Edad": 0,
+                "Año": 2026,
+                "Fecha": "2026-04-16 00:00:00",
+                "cronica": "Efectivos de la Prefectura Naval Argentina y de la Policía Bonaerense desplegaron un operativo conjunto de desalojo y allanamientos en la Feria de la Playa Bristol por orden del Juzgado Federal N° 3 (juez Santiago Inchausti) y la Fiscalía Federal N° 2 (Santiago Eyherabide), tras una denuncia por infracción a la Ley de Marcas radicada por el exintendente Guillermo Montenegro. Durante el procedimiento se concretaron 6 allanamientos, se decomisaron 8.000 productos valuados en $500 millones, se incautaron vehículos y dinero, y se mantuvo demorado al referente del Sivara, Walter Rivero. Tras la requisa, agentes municipales junto a fuerzas de seguridad destruyeron los 170 puestos del paseo comercial con palas mecánicas y camiones durante la madrugada, dejando a 200 familias sin su fuente de trabajo.",
+                "Barrio": "",
+                "Direccion": "Feria de la Playa Bristol (Rivadavia y San Martín), Mar del Plata",
+                "link": "https://quedigital.com.ar/sociedad/la-cta-contra-la-destruccion-de-la-feria-bristol-y-un-modelo-de-ciudad-excluyente/ \n\nhttps://quedigital.com.ar/policiales/numeros-del-desalojo-de-la-feria-bristol-8-mil-productos-por-500-millones/ \n\n https://quedigital.com.ar/policiales/tras-el-operativo-destruyeron-los-puestos-de-la-feria-de-la-bristol-durante-la-madrugada/\n\nhttps://quedigital.com.ar/sociedad/feria-de-la-bristol-el-sivara-acuso-una-maniobra-de-campana-politica-y-violencia-estatal/",
+                "policia_involucrado": "No Identificados",
+                "fuerza_involucrada": "P. BONAERENSE\nPATRULLA MUNICIPAL\nPREFECTURA"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -57.542037,
+                    -38.020870
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "Contador": "mdp-r-38",
+                "Nombre": "AMEDRENTAMIENTOS\nAPREHENSIONES",
+                "Edad": 0,
+                "Año": 2026,
+                "Fecha": "2026-05-29 00:00:00",
+                "cronica": "luego de algunos minutos de desorden en la vía pública por un conflicto entre los cuidacoches y los trabajadores de un local gastronómico, diferentes patrulleros y móviles de la Patrulla Municipal se presentaron en la zona, y en ese instante se descontroló la situación: hombres esposados y otros que le suplicaban a las autoridades que los liberaran.",
+                "Barrio": "",
+                "Direccion": "Castelli entre Alvear y Güemes",
+                "link": "https://www.0223.com.ar/nota/2026-5-29-17-55-0-corridas-aprehensiones-y-caos-en-pleno-guemes-cuidacoches-se-enfrentaron-con-la-policia ",
+                "policia_involucrado": "No Identificados",
+                "fuerza_involucrada": "PATRULLA MUNICIPAL"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -57.540681,
+                    -38.016013
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "Contador": "mdp-r-39",
+                "Nombre": "protesta social\nreclamo de seguridad\ncambio de cúpula policial",
+                "Edad": 0,
+                "Año": 2026,
+                "Fecha": "2026-08-05 00:00:00",
+                "cronica": "Vecinos autoconvocados y familiares de víctimas de homicidio (incluyendo allegados de Mailén Antonich, Ricardo Ruiz y Alberto Rodríguez) protagonizaron una masiva movilización frente a la Estación Departamental de Policía de Mar del Plata para exigir mayores medidas de prevención y seguridad, derribando vallas de contención y reclamando la remoción de la cúpula policial tras una serie de crímenes. Ante la escalada de tensiones y reclamos dirigidos tanto al gobierno provincial como al municipal (liderado por el intendente Agustín Neme), las autoridades provinciales confirmaron cambios en la conducción de la fuerza en el distrito, mientras funcionarios del área de seguridad cuestionaron la ejecución de fondos asignados al municipio para equipamiento y tecnología.",
+                "Barrio": "",
+                "Direccion": "Estación Departamental de Policía, Mar del Plata",
+                "link": "https://www.pagina12.com.ar/2026/08/05/vecinos-de-mar-del-plata-reclamaron-por-seguridad-el-ministro-de-seguridad-confirmo-un-cambio-en-la-cupula-policial/",
+                "policia_involucrado": "No Identificados",
+                "fuerza_involucrada": "ministerio de seguridad bonaerense\nejecutivo municipal \nP. BONAERENSE"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -57.548221,
+                    -38.007745
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "Contador": "mdp-r-40",
+                "Nombre": "AMEDRENTAMIENTOS\nAPREHENSIONES\nDISPAROS",
+                "Edad": 0,
+                "Año": 2026,
+                "Fecha": "2026-10-30 00:00:00",
+                "cronica": "Operativo durante la noche que incluyó una persecución de varios móviles de la Patrulla Municipal contra un grupo de motos. Fue en ese marco donde, según informaron desde el gobierno municipal mediante un parte de prensa, siete agentes municipales realizaron un total de 214 disparos de sus armas menos letales. En total, detallaron, usaron 186 proyectiles de gas pimienta y 28 cinéticos de polímero.",
+                "Barrio": "",
+                "Direccion": "Avenida Peralta Ramos y Avenida Fortunato de la Plaza",
+                "link": "https://quedigital.com.ar/judiciales/patrulla-municipal-la-cpm-volvio-a-la-justicia-por-los-214-disparos-en-un-operativo/\n\nhttps://puntonoticias.com/la-patrulla-municipal-disparo-armas-no-letales-contra-una-caravana-de-motos/",
+                "policia_involucrado": "No Identificados",
+                "fuerza_involucrada": "PATRULLA MUNICIPAL"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -57.58771,
+                    -38.032433
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "Contador": "mdp-r-41",
+                "Nombre": "GOLPIZA\nDESALOJO",
+                "Edad": 0,
+                "Año": 2026,
+                "Fecha": "2026-11-28 00:00:00",
+                "cronica": "Operativo conjunto de la patrulla municpal y la policia bonaerense para desalojar a un grupo de gente en situacion de calle que dormia en el cajero del banco credicoop de independencia entre Belgrano y Rivadavia. La patrulla municipal procedio a levantar a la gente mediante golpes y amenazas, ante la reaccion de algunas de las personas agredidas se generalizaron los golpes y los maltratos hacia todas las personas en situacin de calle presentes. la policia de la provincia intervino deteniendo a una persona que fue liberada horas despues. Algunos efectivos de la comisaria primera protestaron e increparon a los agentes de la patrulla municipal por sus acciones. Uno de los agredidos refirióv que lo amenzazaron y golpearon explicitamente por aparecer en reels de instagram denunciando las vejaciones ejercidad por el cuerpo de patrulla municipal.",
+                "Barrio": "",
+                "Direccion": "Independencia entre San Martín y Rivadavia",
+                "link": "https://www.instagram.com/reels/DgXhRxgxupK/ Testimonios de los involucrados y video periodistico.",
+                "policia_involucrado": "No Identificados",
+                "fuerza_involucrada": "P. BONAERENSE\nPATRULLA MUNICIPAL"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -57.554005,
+                    -37.997729
+                ]
+            }
+        }
+    ]
 }
