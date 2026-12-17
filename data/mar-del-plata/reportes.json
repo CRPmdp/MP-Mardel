@@ -11,6 +11,29 @@
             "type": "Feature",
             "properties": {
                 "Contador": "mdp-r-1",
+                "Nombre": "VIOLENCIA FÍSICA \nAPREMIOS ILEGALES \nABUSO DE AUTORIDAD",
+                "Edad": 0,
+                "Año": 2020,
+                "Fecha": "2020-01-01 00:00:00",
+                "cronica": "El exjefe de la Policía Departamental de Mar del Plata, el comisario mayor Christian Marcozzi, fue condenado a la pena de tres años de prisión de ejecución condicional e inhabilitación especial tras ser hallado responsable de agredir físicamente a un detenido que se encontraba esposado e inmovilizado dentro de una dependencia policial. El hecho, registrado originalmente en enero de 2020 y difundido públicamente a través de un video, motivó en su momento su relevamiento inmediato de la cúpula de la fuerza por parte del Ministerio de Seguridad provincial.",
+                "Barrio": "",
+                "Direccion": "Mar del Plata",
+                "link": "https://quedigital.com.ar/judiciales/condenaron-al-ex-jefe-de-policia-marcozzi-por-golpear-a-un-detenido/ \n\nhttps://www.infobrisas.com/noticias/2025/05/19/81346-tres-anos-de-prision-condicional-para-exjefe-policial-por-golpear-a-detenido-que-estaba-esposado/",
+                "policia_involucrado": "Comisario mayor christian marcozzi.",
+                "fuerza_involucrada": "P. BONAERENSE"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -57.54715,
+                    -38.00735
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "Contador": "mdp-r-2",
                 "Nombre": "GOLPIZA",
                 "Edad": 0,
                 "Año": 2020,
@@ -19,7 +42,7 @@
                 "Barrio": "",
                 "Direccion": "Comisaría / Jefatura Distrital, Mar del Plata",
                 "link": "https://www.facebook.com/frente.antirrepresivomdp/posts/pfbid0CgroxisB2K512GssdyudnsTfcFRsUaznnUhpArb8a9aBYF1RXR8CWGtYFWtxRniYl",
-                "policia_involucrado": "No Identificados",
+                "policia_involucrado": "No identificados.",
                 "fuerza_involucrada": "P. BONAERENSE"
             },
             "geometry": {
@@ -33,7 +56,7 @@
         {
             "type": "Feature",
             "properties": {
-                "Contador": "mdp-r-2",
+                "Contador": "mdp-r-3",
                 "Nombre": "GOLPIZA, TORTURAS",
                 "Edad": 0,
                 "Año": 2020,
@@ -42,7 +65,7 @@
                 "Barrio": "",
                 "Direccion": "Gascón al 1970 (hotel alojamiento), Mar del Plata",
                 "link": "https://www.ellitoral.com/sucesos/desplazan-jefe-policia-mar-plata-apremios-ilegales_0_UbuJhwgorc.html | https://quedigital.com.ar/judiciales/confirmaron-la-condena-del-ex-jefe-de-policia-marcozzi-por-golpear-a-un-detenido/",
-                "policia_involucrado": "No Identificados",
+                "policia_involucrado": "No identificados.",
                 "fuerza_involucrada": "P. BONAERENSE"
             },
             "geometry": {
@@ -56,7 +79,7 @@
         {
             "type": "Feature",
             "properties": {
-                "Contador": "mdp-r-3",
+                "Contador": "mdp-r-4",
                 "Nombre": "REPRESIÓN EN MOVILIZACIÓN",
                 "Edad": 0,
                 "Año": 2020,
@@ -65,7 +88,7 @@
                 "Barrio": "",
                 "Direccion": "San Salvador y Alejandro Korn (Puerto), Mar del Plata",
                 "link": "https://quedigital.com.ar/sociedad/puerto-otra-cooperativa-una-causa-judicial-y-un-reclamo-que-termino-con-represion/",
-                "policia_involucrado": "No Identificados",
+                "policia_involucrado": "No hay imputados.",
                 "fuerza_involucrada": "P. BONAERENSE"
             },
             "geometry": {
@@ -79,7 +102,30 @@
         {
             "type": "Feature",
             "properties": {
-                "Contador": "mdp-r-4",
+                "Contador": "mdp-r-5",
+                "Nombre": "DETENCION ILEGAL",
+                "Edad": 0,
+                "Año": 2020,
+                "Fecha": "2020-03-20 00:00:00",
+                "cronica": "Tres adolescentes (dos de ellos menores de 16 años) fueron interceptados y privados de la libertad de madrugada en la vía pública por efectivos de la Comisaría Segunda en el inicio de la cuarentena obligatoria. Sufrieron maltratos físicos y verbales tanto en la detención como en la seccional, sin ser revisados por un médico e incumpliendo el protocolo del Centro de Admisión y Derivación (CAD).",
+                "Barrio": "",
+                "Direccion": "Vía pública (jurisdicción Comisaría Segunda), Mar del Plata",
+                "link": "https://quedigital.com.ar/sociedad/cuarentena-la-comision-por-la-memoria-denuncio-casos-de-violencia-policial/",
+                "policia_involucrado": "No hay imputados.",
+                "fuerza_involucrada": "P. BONAERENSE"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -57.54898678,
+                    -38.0120314
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "Contador": "mdp-r-6",
                 "Nombre": "GOLPIZA, AMENAZAS/AMEDRENTAMIENTO",
                 "Edad": 0,
                 "Año": 2020,
@@ -88,7 +134,7 @@
                 "Barrio": "",
                 "Direccion": "Soler y Juana Manso (Barrio El Progreso), Mar del Plata",
                 "link": "https://www.andaragencia.org/mar-del-plata-otro-simulacro-de-fusilamiento-en-cuarentena/",
-                "policia_involucrado": "No Identificados",
+                "policia_involucrado": "No hay registros públicos de los imputados.",
                 "fuerza_involucrada": "P. BONAERENSE"
             },
             "geometry": {
@@ -102,7 +148,7 @@
         {
             "type": "Feature",
             "properties": {
-                "Contador": "mdp-r-5",
+                "Contador": "mdp-r-7",
                 "Nombre": "GOLPIZA",
                 "Edad": 0,
                 "Año": 2020,
@@ -111,7 +157,7 @@
                 "Barrio": "",
                 "Direccion": "Plaza del barrio Florentino Ameghino y domicilio familiar, Mar del Plata",
                 "link": "https://quedigital.com.ar/policiales/denuncian-violencia-policial-contra-una-familia-en-una-plaza-del-barrio-ameghino/",
-                "policia_involucrado": "No Identificados",
+                "policia_involucrado": "No hay registros públicos de los imputados.",
                 "fuerza_involucrada": "P. BONAERENSE"
             },
             "geometry": {
@@ -125,7 +171,7 @@
         {
             "type": "Feature",
             "properties": {
-                "Contador": "mdp-r-6",
+                "Contador": "mdp-r-8",
                 "Nombre": "GOLPIZA",
                 "Edad": 0,
                 "Año": 2020,
@@ -134,7 +180,7 @@
                 "Barrio": "",
                 "Direccion": "Frente a la Comisaría Primera, Mar del Plata",
                 "link": "https://www.andaragencia.org/mar-del-plata-policias-golpearon-a-la-madre-de-brandon-romero/",
-                "policia_involucrado": "No Identificados",
+                "policia_involucrado": "No hay imputados.",
                 "fuerza_involucrada": "P. BONAERENSE"
             },
             "geometry": {
@@ -148,7 +194,7 @@
         {
             "type": "Feature",
             "properties": {
-                "Contador": "mdp-r-7",
+                "Contador": "mdp-r-9",
                 "Nombre": "GOLPIZA",
                 "Edad": 0,
                 "Año": 2020,
@@ -157,7 +203,7 @@
                 "Barrio": "",
                 "Direccion": "Pedro Luro y Uruguay, Mar del Plata",
                 "link": "https://www.facebook.com/watch/?v=989398284878916",
-                "policia_involucrado": "No Identificados",
+                "policia_involucrado": "No identificados.",
                 "fuerza_involucrada": "P. BONAERENSE"
             },
             "geometry": {
@@ -171,7 +217,7 @@
         {
             "type": "Feature",
             "properties": {
-                "Contador": "mdp-r-8",
+                "Contador": "mdp-r-10",
                 "Nombre": "AMENAZAS/AMEDRENTAMIENTO",
                 "Edad": 0,
                 "Año": 2020,
@@ -180,7 +226,7 @@
                 "Barrio": "",
                 "Direccion": "Peatonal San Martín, Mar del Plata",
                 "link": "https://quedigital.com.ar/cultura/repudian-las-agresiones-contra-una-artesana-y-artistas-callejeros-en-la-peatonal/",
-                "policia_involucrado": "No Identificados",
+                "policia_involucrado": "No identificados.",
                 "fuerza_involucrada": "PATRULLA MUNICIPAL, P. BONAERENSE"
             },
             "geometry": {
@@ -194,8 +240,8 @@
         {
             "type": "Feature",
             "properties": {
-                "Contador": "mdp-r-9",
-                "Nombre": "otro, DETENCION ILEGAL",
+                "Contador": "mdp-r-11",
+                "Nombre": "OTRO, DETENCION ILEGAL",
                 "Edad": 0,
                 "Año": 2021,
                 "Fecha": "2021-01-20 00:00:00",
@@ -203,7 +249,7 @@
                 "Barrio": "",
                 "Direccion": "Av. Luro y Uruguay, Mar del Plata",
                 "link": "https://www.lacapitalmdp.com/dos-trans-quisieron-esconder-entre-las-plantas-la-droga-que-vendian-en-la-zona-roja/",
-                "policia_involucrado": "No Identificados",
+                "policia_involucrado": "No identificados.",
                 "fuerza_involucrada": "P. BONAERENSE"
             },
             "geometry": {
@@ -217,7 +263,7 @@
         {
             "type": "Feature",
             "properties": {
-                "Contador": "mdp-r-10",
+                "Contador": "mdp-r-12",
                 "Nombre": "TORTURAS, GOLPIZA, DETENCION ILEGAL",
                 "Edad": 0,
                 "Año": 2021,
@@ -226,7 +272,7 @@
                 "Barrio": "",
                 "Direccion": "Chile y Alberti (Barrio Bernardino Rivadavia / Comisaría 4°), Mar del Plata",
                 "link": "https://quedigital.com.ar/sociedad/organizaciones-protestaron-en-la-comisaria-cuarta-y-denunciaron-abuso-policial/",
-                "policia_involucrado": "No Identificados",
+                "policia_involucrado": "No identificados.",
                 "fuerza_involucrada": "P. BONAERENSE"
             },
             "geometry": {
@@ -240,8 +286,8 @@
         {
             "type": "Feature",
             "properties": {
-                "Contador": "mdp-r-11",
-                "Nombre": "otro",
+                "Contador": "mdp-r-13",
+                "Nombre": "OTRO",
                 "Edad": 0,
                 "Año": 2021,
                 "Fecha": "2021-04-14 00:00:00",
@@ -249,7 +295,7 @@
                 "Barrio": "",
                 "Direccion": "Avenidas Champagnat y Jara, entre Luro y Rivadavia, Zona Roja, Mar del Plata",
                 "link": "https://www.lacapitalmdp.com/zona-roja-en-8-anos-condenaron-a-150-trans-por-venta-de-droga/",
-                "policia_involucrado": "No Identificados",
+                "policia_involucrado": "No identificados.",
                 "fuerza_involucrada": "P. BONAERENSE"
             },
             "geometry": {
@@ -263,7 +309,7 @@
         {
             "type": "Feature",
             "properties": {
-                "Contador": "mdp-r-12",
+                "Contador": "mdp-r-14",
                 "Nombre": "REPRESIÓN EN MOVILIZACIÓN",
                 "Edad": 0,
                 "Año": 2021,
@@ -272,7 +318,7 @@
                 "Barrio": "",
                 "Direccion": "190 y Mario Bravo (barrio Las Heras), Mar del Plata",
                 "link": "https://quedigital.com.ar/politica/violencia-contra-militantes-de-barrios-de-pie-piden-informes-a-la-policia-y-la-justicia/",
-                "policia_involucrado": "No Identificados",
+                "policia_involucrado": "No identificados.",
                 "fuerza_involucrada": "Grupo de Prevención Motorizado (GPM) de la Policía Bonaerense"
             },
             "geometry": {
@@ -286,7 +332,7 @@
         {
             "type": "Feature",
             "properties": {
-                "Contador": "mdp-r-13",
+                "Contador": "mdp-r-15",
                 "Nombre": "GOLPIZA, DETENCION ILEGAL",
                 "Edad": 0,
                 "Año": 2021,
@@ -295,21 +341,21 @@
                 "Barrio": "",
                 "Direccion": "Calle Olazar y Mario Bravo, Mar del Plata",
                 "link": "https://www.andaragencia.org/la-cpm-denuncio-violenta-irrupcion-y-golpiza-policial-en-mar-del-plata/",
-                "policia_involucrado": "No Identificados",
+                "policia_involucrado": "No identificados.",
                 "fuerza_involucrada": "Grupo de Prevención Motorizado (GPM) de la Policía Bonaerense"
             },
             "geometry": {
                 "type": "Point",
                 "coordinates": [
                     -57.623781,
-                    -38.020035
+                    -38.0200350
                 ]
             }
         },
         {
             "type": "Feature",
             "properties": {
-                "Contador": "mdp-r-14",
+                "Contador": "mdp-r-16",
                 "Nombre": "DETENCION ILEGAL, GOLPIZA",
                 "Edad": 0,
                 "Año": 2021,
@@ -318,7 +364,7 @@
                 "Barrio": "",
                 "Direccion": "San Martín y Santa Fe (Centro), Mar del Plata",
                 "link": "https://www.elmarplatense.com/tras-detenciones-y-hostigamientos-artistas-callejeros-exigen-politicas-de-inclusion-al-municipio",
-                "policia_involucrado": "No Identificados",
+                "policia_involucrado": "No identificados.",
                 "fuerza_involucrada": "P. BONAERENSE, PATRULLA MUNICIPAL"
             },
             "geometry": {
@@ -332,7 +378,7 @@
         {
             "type": "Feature",
             "properties": {
-                "Contador": "mdp-r-15",
+                "Contador": "mdp-r-17",
                 "Nombre": "GOLPIZA, REPRESIÓN EN MOVILIZACIÓN",
                 "Edad": 0,
                 "Año": 2021,
@@ -341,7 +387,7 @@
                 "Barrio": "",
                 "Direccion": "Barrio La Herradura, Mar del Plata",
                 "link": "https://www.facebook.com/permalink.php?story_fbid=pfbid0F4TtJ5qCma2yPSXi69DgTJC8GuMFyaJhQVtEzNFS3CRUriC3uZHXYW4FTwkBHUUCl&id=100066690691233 https://quedigital.com.ar/policiales/homicidio-en-la-herradura-allanamientos-represion-y-una-casa-incendiada/",
-                "policia_involucrado": "No Identificados",
+                "policia_involucrado": "No identificados.",
                 "fuerza_involucrada": "P. BONAERENSE"
             },
             "geometry": {
@@ -355,7 +401,7 @@
         {
             "type": "Feature",
             "properties": {
-                "Contador": "mdp-r-16",
+                "Contador": "mdp-r-18",
                 "Nombre": "GOLPIZA",
                 "Edad": 0,
                 "Año": 2021,
@@ -364,7 +410,7 @@
                 "Barrio": "",
                 "Direccion": "Barrio Alto Camet",
                 "link": "https://quedigital.com.ar/policiales/un-policia-golpeo-a-su-pareja-lo-detuvieron-y-lo-desafectaron-de-la-fuerza/",
-                "policia_involucrado": "No Identificados",
+                "policia_involucrado": "No identificados.",
                 "fuerza_involucrada": "P. BONAERENSE"
             },
             "geometry": {
@@ -378,7 +424,7 @@
         {
             "type": "Feature",
             "properties": {
-                "Contador": "mdp-r-17",
+                "Contador": "mdp-r-19",
                 "Nombre": "REPRESIÓN EN MOVILIZACIÓN",
                 "Edad": 0,
                 "Año": 2021,
@@ -387,7 +433,7 @@
                 "Barrio": "",
                 "Direccion": "Ministerio de Desarrollo Social de la Nación, Mar del Plata",
                 "link": "https://www.facebook.com/CORREPIMarDelPlata/posts/pfbid028epb9BZz6eq9kejQ2oD6XhmJRtydP4zffJwx2sosop5tnLVEJC524JAhnKLP4DGbl",
-                "policia_involucrado": "No Identificados",
+                "policia_involucrado": "No identificados.",
                 "fuerza_involucrada": "P. FEDERAL"
             },
             "geometry": {
@@ -401,7 +447,7 @@
         {
             "type": "Feature",
             "properties": {
-                "Contador": "mdp-r-18",
+                "Contador": "mdp-r-20",
                 "Nombre": "DESALOJO",
                 "Edad": 0,
                 "Año": 2021,
@@ -410,7 +456,7 @@
                 "Barrio": "",
                 "Direccion": "Tierra del Fuego al 3100 (Complejo Centenario), Mar del Plata",
                 "link": "https://quedigital.com.ar/sociedad/centro-barrial-del-centenario-la-contencion-social-por-sobre-la-violencia-policial/",
-                "policia_involucrado": "No Identificados",
+                "policia_involucrado": "No identificados.",
                 "fuerza_involucrada": "P. BONAERENSE"
             },
             "geometry": {
@@ -424,7 +470,7 @@
         {
             "type": "Feature",
             "properties": {
-                "Contador": "mdp-r-19",
+                "Contador": "mdp-r-21",
                 "Nombre": "DETENCION ILEGAL",
                 "Edad": 0,
                 "Año": 2021,
@@ -433,7 +479,7 @@
                 "Barrio": "",
                 "Direccion": "Av. Fortunato de la Plaza 7024, barrio El Martillo, Mar del Plata",
                 "link": "MESA DE ENTRADAS VIRTUAL  JUZGADO CONTENCIOSO ADMINISTRATIVO N 2: Datos del Expediente\n\nCarátula:  GIL BENITEZ ROSA Y OTROS C/ POLICIA DE LA PROVINCIA DE BUENOS AIRES - MINISTERIO DE SEGURIDAD S/ PRETENSION INDEMNIZATORI\n\nFecha inicio:  11/11/2024\n\nNº de Receptoría:  MP - 32920 - 2024\n\nNº de Expediente:  O - 32618",
-                "policia_involucrado": "No Identificados",
+                "policia_involucrado": "No identificados.",
                 "fuerza_involucrada": "P. BONAERENSE"
             },
             "geometry": {
@@ -447,7 +493,7 @@
         {
             "type": "Feature",
             "properties": {
-                "Contador": "mdp-r-20",
+                "Contador": "mdp-r-22",
                 "Nombre": "GOLPIZA",
                 "Edad": 0,
                 "Año": 2021,
@@ -456,7 +502,7 @@
                 "Barrio": "",
                 "Direccion": "Centro (peatonal/vía pública), Mar del Plata",
                 "link": "https://www.facebook.com/watch/?v=1175851696227297",
-                "policia_involucrado": "No Identificados",
+                "policia_involucrado": "No identificados.",
                 "fuerza_involucrada": "P. BONAERENSE, PATRULLA MUNICIPAL"
             },
             "geometry": {
@@ -470,7 +516,145 @@
         {
             "type": "Feature",
             "properties": {
-                "Contador": "mdp-r-21",
+                "Contador": "mdp-r-23",
+                "Nombre": "AMENAZAS/AMEDRENTAMIENTO",
+                "Edad": 0,
+                "Año": 2022,
+                "Fecha": "2022-01-15 00:00:00",
+                "cronica": "Efectivos de la UTOI (Unidad Táctica de Operaciones Inmediatas de la Policía Bonaerense) interceptaron y hostigaron a un grupo de jóvenes que se dirigían a bailar. Durante el procedimiento, una agente de la fuerza —tras retirarse su identificación de la indumentaria— amenazó verbalmente y llevó su mano al arma de fuego reglamentaria contra una mujer que filmaba el operativo para registrar el accionar policial.",
+                "Barrio": "",
+                "Direccion": "San Martín y Buenos Aires (Centro), Mar del Plata",
+                "link": "https://www.facebook.com/watch/?v=324386602907641",
+                "policia_involucrado": "No quisieron identificarse.",
+                "fuerza_involucrada": "U.T.O.I (BONAERENSE)\nP. BONAERENSE"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -57.541894,
+                    -38.001738
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "Contador": "mdp-r-24",
+                "Nombre": "REPRESIÓN EN MOVILIZACIÓN",
+                "Edad": 0,
+                "Año": 2022,
+                "Fecha": "2022-04-04 00:00:00",
+                "cronica": "Efectivos del cuerpo de Infantería de la Policía Bonaerense y personal de la Prefectura Naval Argentina desplegaron un operativo represivo con disparo de postas de goma y lanzamiento de gas lacrimógeno contra familiares y vecinos que se manifestaban frente a un jardín de infantes exigiendo justicia tras una denuncia por abuso sexual infantil. Como consecuencia del accionar policial, el padre del menor denunciante y otros vecinos resultaron heridos por impactos de perdigones de goma y afectados por gases.",
+                "Barrio": "",
+                "Direccion": "Av. Mario Bravo al 5700 (Jardín N° 919), Mar del Plata",
+                "link": "https://quedigital.com.ar/policiales/denuncia-de-abuso-incidentes-y-represion-frente-a-un-jardin-de-infantes-de-mar-del-plata/",
+                "policia_involucrado": "No identificados.",
+                "fuerza_involucrada": "P. BONAERENSE, PREFECTURA"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -57.590489,
+                    -38.045725
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "Contador": "mdp-r-25",
+                "Nombre": "GOLPIZA\nAMENAZAS/AMEDRENTAMIENTO",
+                "Edad": 0,
+                "Año": 2022,
+                "Fecha": "2022-05-01 00:00:00",
+                "cronica": "Efectivos de la Policía Bonaerense de la Comisaría 1° interceptaron a un joven de 25 años a la salida de un boliche, reduciéndolo violentamente mediante un tacle, arrojándolo al suelo y presionando su cabeza con la rodilla. Durante el traslado en el patrullero, el móvil frenó a dos cuadras del lugar y los agentes le propinaron una golpiza generalizada por todo el cuerpo, además de someterlo a amenazas y maltratos en la seccional policial.",
+                "Barrio": "",
+                "Direccion": "Belgrano y Av. Independencia (Boliche Edad Media), Mar del Plata",
+                "link": "https://quedigital.com.ar/sociedad/lo-detuvieron-a-la-salida-del-boliche-edad-media-y-denuncio-golpes/",
+                "policia_involucrado": "No identificados.",
+                "fuerza_involucrada": "P. BONAERENSE"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -57.555035,
+                    -37.997476
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "Contador": "mdp-r-26",
+                "Nombre": "DESALOJO",
+                "Edad": 0,
+                "Año": 2023,
+                "Fecha": "2023-04-04 00:00:00",
+                "cronica": "Se ordenó un desalojo el día 4 de abril de una toma de terrenos en el barrio Las Heras de Mar del Plata, con un fuerte operativo policial (con alrededor de 250 efectivos dispuestos) con varias cuadras completamente bloqueadas para la circulación. Y luego de un primer ingreso de personal de la Secretaría de Desarrollo Social que habló con las personas que permanecían en el lugar, avanzaron las maquinarias de distintas dependencias municipales para arrasar con las estructuras que habían quedado montadas.",
+                "Barrio": "",
+                "Direccion": "Predio entre calles Fortunato de la Plaza y Tetamanti (barrio Las heras)",
+                "link": "Toma en Las Heras: las familias abandonaron el terreno ante un fuerte despliegue policial\n\nhttps://quedigital.com.ar/judiciales/casi-cien-personas-imputadas-por-la-toma-en-las-heras-como-sigue-la-causa/",
+                "policia_involucrado": "No identificados.",
+                "fuerza_involucrada": "P. BONAERENSE"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -57.606088,
+                    -38.017742
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "Contador": "mdp-r-27",
+                "Nombre": "DESALOJO",
+                "Edad": 0,
+                "Año": 2023,
+                "Fecha": "2023-07-07 00:00:00",
+                "cronica": "Un amplio operativo policial fue desplegado para desarticular un intento de ocupación de terrenos por parte de varias familias en el barrio Belisario Roldán. La fuerza de seguridad intervino en el predio para impedir la delimitación de parcelas y desalojar a los ocupantes. No se registraron datos de personas aprehendidas o heridas durante el procedimiento.",
+                "Barrio": "",
+                "Direccion": "Barrio Belisario Roldán, Mar del Plata",
+                "link": "Fuerte operativo policial ante un intento de toma de terrenos en Belisario Roldán",
+                "policia_involucrado": "No identificados.",
+                "fuerza_involucrada": "P. BONAERENSE"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -57.611581,
+                    -37.985895
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "Contador": "mdp-r-28",
+                "Nombre": "DESATENCIÓN SALUD",
+                "Edad": 0,
+                "Año": 2023,
+                "Fecha": "2023-11-01 00:00:00",
+                "cronica": "Caso de Karen Tadeo, que se encontraba detenida en un destacamento clausurado e intervenido judicialmente. Según pudo relatar, supo de su embarazo luego de un análisis que le practicaron en el hospital debido a malestares estomacales. Aproximadamente 10 días después tuvo nuevos dolores y solicitó atención médica al personal policial, pero la llevaron al hospital recién cuando tuvo pérdidas de sangre: “esa atención fue la que desencadenó la pérdida del embarazo, ya que no me hicieron estudios ni un chequeo. La médica sólo anotó que había tenido pérdidas y me dijo que era un embarazo de alto riesgo con amenaza de aborto, pero que no era especialista en ginecología ni obstetricia”. No obstante lo diagnosticado, fue trasladada nuevamente al destacamento y sufrió el aborto mientras se duchaba: “Lo levanté del piso y empecé a gritar y me vino a ayudar otra detenida, pero las policías me decían que no lo levante porque eso no era un bebé”. A los pocos minutos la llevaron en una ambulancia al hospital: “Me subieron y me pusieron a mi hijo muerto sobre mi falda”. La atendieron nuevamente: “todavía tenía parte de mi hijo en el útero y me lo terminaron de sacar ahí. No me hicieron un raspaje, sólo me apretaron el abdomen”. La mujer fue traslada\notra vez a la seccional pero debió volver al hospital después de unas horas ya que le dijeron que “tenía restos”: “Fui de vuelta y ahí es cuando me sacan a mi segundo hijo”. En esa ocasión le inyectaron en tres oportunidades un suero en ambos brazos. Luego de la pérdida del embarazo y hasta su traslado a la unidad penal de Batán, el personal policial la llevó todos los días al hospital donde le inyectaban un suero: “Me dopaban tanto que volvía al destacamento y balbuceaba de tanta droga. Después de que me pasó eso llegó otra chica embarazada e intervine para que la atendieran y la trasladen”. Hasta su traslado a la unidad penal no recibió atención médica ni se entrevistó con un profesional de salud mental ni tuvo contención alguna. Al arribar a la Unidad Penal 50 tuvo un intento de suicidio por ahorcamiento y se autolesionó; luego fue diagnosticada con depresión. Aunque Karen realizó la denuncia penal por lo ocurrido, la respuesta de la Fiscalía N°11 de Mar del Plata, a cargo del fiscal Pablo Adrián Custoldi, fue desestimar la denuncia por considerar que el Código Penal no contempla la figura del aborto culposo. ",
+                "Barrio": "",
+                "Direccion": "Destacamento femenino (clausurado e intervenido judicialmente) calle Alberti y Chile",
+                "link": "https://www.comisionporlamemoria.org/archivos/cct/informesanuales/Informe_2024.pdf\n\npagina 172",
+                "policia_involucrado": "No identificados.",
+                "fuerza_involucrada": "P. BONAERENSE"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -57.581114,
+                    -37.990985
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "Contador": "mdp-r-29",
                 "Nombre": "REPRESIÓN EN MOVILIZACIÓN",
                 "Edad": 0,
                 "Año": 2024,
@@ -479,7 +663,7 @@
                 "Barrio": "",
                 "Direccion": "Planta Fishing Mart S.A. (Figueroa Alcorta 1095, cruce con San Salvador, Puerto), Mar del Plata",
                 "link": "https://quedigital.com.ar/sociedad/represion-de-prefectura-en-el-puerto-no-hubo-ninguna-orden-de-un-juez/",
-                "policia_involucrado": "No Identificados",
+                "policia_involucrado": "No identificados.",
                 "fuerza_involucrada": "PREFECTURA NAVAL"
             },
             "geometry": {
@@ -493,8 +677,8 @@
         {
             "type": "Feature",
             "properties": {
-                "Contador": "mdp-r-22",
-                "Nombre": "hostigamiento / amenazas",
+                "Contador": "mdp-r-30",
+                "Nombre": "HOSTIGAMIENTO / AMENAZAS",
                 "Edad": 0,
                 "Año": 2024,
                 "Fecha": "2024-05-17 00:00:00",
@@ -502,7 +686,7 @@
                 "Barrio": "",
                 "Direccion": "Ruta 11 Km 540, UTF Arroyo Lobería, Chapadmalal, Mar del Plata",
                 "link": "https://quedigital.com.ar/sociedad/manantiales-otro-operativo-policial-y-tension-por-la-colocacion-del-alambrado/",
-                "policia_involucrado": "No Identificados",
+                "policia_involucrado": "No identificados.",
                 "fuerza_involucrada": "P. BONAERENSE\nPATRULLA MUNICIPAL"
             },
             "geometry": {
@@ -516,8 +700,8 @@
         {
             "type": "Feature",
             "properties": {
-                "Contador": "mdp-r-23",
-                "Nombre": "allanamiento ilegal",
+                "Contador": "mdp-r-31",
+                "Nombre": "ALLANAMIENTO ILEGAL",
                 "Edad": 0,
                 "Año": 2024,
                 "Fecha": "2024-08-13 00:00:00",
@@ -525,7 +709,7 @@
                 "Barrio": "",
                 "Direccion": "Barrio San Eduardo de Chapadmalal, Mar del Plata",
                 "link": "https://quedigital.com.ar/sociedad/lo-allanaron-por-error-y-su-pareja-tuvo-un-infarto-es-por-portacion-de-cara/",
-                "policia_involucrado": "No Identificados",
+                "policia_involucrado": "No identificados.",
                 "fuerza_involucrada": "P. BONAERENSE"
             },
             "geometry": {
@@ -539,7 +723,7 @@
         {
             "type": "Feature",
             "properties": {
-                "Contador": "mdp-r-24",
+                "Contador": "mdp-r-32",
                 "Nombre": "DISPAROS",
                 "Edad": 0,
                 "Año": 2024,
@@ -548,7 +732,7 @@
                 "Barrio": "",
                 "Direccion": "Predio de disposición final de residuos municipal (basural), Mar del Plata",
                 "link": "https://quedigital.com.ar/judiciales/crimen-en-el-basural-mas-testimonios-sobre-la-violencia-policial-y-nuevos-pedidos/",
-                "policia_involucrado": "No Identificados",
+                "policia_involucrado": "No identificados.",
                 "fuerza_involucrada": "P. BONAERENSE"
             },
             "geometry": {
@@ -562,8 +746,8 @@
         {
             "type": "Feature",
             "properties": {
-                "Contador": "mdp-r-25",
-                "Nombre": "allanamiento ilegal",
+                "Contador": "mdp-r-33",
+                "Nombre": "ALLANAMIENTO ILEGAL",
                 "Edad": 0,
                 "Año": 2024,
                 "Fecha": "2024-11-21 00:00:00",
@@ -571,7 +755,7 @@
                 "Barrio": "",
                 "Direccion": "Barrio Pueyrredon, Mar del Plata",
                 "link": "https://quedigital.com.ar/sociedad/vivimos-un-infierno-otro-allanamiento-por-error-disparos-y-golpes/",
-                "policia_involucrado": "No Identificados",
+                "policia_involucrado": "No identificados.",
                 "fuerza_involucrada": "P. BONAERENSE"
             },
             "geometry": {
@@ -585,7 +769,7 @@
         {
             "type": "Feature",
             "properties": {
-                "Contador": "mdp-r-26",
+                "Contador": "mdp-r-34",
                 "Nombre": "DESALOJO",
                 "Edad": 0,
                 "Año": 2024,
@@ -594,7 +778,7 @@
                 "Barrio": "",
                 "Direccion": "Mar del Plata (ZONA GUEMES)",
                 "link": "https://www.perfil.com/noticias/politica/polemica-en-mar-del-plata-por-el-video-del-intendente-sobre-un-desalojo-de-una-pareja-en-la-calle-se-termino.phtml",
-                "policia_involucrado": "No Identificados",
+                "policia_involucrado": "No identificados.",
                 "fuerza_involucrada": "PATRULLA MUNICIPAL"
             },
             "geometry": {
@@ -608,7 +792,7 @@
         {
             "type": "Feature",
             "properties": {
-                "Contador": "mdp-r-27",
+                "Contador": "mdp-r-35",
                 "Nombre": "GOLPIZA",
                 "Edad": 0,
                 "Año": 2025,
@@ -617,7 +801,7 @@
                 "Barrio": "",
                 "Direccion": "Banco Columbia ubicado en Avenida Luro y Santiago del Estero",
                 "link": "Informe especial CPM (Abril 2025) / IPP-08-00-002016-25[cite: 14]",
-                "policia_involucrado": "No Identificados",
+                "policia_involucrado": "No identificados.",
                 "fuerza_involucrada": "PATRULLA MUNICIPAL"
             },
             "geometry": {
@@ -631,7 +815,7 @@
         {
             "type": "Feature",
             "properties": {
-                "Contador": "mdp-r-28",
+                "Contador": "mdp-r-36",
                 "Nombre": "GOLPIZA",
                 "Edad": 0,
                 "Año": 2025,
@@ -640,7 +824,7 @@
                 "Barrio": "",
                 "Direccion": "Plaza pública en calle Córdoba y diagonal Alberdi",
                 "link": "Informe especial CPM (Abril 2025) / IPP-08-00-000891-25[cite: 14]",
-                "policia_involucrado": "No Identificados",
+                "policia_involucrado": "No identificados.",
                 "fuerza_involucrada": "PATRULLA MUNICIPAL"
             },
             "geometry": {
@@ -654,7 +838,7 @@
         {
             "type": "Feature",
             "properties": {
-                "Contador": "mdp-r-29",
+                "Contador": "mdp-r-37",
                 "Nombre": "DETENCION ILEGAL/INJUSTIFICADA\nGOLPIZA",
                 "Edad": 0,
                 "Año": 2025,
@@ -663,7 +847,7 @@
                 "Barrio": "",
                 "Direccion": "Alsina y Rawson, Mar del Plata",
                 "link": "https://quedigital.com.ar/politica/agentes-municipales-golpearon-a-un-hombre-tras-reducirlo-montenegro-lo-celebro/",
-                "policia_involucrado": "No Identificados",
+                "policia_involucrado": "No identificados.",
                 "fuerza_involucrada": "PATRULLA MUNICIPAL\nP. BONAERENSE"
             },
             "geometry": {
@@ -677,7 +861,7 @@
         {
             "type": "Feature",
             "properties": {
-                "Contador": "mdp-r-30",
+                "Contador": "mdp-r-38",
                 "Nombre": "GOLPIZA",
                 "Edad": 0,
                 "Año": 2025,
@@ -686,7 +870,7 @@
                 "Barrio": "",
                 "Direccion": "Plaza de avenida Luro y Entre Ríos",
                 "link": "Informe especial CPM (Abril 2025) / IPP 08-00-4316-25[cite: 13]",
-                "policia_involucrado": "No Identificados",
+                "policia_involucrado": "No identificados.",
                 "fuerza_involucrada": "PATRULLA MUNICIPAL"
             },
             "geometry": {
@@ -700,7 +884,30 @@
         {
             "type": "Feature",
             "properties": {
-                "Contador": "mdp-r-31",
+                "Contador": "mdp-r-39",
+                "Nombre": "GOLPIZA\nDETENCION ILEGAL/INJUSTIFICADA",
+                "Edad": 0,
+                "Año": 2025,
+                "Fecha": "2025-07-13 00:00:00",
+                "cronica": "Agentes de la Patrulla Municipal provocaron la caída de un joven y su compañera que circulaban en moto tras cruzarse repentinamente en su camino durante un operativo de tránsito en la zona céntrica. Tras derribarlos, los inspectores redujeron violentamente al conductor en el suelo, lo esposaron y le propinaron una patada en la boca. Posteriormente, efectivos de la Policía Bonaerense lo requisaron sin justificación y lo trasladaron a una comisaría y a la alcaidía de Batán, donde permaneció incomunicado e indebidamente detenido hasta la mañana siguiente, mientras el intendente Guillermo Montenegro celebró el operativo en redes sociales con discursos estigmatizantes.",
+                "Barrio": "",
+                "Direccion": "Zona céntrica, Mar del Plata",
+                "link": "https://www.andaragencia.org/otro-caso-de-violencia-estatal-en-mar-del-plata-la-patrulla-municipal-golpeo-y-detuvo-ilegalmente-a-un-joven/",
+                "policia_involucrado": "No se identificaron.",
+                "fuerza_involucrada": "PATRULLA MUNICIPAL\nP. BONAERENSE"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    57.552835,
+                    37.996333
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "Contador": "mdp-r-40",
                 "Nombre": "GOLPIZA\nAMENAZAS/AMEDRENTAMIENTO\nDETENCION ILEGAL/INJUSTIFICADA",
                 "Edad": 0,
                 "Año": 2026,
@@ -709,7 +916,7 @@
                 "Barrio": "",
                 "Direccion": "Paseo Dávila y Córdoba y San Martín (Comisaría 1°), Mar del Plata",
                 "link": "https://quedigital.com.ar/judiciales/patrulla-municipal-denunciaron-otra-golpiza-y-la-justicia-hizo-lugar-a-otro-habeas-corpus/",
-                "policia_involucrado": "No Identificados",
+                "policia_involucrado": "No identificados.",
                 "fuerza_involucrada": "P. BONAERENSE\nPATRULLA MUNICIPAL"
             },
             "geometry": {
@@ -723,7 +930,7 @@
         {
             "type": "Feature",
             "properties": {
-                "Contador": "mdp-r-32",
+                "Contador": "mdp-r-41",
                 "Nombre": "AMENAZAS/AMEDRENTAMIENTO\nDETENCIÓN VIOLENTA",
                 "Edad": 0,
                 "Año": 2026,
@@ -732,7 +939,7 @@
                 "Barrio": "",
                 "Direccion": "Paseo Dávila (zona céntrica / Comisaría 1°), Mar del Plata",
                 "link": "https://quedigital.com.ar/policiales/patrulla-municipal-volvieron-a-detener-al-cuidacoches-que-denuncio-una-golpiza/",
-                "policia_involucrado": "No Identificados",
+                "policia_involucrado": "No se identificaron.",
                 "fuerza_involucrada": "P. BONAERENSE\nPATRULLA MUNICIPAL"
             },
             "geometry": {
@@ -746,7 +953,7 @@
         {
             "type": "Feature",
             "properties": {
-                "Contador": "mdp-r-33",
+                "Contador": "mdp-r-42",
                 "Nombre": "GOLPIZA",
                 "Edad": 0,
                 "Año": 2026,
@@ -754,14 +961,14 @@
                 "cronica": "Efectivos de la Patrulla Municipal y un agente de la Policía Bonaerense redujeron y agredieron brutalmente a un vecino en la zona oeste de la ciudad tras pedir la identificación de un grupo de jóvenes, provocándole heridas en la cabeza, pérdida del conocimiento y lesiones mandibulares.",
                 "Barrio": "",
                 "Direccion": "20 de Septiembre y Moreno",
-                "link": "https://www.facebook.com/reel/927786319788012 https://www.0223.com.ar/nota/2026-2-27-21-41-0-denunciaron-a-policias-que-golpearon-brutalmente-a-un-chico-en-plena-calle ",
-                "policia_involucrado": "No Identificados",
+                "link": "https://www.0223.com.ar/nota/2026-2-27-21-41-0-denunciaron-a-policias-que-golpearon-brutalmente-a-un-chico-en-plena-calle ",
+                "policia_involucrado": "Tres hombres y una mujer que integran la patrulla municipal y a un efectivo de la policía bonaerense que se encontraba armado.",
                 "fuerza_involucrada": "P. BONAERENSE\nPATRULLA MUNICIPAL"
             },
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    -57553286.0,
+                    -57.553286,
                     -37.996917
                 ]
             }
@@ -769,7 +976,7 @@
         {
             "type": "Feature",
             "properties": {
-                "Contador": "mdp-r-34",
+                "Contador": "mdp-r-43",
                 "Nombre": "DESALOJO",
                 "Edad": 0,
                 "Año": 2026,
@@ -778,7 +985,7 @@
                 "Barrio": "",
                 "Direccion": "Barrio José Hernández, Mar del Plata",
                 "link": "https://quedigital.com.ar/judiciales/desalojo-en-jose-hernandez-reclaman-la-relocalizacion-de-una-mujer-con-discapacidad/",
-                "policia_involucrado": "No Identificados",
+                "policia_involucrado": "No identificados.",
                 "fuerza_involucrada": "P. FEDERAL"
             },
             "geometry": {
@@ -792,7 +999,7 @@
         {
             "type": "Feature",
             "properties": {
-                "Contador": "mdp-r-35",
+                "Contador": "mdp-r-44",
                 "Nombre": "DESALOJO",
                 "Edad": 0,
                 "Año": 2026,
@@ -801,7 +1008,7 @@
                 "Barrio": "",
                 "Direccion": "Franja de alta tensión, barrio José Hernández, Mar del Plata",
                 "link": "https://quedigital.com.ar/sociedad/amplio-operativo-policial-para-desalojar-casas-instaladas-bajo-lineas-de-alta-tension/",
-                "policia_involucrado": "No Identificados",
+                "policia_involucrado": "No identificados.",
                 "fuerza_involucrada": "P. FEDERAL"
             },
             "geometry": {
@@ -815,7 +1022,7 @@
         {
             "type": "Feature",
             "properties": {
-                "Contador": "mdp-r-36",
+                "Contador": "mdp-r-45",
                 "Nombre": "GOLPIZA",
                 "Edad": 0,
                 "Año": 2026,
@@ -824,7 +1031,7 @@
                 "Barrio": "",
                 "Direccion": "Comisaría 16°, Mar del Plata",
                 "link": "https://quedigital.com.ar/policiales/investigan-a-un-policia-por-agredir-a-una-mujer-que-fue-a-hacer-una-denuncia/",
-                "policia_involucrado": "No Identificados",
+                "policia_involucrado": "No hicieron público el nombre y apellido del subteniente implicado en la agresión.",
                 "fuerza_involucrada": "P. BONAERENSE"
             },
             "geometry": {
@@ -838,7 +1045,7 @@
         {
             "type": "Feature",
             "properties": {
-                "Contador": "mdp-r-37",
+                "Contador": "mdp-r-46",
                 "Nombre": "DESTRUCCIÓN DE PUESTOS \nDESALOJO",
                 "Edad": 0,
                 "Año": 2026,
@@ -847,21 +1054,21 @@
                 "Barrio": "",
                 "Direccion": "Feria de la Playa Bristol (Rivadavia y San Martín), Mar del Plata",
                 "link": "https://quedigital.com.ar/sociedad/la-cta-contra-la-destruccion-de-la-feria-bristol-y-un-modelo-de-ciudad-excluyente/ \n\nhttps://quedigital.com.ar/policiales/numeros-del-desalojo-de-la-feria-bristol-8-mil-productos-por-500-millones/ \n\n https://quedigital.com.ar/policiales/tras-el-operativo-destruyeron-los-puestos-de-la-feria-de-la-bristol-durante-la-madrugada/\n\nhttps://quedigital.com.ar/sociedad/feria-de-la-bristol-el-sivara-acuso-una-maniobra-de-campana-politica-y-violencia-estatal/",
-                "policia_involucrado": "No Identificados",
+                "policia_involucrado": "No identificados.",
                 "fuerza_involucrada": "P. BONAERENSE\nPATRULLA MUNICIPAL\nPREFECTURA"
             },
             "geometry": {
                 "type": "Point",
                 "coordinates": [
                     -57.542037,
-                    -38.020870
+                    -38.00287
                 ]
             }
         },
         {
             "type": "Feature",
             "properties": {
-                "Contador": "mdp-r-38",
+                "Contador": "mdp-r-47",
                 "Nombre": "AMEDRENTAMIENTOS\nAPREHENSIONES",
                 "Edad": 0,
                 "Año": 2026,
@@ -870,7 +1077,7 @@
                 "Barrio": "",
                 "Direccion": "Castelli entre Alvear y Güemes",
                 "link": "https://www.0223.com.ar/nota/2026-5-29-17-55-0-corridas-aprehensiones-y-caos-en-pleno-guemes-cuidacoches-se-enfrentaron-con-la-policia ",
-                "policia_involucrado": "No Identificados",
+                "policia_involucrado": "No identificados.",
                 "fuerza_involucrada": "PATRULLA MUNICIPAL"
             },
             "geometry": {
@@ -884,30 +1091,7 @@
         {
             "type": "Feature",
             "properties": {
-                "Contador": "mdp-r-39",
-                "Nombre": "protesta social\nreclamo de seguridad\ncambio de cúpula policial",
-                "Edad": 0,
-                "Año": 2026,
-                "Fecha": "2026-08-05 00:00:00",
-                "cronica": "Vecinos autoconvocados y familiares de víctimas de homicidio (incluyendo allegados de Mailén Antonich, Ricardo Ruiz y Alberto Rodríguez) protagonizaron una masiva movilización frente a la Estación Departamental de Policía de Mar del Plata para exigir mayores medidas de prevención y seguridad, derribando vallas de contención y reclamando la remoción de la cúpula policial tras una serie de crímenes. Ante la escalada de tensiones y reclamos dirigidos tanto al gobierno provincial como al municipal (liderado por el intendente Agustín Neme), las autoridades provinciales confirmaron cambios en la conducción de la fuerza en el distrito, mientras funcionarios del área de seguridad cuestionaron la ejecución de fondos asignados al municipio para equipamiento y tecnología.",
-                "Barrio": "",
-                "Direccion": "Estación Departamental de Policía, Mar del Plata",
-                "link": "https://www.pagina12.com.ar/2026/08/05/vecinos-de-mar-del-plata-reclamaron-por-seguridad-el-ministro-de-seguridad-confirmo-un-cambio-en-la-cupula-policial/",
-                "policia_involucrado": "No Identificados",
-                "fuerza_involucrada": "ministerio de seguridad bonaerense\nejecutivo municipal \nP. BONAERENSE"
-            },
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    -57.548221,
-                    -38.007745
-                ]
-            }
-        },
-        {
-            "type": "Feature",
-            "properties": {
-                "Contador": "mdp-r-40",
+                "Contador": "mdp-r-48",
                 "Nombre": "AMEDRENTAMIENTOS\nAPREHENSIONES\nDISPAROS",
                 "Edad": 0,
                 "Año": 2026,
@@ -916,7 +1100,7 @@
                 "Barrio": "",
                 "Direccion": "Avenida Peralta Ramos y Avenida Fortunato de la Plaza",
                 "link": "https://quedigital.com.ar/judiciales/patrulla-municipal-la-cpm-volvio-a-la-justicia-por-los-214-disparos-en-un-operativo/\n\nhttps://puntonoticias.com/la-patrulla-municipal-disparo-armas-no-letales-contra-una-caravana-de-motos/",
-                "policia_involucrado": "No Identificados",
+                "policia_involucrado": "Siete agentes municipales realizaron un total de 214 disparos de sus armas menos letales.",
                 "fuerza_involucrada": "PATRULLA MUNICIPAL"
             },
             "geometry": {
@@ -930,7 +1114,7 @@
         {
             "type": "Feature",
             "properties": {
-                "Contador": "mdp-r-41",
+                "Contador": "mdp-r-49",
                 "Nombre": "GOLPIZA\nDESALOJO",
                 "Edad": 0,
                 "Año": 2026,
@@ -939,7 +1123,7 @@
                 "Barrio": "",
                 "Direccion": "Independencia entre San Martín y Rivadavia",
                 "link": "https://www.instagram.com/reels/DgXhRxgxupK/ Testimonios de los involucrados y video periodistico.",
-                "policia_involucrado": "No Identificados",
+                "policia_involucrado": "No identificados.",
                 "fuerza_involucrada": "P. BONAERENSE\nPATRULLA MUNICIPAL"
             },
             "geometry": {
