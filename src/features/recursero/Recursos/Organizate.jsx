@@ -20,7 +20,7 @@ const Organizate = () => {
           <strong>
             <a
               className={styles.orgLink}
-              href="https://correpi.lahaine.org/"
+              href="https://www.instagram.com/correpimdp/"
               target="_blank"
               rel="noopener noreferrer"
             >
@@ -31,7 +31,7 @@ const Organizate = () => {
           <strong>
             <a
               className={styles.orgLink}
-              href="https://www.lagargantapoderosa.com/"
+              href="https://www.instagram.com/centroculturalramonamedina/"
               target="_blank"
               rel="noopener noreferrer"
             >
@@ -42,7 +42,7 @@ const Organizate = () => {
           <strong>
             <a
               className={styles.orgLink}
-              href="https://example.com/poder-popular"
+              href="https://www.instagram.com/poderpopular_mardel/"
               target="_blank"
               rel="noopener noreferrer"
             >
@@ -53,7 +53,7 @@ const Organizate = () => {
           <strong>
             <a
               className={styles.orgLink}
-              href="https://example.com/patria-grande"
+              href="https://www.instagram.com/patriagrandemdp"
               target="_blank"
               rel="noopener noreferrer"
             >
