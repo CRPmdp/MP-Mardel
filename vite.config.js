@@ -2,7 +2,7 @@
 
 import { defineConfig } from "vite";
 import react from "@vitejs/plugin-react-swc";
-import svgr from 'vite-plugin-svgr'
+import svgr from "vite-plugin-svgr";
 import pkg from "./package.json" with { type: "json" };
 
 export default defineConfig({
@@ -10,10 +10,8 @@ export default defineConfig({
   define: {
     __APP_VERSION__: JSON.stringify(pkg.version),
   },
-  base: "/",
+  base: "/MP-Mardel/",
   test: {
     globals: true,
   },
 });
-
-

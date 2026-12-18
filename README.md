@@ -7,8 +7,9 @@
 - Iniciar Vite con `npm run dev`.
 - Validar con `npm run lint` y `npm run build`.
 
-El proyecto conserva `package-lock.json` como lockfile único. El build publica
-el sitio desde la raíz del dominio (`/`).
+El proyecto conserva `package-lock.json` como lockfile único. Por ahora el build
+usa la ruta de GitHub Pages `/MP-Mardel/`. Al configurar el dominio propio,
+cambiar `base` en `vite.config.js` a `/` y volver a incluir `public/CNAME`.
 
 ## Publicación y dominio
 
