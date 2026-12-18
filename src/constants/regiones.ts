@@ -7,7 +7,7 @@ export interface RegionConfig {
   maxBounds: [[number, number], [number, number]];
 }
 
-export const REGIONES_CONFIG: Record<string, RegionConfig> = {
+export const REGIONES_CONFIG = {
   "mar-del-plata": {
     nombre: "Mar del Plata",
     longitude: -57.5575,
@@ -16,10 +16,10 @@ export const REGIONES_CONFIG: Record<string, RegionConfig> = {
     minZoom: 10,
     maxBounds: [
       [-57.75, -38.15],
-      [-57.40, -37.85],
+      [-57.4, -37.85],
     ],
   },
-  "caba": {
+  caba: {
     nombre: "Ciudad Autónoma de Buenos Aires",
     longitude: -58.3816,
     latitude: -34.3037,
@@ -30,4 +30,4 @@ export const REGIONES_CONFIG: Record<string, RegionConfig> = {
       [-58.25, -34.43],
     ],
   },
-};
+} satisfies Record<string, RegionConfig>;

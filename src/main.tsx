@@ -20,20 +20,12 @@ import App from "./App";
 // 4. MAIN PÁGINAS (En PascalCase)
 // ==========================================
 // Bloque Denuncias
-import DenunciaForm from "./features/denuncias/DenunciaForm/DenunciaForm";
 import Denuncias from "./features/denuncias/Denuncias";
 import Terminos from "./features/denuncias/Terminos/Terminos";
 
 // Bloque Reportes
 import Reportes from "./features/reportes/Reportes";
 import ReporteCero from "./features/reportes/ReporteCero";
-
-// Bloque Investigaciones
-import Investigaciones from "./features/investigaciones/Investigaciones";
-import TodasInvestigaciones from "./features/investigaciones/TodasInvest/TodasInvestigaciones";
-import Investigacion from "./features/investigaciones/Investigacion/Investigacion";
-import Autorxs from "./features/investigaciones/Autorxs/Autorxs";
-import FichaAutorxs from "./features/investigaciones/Autorxs/FichaAutorxs";
 
 // Bloque Recursos
 import Recursos from "./features/recursero/Recursero";
@@ -59,7 +51,7 @@ const router = createHashRouter([
     children: [
       { path: "/", element: <App /> },
       { path: "/denuncias", element: <Denuncias /> },
-      // { path: "/form-denuncia", element: <DenunciaForm /> },
+      // El formulario propio y las rutas de investigación se habilitarán más adelante.
       { path: "/terminos-y-condiciones", element: <Terminos /> },
       { path: "/recursos", element: <Recursos /> },
       { path: "/organizate", element: <Organizate /> },

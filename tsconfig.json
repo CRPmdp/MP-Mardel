@@ -1,11 +1,7 @@
 {
   "compilerOptions": {
     "target": "ESNext",
-    "lib": [
-      "DOM",
-      "DOM.Iterable",
-      "ESNext"
-    ],
+    "lib": ["DOM", "DOM.Iterable", "ESNext"],
     "allowJs": true,
     "skipLibCheck": true,
     "esModuleInterop": false,
@@ -36,8 +32,5 @@
     // https://www.typescriptlang.org/tsconfig#noUncheckedIndexedAccess
     "noUncheckedIndexedAccess": true
   },
-  "include": [
-    "src",
-    "services"
-  ]
+  "include": ["src"]
 }

@@ -3,11 +3,11 @@ import { Marker } from "react-map-gl/maplibre";
 import styles from "./GatilloMarkers.module.css";
 
 import Icons from "../../../components/Iconos/Icons";
-import type { CasoGatillo, DataDeCasos } from "../../../models/casos";
+import type { Caso, CasoGatillo, DataDeCasos } from "../../../models/casos";
 
 type Props = {
   gatillos: DataDeCasos<CasoGatillo>;
-  setSelectedCase: (caso: CasoGatillo) => void;
+  setSelectedCase: (caso: Caso) => void;
   setMarker: (markerName: string) => void;
   selected: string | null;
 };
@@ -35,7 +35,11 @@ const GatilloMarkers = ({
           setSelectedCase(gatillo);
         }}
       >
-        <Icons icon={"gatillo_mapa"} className={gatilloStyle} iconSize={"1rem"} />
+        <Icons
+          icon={"gatillo_mapa"}
+          className={gatilloStyle}
+          iconSize={"1rem"}
+        />
       </Marker>
     );
   };

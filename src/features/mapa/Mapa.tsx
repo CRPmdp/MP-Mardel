@@ -6,9 +6,16 @@ import "maplibre-gl/dist/maplibre-gl.css";
 
 import { REGIONES_CONFIG } from "../../constants/regiones";
 import LogoMapa from "../../components/LogoMapa/LogoMapa";
+import type {
+  Caso,
+  CasoDependencia,
+  CasoGatillo,
+  CasoReportes,
+  DataDeCasos,
+} from "../../models/casos";
 
-import { limpiarCapasBase } from "./mapaUtils"; 
-import Filtros, { EstadoFiltros } from "./Filtros/Filtros";
+import { limpiarCapasBase } from "./mapaUtils";
+import Filtros, { type EstadoFiltros } from "./Filtros/Filtros";
 import SelectionOverview from "./SelectionOverview/SelectionOverview";
 
 import DependenciasMarkers from "./Markers/DependenciasMarkers";
@@ -20,16 +27,20 @@ import {
   getDataDeCasosDependencias,
   getDataDeCasosGatillo,
   getDataDeCasosReportes,
-} from "../../services/fetching"; 
+} from "../../services/fetching";
 
 const Mapa = () => {
-  // Estado que controla qué ciudad está activa en la visualización
-  const [ciudadActiva, setCiudadActiva] = useState<string>("mar-del-plata");
-  
+  const ciudadActiva: keyof typeof REGIONES_CONFIG = "mar-del-plata";
+
   // Estados independientes para almacenar las colecciones de datos GeoJSON Geo-referenciados
-  const [dependencias, setDependencias] = useState<any>(null);
-  const [gatillos, setGatillos] = useState<any>(null);
-  const [reportes, setReportes] = useState<any>(null);
+  const [dependencias, setDependencias] =
+    useState<DataDeCasos<CasoDependencia> | null>(null);
+  const [gatillos, setGatillos] = useState<DataDeCasos<CasoGatillo> | null>(
+    null,
+  );
+  const [reportes, setReportes] = useState<DataDeCasos<CasoReportes> | null>(
+    null,
+  );
 
   // Filtros de visibilidad por capas (Activos por defecto)
   const [filtros, setFiltros] = useState<EstadoFiltros>({
@@ -40,7 +51,7 @@ const Mapa = () => {
 
   // Estados para gestionar la selección e interactividad con los marcadores del mapa
   const [selectedMarkerId, setSelectedMarkerId] = useState<string | null>(null);
-  const [selectedCase, setSelectedCase] = useState<any>(null);
+  const [selectedCase, setSelectedCase] = useState<Caso | null>(null);
 
   //
   const handleToggleFilter = (capa: keyof EstadoFiltros) => {
@@ -51,11 +62,7 @@ const Mapa = () => {
   };
 
   // Obtenemos las coordenadas de inicio, zoom y límites del mapa según la región activa
-  const configActual = REGIONES_CONFIG[ciudadActiva] || REGIONES_CONFIG["mar-del-plata"];
-
-  if (!configActual) {
-    return null; 
-  }
+  const configActual = REGIONES_CONFIG[ciudadActiva];
 
   // useEffect reactivo: Se dispara cada vez que cambia "ciudadActiva"
   useEffect(() => {
@@ -84,7 +91,10 @@ const Mapa = () => {
           setReportes(dataReportes);
         }
       } catch (error) {
-        console.error(`Error al cargar capas de datos para la región: ${ciudadActiva}`, error);
+        console.error(
+          `Error al cargar capas de datos para la región: ${ciudadActiva}`,
+          error,
+        );
       }
     };
 
@@ -97,33 +107,19 @@ const Mapa = () => {
   }, [ciudadActiva]);
 
   return (
-    <section className={styles.mapaContainer}>
-     
-      
-       {/* Selector de Ciudades para activar el dinamismo 
-      <div className={styles.selectorCiudadContainer}>
-        <select 
-          className={styles.selectorCiudad}
-          value={ciudadActiva} 
-          onChange={(e) => setCiudadActiva(e.target.value)}
-        >
-          <option value="mar-del-plata">Mar del Plata</option>
-          <option value="caba">CABA</option>
-        </select>
-      </div>*/}
-
-       <LogoMapa nombreCiudad={configActual.nombre} ocultarEnMobile={true} />
+    <section className={styles.Mapa}>
+      <LogoMapa ocultarEnMobile={true} />
 
       {/* Componente de Filtros de Capas */}
       <Filtros filtros={filtros} onToggleFilter={handleToggleFilter} />
 
       {/* Panel informativo lateral del caso seleccionado */}
-      <SelectionOverview 
-        caso={selectedCase} 
+      <SelectionOverview
+        caso={selectedCase}
         onClose={() => {
-          setSelectedCase(null);       // Limpiamos el caso activo
-          setSelectedMarkerId(null);   // Y despintamos el pin seleccionado del mapa
-        }} 
+          setSelectedCase(null); // Limpiamos el caso activo
+          setSelectedMarkerId(null); // Y despintamos el pin seleccionado del mapa
+        }}
       />
 
       {/* Contenedor del Mapa MapLibreGL */}
@@ -142,7 +138,6 @@ const Mapa = () => {
         mapStyle="https://tiles.stadiamaps.com/styles/alidade_smooth_dark.json?api_key=11519e9b-8a23-4b00-9cfc-82a2447d6be7"
         onLoad={(e) => limpiarCapasBase(e.target)}
       >
-        
         {/* Renderizado condicional de marcadores según datos cargados y filtros activos */}
         {dependencias && filtros.dependencias && (
           <DependenciasMarkers
@@ -170,7 +165,6 @@ const Mapa = () => {
             selected={selectedMarkerId}
           />
         )}
-
       </MapGL>
     </section>
   );
