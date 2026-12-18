@@ -3,49 +3,57 @@
    ========================================================================== */
 .Filtros {
   position: fixed;
-  bottom: 70px;
   right: 10px;
+  bottom: 70px;
   z-index: 2;
   display: flex;
   gap: 8px;
   backdrop-filter: blur(11.2px);
-  font-size: larger;
 }
 
 /* ==========================================================================
    2. BOTÓN DE FILTRO INDIVIDUAL
    ========================================================================== */
 .filter {
+  box-sizing: border-box;
   display: flex;
   flex-direction: column;
   align-items: center;
-  justify-content: space-around;
-  width: 80px;
-  height: 80px;
-  padding: 6px;
-  border: solid 1px;
-  cursor: pointer;
+  justify-content: center;
+  gap: 4px;
+  width: 82px;
+  height: 82px;
+  padding: 6px 4px;
+  border: solid 1px currentColor;
   background-color: var(--main-fondo);
   color: var(--alerta-reportes);
-  transition: background-color 0.2s ease, color 0.2s ease;
+  cursor: pointer;
+  transition: background-color 0.2s ease, color 0.2s ease, box-shadow 0.2s ease;
 }
 
 .filterIcon {
-  font-size: 3rem; /* 🎯 Ajustado para Mobile (~32px). ¡Ahora sí va a cambiar! */
-  display: flex;   /* Asegura que el SVG interno se alinee perfectamente */
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  font-size: 2rem;
 }
 
 .filterName {
+  max-width: 100%;
   margin: 0;
   padding: 0;
-  font-size: 14px; /* Un pelín más chico para que conviva bien con el ícono grande */
+  font-size: 0.65rem;
+  line-height: 1.1;
+  text-align: center;
+  overflow-wrap: anywhere;
 }
 
 /* ==========================================================================
    3. ESTADOS Y VARIANTES DE COLOR
    ========================================================================== */
 .selected {
-  box-shadow: 0 0 0 2px;
+  box-shadow: 0 0 0 2px currentColor;
 }
 
 .dependenciasFilter {
@@ -61,21 +69,26 @@
    ========================================================================== */
 @media (min-width: 1200px) {
   .Filtros {
+    right: 25px;
     bottom: 50px;
-    right: 25px; /* 🎯 Margen de referencia para el Overview */
   }
 
   .filter {
-    width: 90px;
-    height: 90px;
+    width: 96px;
+    height: 96px;
+    padding: 8px 6px;
   }
 
   .filterIcon {
-    font-size: 2.4rem; /* 🎯 Un poco más grande en escritorio (~38px) */
+    font-size: 2.3rem;
+  }
+
+  .filterName {
+    font-size: 0.72rem;
   }
 
   .filter:hover {
     background-color: var(--alerta-seleccion);
-    color: black;
+    color: #000000;
   }
 }

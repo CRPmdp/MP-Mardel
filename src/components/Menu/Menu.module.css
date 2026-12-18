@@ -1,8 +1,7 @@
 /* ==========================================================================
    Menú Herramientas — "Vigilancia Magenta"
-   --------------------------------------------------------------------------
-   Color rector: #FF00FF (magenta puro).
-   Mapa difuminado como backdrop + tinte magenta dominante.
+   Unificado con variables globales de index.css
+   Identidad: --mardel-identidad (#FF00FF)
    ========================================================================== */
 
 /* ----- Fondo: mapa visible y difuminado ----- */
@@ -14,29 +13,18 @@
   filter: blur(10px) saturate(0.4) brightness(0.35) hue-rotate(280deg);
   opacity: 0.75;
   pointer-events: none;
-  background-color: #1a001a;
+  background-color: var(--magenta-bg);
   mix-blend-mode: multiply;
 }
 
 /* ----- Contenedor principal ----- */
 .menuContainer {
-  /* Paleta magenta local */
-  --magenta:        #ff00ff;
-  --magenta-claro:  #ff66ff;
-  --magenta-suave:  rgba(255, 0, 255, 0.14);
-  --magenta-borde:  rgba(255, 0, 255, 0.45);
-  --magenta-glow:   rgba(255, 0, 255, 0.55);
-  --magenta-bg:     #12001a;
-  --magenta-panel:  #1c0022;
-  --magenta-grid:   rgba(255, 0, 255, 0.05);
-  --magenta-mono:   "JetBrains Mono", ui-monospace, "SF Mono", Menlo, monospace;
-
   position: relative;
   z-index: 1;
 
-  width: 100vw;
-  height: 100vh;
-  padding: 10px;
+  width: 100%;
+  min-height: 100vh;
+  padding: 1.5rem 1rem 5rem;
   box-sizing: border-box;
 
   display: flex;
@@ -46,38 +34,40 @@
   backdrop-filter: blur(7.6px);
   -webkit-backdrop-filter: blur(7.6px);
 
-  /* Grilla magenta + viñeta magenta encima del mapa blureado */
+  /* Grilla magenta + viñeta suave sobre el fondo */
   background:
     linear-gradient(var(--magenta-grid) 1px, transparent 1px) 0 0 / 100% 28px,
     linear-gradient(90deg, var(--magenta-grid) 1px, transparent 1px) 0 0 / 28px 100%,
     radial-gradient(
       80% 60% at 50% 40%,
-      var(--magenta-suave),
+      var(--magenta-soft),
       transparent 70%
-    );
+    ),
+    var(--main-fondo);
 }
 
 /* ----- Panel del menú ----- */
 .menu {
   position: relative;
   width: 95vw;
-  height: auto;
-  max-height: 90vh;
+  max-width: 1100px;
+  max-height: 85vh;
   overflow-y: auto;
 
   display: grid;
-  grid-template-columns: 1fr 1fr;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   grid-auto-rows: max-content;
   justify-items: center;
   align-items: center;
-  padding: 20px 10px;
-  gap: 20px 10px;
+  padding: 1.5rem 1rem;
+  gap: 1.5rem 1rem;
+  box-sizing: border-box;
 
-  background: rgba(28, 0, 34, 0.88);
+  background: color-mix(in srgb, var(--magenta-panel) 90%, var(--main-fondo));
   backdrop-filter: blur(3px);
   -webkit-backdrop-filter: blur(3px);
 
-  border: 1px solid var(--magenta-borde);
+  border: 1px solid var(--magenta-border);
   clip-path: polygon(
     0 18px, 18px 0,
     calc(100% - 18px) 0, 100% 18px,
@@ -85,8 +75,8 @@
     18px 100%, 0 calc(100% - 18px)
   );
   box-shadow:
-    0 0 40px rgba(255, 0, 255, 0.28),
-    inset 0 0 80px rgba(0, 0, 0, 0.5);
+    0 0 36px var(--magenta-soft),
+    inset 0 0 64px rgba(0, 0, 0, 0.45);
 }
 
 /* Scanline magenta en el borde superior */
@@ -97,10 +87,10 @@
   display: block;
   grid-column: 1 / -1;
   height: 2px;
-  margin: -20px -10px 0;
-  background: linear-gradient(90deg, transparent, var(--magenta), transparent);
-  box-shadow: 0 0 14px var(--magenta);
-  opacity: 0.9;
+  margin: -1.5rem -1rem 0;
+  background: linear-gradient(90deg, transparent, var(--mardel-identidad), transparent);
+  box-shadow: 0 0 14px var(--magenta-glow);
+  opacity: 0.85;
   animation: menu-scan 4.5s ease-in-out infinite;
   pointer-events: none;
 }
@@ -111,30 +101,33 @@
 }
 
 /* ----- Ítems y enlaces ----- */
-.menu > a {
+.menuItem {
   display: flex;
   flex-direction: column;
   align-items: center;
   justify-content: center;
-  gap: 6px;
+  gap: 0.5rem;
   width: 100%;
+  padding: 0.25rem;
+  box-sizing: border-box;
   text-decoration: none;
+  outline: none;
 }
 
 /* Íconos: fichas cyberpunk en magenta */
 .icon {
-  width: 70px;
-  height: 70px;
+  width: 72px;
+  height: 72px;
   display: flex;
   align-items: center;
   justify-content: center;
 
-  color: var(--magenta);
+  color: var(--mardel-identidad);
   background: var(--magenta-bg);
-  border: 1px solid rgba(255, 0, 255, 0.35);
+  border: 1px solid var(--magenta-border);
   border-radius: 12px;
   box-shadow:
-    0 0 12px rgba(255, 0, 255, 0.28),
+    0 0 12px var(--magenta-soft),
     inset 0 0 12px rgba(0, 0, 0, 0.4);
   transition:
     background 0.2s ease,
@@ -144,67 +137,104 @@
     transform 0.15s ease;
 }
 
-.icon:hover {
-  color: #ffffff;
-  background: rgba(255, 0, 255, 0.22);
-  border-color: var(--magenta);
-  box-shadow:
-    0 0 24px var(--magenta-glow),
-    inset 0 0 18px rgba(255, 0, 255, 0.18);
-  transform: translateY(-2px);
-}
-
 .iconName {
   margin: 0;
   padding: 0;
   color: var(--magenta-claro);
   text-align: center;
-  font-family: var(--magenta-mono);
-  font-size: 11px;
+  font-family: var(--font-cuerpo);
+  font-size: 0.75rem;
   line-height: 1.2;
-  letter-spacing: 0.04em;
-  text-shadow: 0 0 10px var(--magenta-glow);
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  text-shadow: 0 0 10px var(--magenta-soft);
+  transition: color 0.2s ease;
+}
+
+.menuItem:hover .icon,
+.menuItem:focus-visible .icon {
+  color: var(--main-font);
+  background: color-mix(in srgb, var(--mardel-identidad) 20%, var(--magenta-bg));
+  border-color: var(--mardel-identidad);
+  box-shadow:
+    0 0 22px var(--magenta-glow),
+    inset 0 0 16px var(--magenta-soft);
+  transform: translateY(-2px);
+}
+
+.menuItem:hover .iconName,
+.menuItem:focus-visible .iconName {
+  color: var(--main-font);
+}
+
+.menuItem:focus-visible {
+  outline: 1px solid var(--mardel-identidad);
+  outline-offset: 4px;
+  border-radius: 14px;
 }
 
 /* ==========================================================================
    RESPONSIVO
    ========================================================================== */
+@media (min-width: 768px) {
+  .menuContainer {
+    padding: 2rem;
+  }
+
+  .menu {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    padding: 2.5rem;
+    gap: 2rem;
+  }
+}
+
 @media (min-width: 1000px) {
   .menuContainer {
-    height: 97vh;
-    padding-top: 3vh;
-    padding: 0;
+    min-height: 100vh;
+    padding: 2.5rem 4rem;
   }
 
   .menu {
     width: 75vw;
     max-height: none;
     overflow-y: visible;
-    padding: 50px;
-    gap: 35px;
+    padding: 3rem;
+    gap: 2.25rem;
+  }
+
+  .menu::before {
+    margin: -3rem -3rem 0;
   }
 
   .icon {
-    width: 120px;
-    height: 120px;
+    width: 112px;
+    height: 112px;
     border-radius: 14px;
     box-shadow:
-      0 0 20px rgba(255, 0, 255, 0.32),
+      0 0 20px var(--magenta-soft),
       inset 0 0 18px rgba(0, 0, 0, 0.4);
   }
 
-  .icon:hover {
+  .menuItem:hover .icon,
+  .menuItem:focus-visible .icon {
     box-shadow:
-      0 0 34px var(--magenta-glow),
-      inset 0 0 22px rgba(255, 0, 255, 0.22);
+      0 0 30px var(--magenta-glow),
+      inset 0 0 20px var(--magenta-soft);
   }
 
   .iconName {
-    font-size: 16px;
+    font-size: 0.9rem;
   }
 }
 
 /* ----- Accesibilidad: menos movimiento ----- */
 @media (prefers-reduced-motion: reduce) {
-  .menu::before { animation: none; }
+  .menu::before {
+    animation: none;
+  }
+
+  .icon,
+  .iconName {
+    transition: none;
+  }
 }

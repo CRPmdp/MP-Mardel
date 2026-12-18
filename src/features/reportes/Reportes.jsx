@@ -7,9 +7,9 @@ const reportes = [
     titulo: "Reportes de la violencia policial",
     fecha: "Proximamente",
     urlReporte: "/reporte-cero",
-    portada: "/images/reportes/portada-reporte.jpg",
+    portada: "/images/reportes/LoboPunk-Investigaciones.png",
     partes: [
-      { titulo: "El mapa de la policia: una necesidad" },
+      { titulo: "El mapa de la policia: una necesidad de la ciudad [proximamente]" },
     ],
   },
 ];

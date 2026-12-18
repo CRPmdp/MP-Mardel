@@ -1,21 +1,22 @@
 /* ==========================================================================
    1. CONTENEDOR GENERAL
-   Página de identidad → familia magenta del sistema
-   ========================================================================== */
+      Página de identidad → familia magenta del sistema
+      ========================================================================== */
 .nosotrxsContainer {
   position: relative;
   width: 100vw;
   min-height: 100vh;
   height: 100vh;
   overflow-y: auto;
+  -webkit-overflow-scrolling: touch;
   box-sizing: border-box;
-  padding: 40px 24px;
+  padding: 36px 20px 88px;
 
   display: flex;
   flex-direction: column;
   align-items: center;
   justify-content: flex-start;
-  gap: 30px;
+  gap: 28px;
 
   color: var(--main-font);
   background:
@@ -27,7 +28,7 @@
 
 /* ==========================================================================
    2. TÍTULOS
-   ========================================================================== */
+      ========================================================================== */
 .header {
   text-align: center;
   max-width: 640px;
@@ -53,6 +54,7 @@
   color: var(--magenta-claro);
   opacity: 0.9;
 }
+
 .subTitle::before {
   content: "// ";
   color: var(--mardel-identidad);
@@ -61,7 +63,7 @@
 
 /* ==========================================================================
    3. BAJADA
-   ========================================================================== */
+      ========================================================================== */
 .bajadaContainer {
   max-width: 580px;
   text-align: center;
@@ -89,7 +91,7 @@
 
 /* ==========================================================================
    4. REDES — círculos outline que se llenan al hover
-   ========================================================================== */
+      ========================================================================== */
 .redesContainer {
   display: flex;
   gap: 14px;
@@ -132,7 +134,7 @@
 
 /* ==========================================================================
    5. ORGANIZACIONES EN CÍRCULOS
-   ========================================================================== */
+      ========================================================================== */
 .organizacionesContainer {
   display: flex;
   justify-content: center;
@@ -212,7 +214,7 @@
 
 /* ==========================================================================
    6. FOOTER
-   ========================================================================== */
+      ========================================================================== */
 .footer {
   margin-top: auto;
   padding-top: 20px;
@@ -232,9 +234,27 @@
   opacity: 0.5;
 }
 
+.version {
+  margin: 0;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-family: var(--font-cuerpo);
+  font-size: 0.7rem;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--mardel-identidad);
+  opacity: 0.6;
+}
+
+.version::before {
+  content: "//";
+  opacity: 0.55;
+}
+
 /* ==========================================================================
    7. DESKTOP
-   ========================================================================== */
+      ========================================================================== */
 @media (min-width: 768px) {
   .nosotrxsContainer {
     padding: 55px 40px;
@@ -273,7 +293,7 @@
 
 /* ==========================================================================
    8. ACCESIBILIDAD
-   ========================================================================== */
+      ========================================================================== */
 @media (prefers-reduced-motion: reduce) {
   .socialCircle,
   .logosCircularesWrapper a,

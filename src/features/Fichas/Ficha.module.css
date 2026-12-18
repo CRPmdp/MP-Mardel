@@ -1,19 +1,26 @@
-/* Ficha.module.css */
+/* ============================================================
+   FICHA — Ficha.module.css
+   Estética unificada con index.css
+   ============================================================ */
 
 .ficha {
-  text-align: justify;
-  padding: 5vh 10vw;
+  width: 100%;
+  box-sizing: border-box;
+  padding: 4vh 5vw 8vh;
+  text-align: left;
   font-family: var(--font-cuerpo);
   color: var(--main-font);
-  transform: translateX(2vw);   
 }
 
 .data {
+  width: 100%;
+  max-width: 720px;
   min-height: 40vh;
-  margin: auto;
-  max-width: 60vw;
-  padding: 5vh 10vw;
-  border: solid 2px var(--ficha-cyber);
+  margin: 0 auto;
+  padding: 2.5rem 2rem;
+  box-sizing: border-box;
+  border: 2px solid var(--verde-cyber);
+  box-shadow: 0 0 24px var(--cyber-glow);
   background-color: var(--mapa-oscuro);
   color: var(--main-font);
   font-family: var(--font-cuerpo);
@@ -21,44 +28,54 @@
 
 /* h2 del componente → CYN Modulator Book */
 .title {
-  margin: 0;
-  padding: 1vh 2vw 1vh 0;   /* 20vw → 2vw */
+  margin: 0 0 1rem;
+  padding: 0.5rem 0;
   font-family: var(--font-subtitulo);
   font-weight: 400;
   color: var(--main-font);
-  text-wrap: balance;        /* reparte las líneas de forma pareja */
+  text-wrap: balance;
 }
 
 /* Nombre principal del caso / dependencia → CYN Modulator DemiBold */
 .name {
+  margin: 0 0 0.75rem;
   font-family: var(--font-titulo);
   font-weight: 600;
   font-size: 1.5rem;
-  color: var(--font-color-subtitulo);
-  padding-right: 10vw;
+  line-height: 1.2;
+  color: var(--verde-cyber);
+  text-shadow: 0 0 10px var(--cyber-glow);
 }
 
 /* Datos secundarios → Disket Mono */
 .age,
 .number {
+  margin: 0;
+  padding: 0.4rem 0;
   font-family: var(--font-cuerpo);
   font-size: 1rem;
-  padding: 1vh 0;
+  line-height: 1.5;
 }
 
 .cronica {
+  margin: 0.75rem 0 0;
+  padding: 0.5rem 0;
   font-family: var(--font-cuerpo);
   font-size: 1rem;
-  padding: 1vh 20vw 1vh 0;
+  line-height: 1.7;
+  text-align: left;
 }
 
-/* Contenedor padre: se mantiene el bloque negro grande */
+/* Contenedor padre: bloque oscuro principal */
 .policeData {
-  background-color: var(--mapa-negro);
-  color: var(--ficha-cyber);
-  padding: 5vh 5vw;
+  width: 100%;
   min-height: 25vh;
-  margin-top: 5vh;
+  margin-top: 2rem;
+  padding: 2rem 1.75rem;
+  box-sizing: border-box;
+  background-color: var(--mapa-negro);
+  color: var(--verde-cyber);
+  border: 1px solid color-mix(in srgb, var(--verde-cyber) 35%, var(--mapa-negro));
   font-family: var(--font-cuerpo);
 }
 
@@ -68,18 +85,18 @@
   padding: 0;
   display: flex;
   flex-direction: column;
-  gap: 2vh;
+  gap: 1.25rem;
 }
 
-/* Cada item = mini-bloque negro con borde cyber */
+/* Cada item = mini-bloque con borde cyber */
 .policeItem {
   display: flex;
   flex-direction: column;
-  gap: 1vh;
-  padding: 2vh 2vw;
-  background-color: var(--mapa-negro);                 /* más oscuro que el padre → efecto "bloque dentro de bloque" */
-  border: 1px solid var(--mapa-negro);
-  border-radius: 14px;
+  gap: 0.5rem;
+  padding: 1.25rem 1.5rem;
+  box-sizing: border-box;
+  background-color: color-mix(in srgb, var(--verde-cyber) 4%, var(--mapa-negro));
+  border: 1px solid color-mix(in srgb, var(--verde-cyber) 35%, var(--mapa-negro));
 }
 
 .policeLabel {
@@ -87,26 +104,16 @@
   font-size: 0.75rem;
   text-transform: uppercase;
   letter-spacing: 0.1em;
-  color: var(--ficha-cyber);
-  opacity: 0.75;
+  color: var(--verde-cyber);
+  opacity: 0.85;
 }
 
 .policeValue {
   margin: 0;
   font-family: var(--font-cuerpo);
-  font-size: 1.15rem;
-  color: var(--ficha-cyber);
-  line-height: 2;
-}
-
-/* Desktop: un poco más compacto */
-@media (min-width: 768px) {
-  .policeItem {
-    padding: 2.5vh 1.2vw;
-  }
-  .policeValue {
-    font-size: 1.25rem;
-  }
+  font-size: 1.1rem;
+  line-height: 1.65;
+  color: var(--verde-cyber);
 }
 
 /* ============================================================
@@ -114,37 +121,46 @@
    ============================================================ */
 @media (min-width: 768px) {
   .ficha {
-    font-size: 1.3rem;
     display: grid;
     grid-template-columns: 1fr 1fr;
-    height: 90vh;
-    padding: 5vh 10vw;
-    position: absolute;
-    gap: 5vw;
+    align-items: start;
+    gap: 2.5rem;
+    padding: 4vh 6vw 8vh;
+    font-size: 1.15rem;
   }
 
   .data {
-    font-size: 1.3rem;
-    min-height: 60vh;
-    padding: 5vh 5vw;
+    max-width: none;
+    min-height: 55vh;
+    padding: 2.5rem;
+    font-size: 1.15rem;
   }
 
   .age {
-    font-size: 1.3rem;
+    font-size: 1.15rem;
   }
 
   .number {
-    font-size: 1.5rem;
-    padding-right: 1vw;
+    font-size: 1.35rem;
+    padding-right: 1rem;
   }
 
   .cronica {
-    font-size: 1.2rem;
-    padding: 1vh 0;
+    font-size: 1.05rem;
+    padding: 0.5rem 0;
   }
 
   .policeData {
     margin-top: 0;
-    min-height: 50vh;
+    min-height: 55vh;
+    padding: 2.5rem;
+  }
+
+  .policeItem {
+    padding: 1.5rem;
+  }
+
+  .policeValue {
+    font-size: 1.2rem;
   }
 }

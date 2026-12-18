@@ -3,6 +3,7 @@ import { createContext, useEffect, useState } from "react";
 
 import styles from "./Root.module.css";
 import Sidebar from "../components/Sidebar/Sidebar";
+import WhatsappFloat from "../components/WhatsappFloat/WhatsappFloat";
 
 import {
   getCargos,
@@ -85,6 +86,7 @@ export default function Root() {
             <section className={styles.root}>
               <Sidebar />
               <Outlet />
+              <WhatsappFloat /> {/* 2. Lo agregás acá */}
             </section>
           </CargosContext.Provider>
         </CasosGatilloContext.Provider>

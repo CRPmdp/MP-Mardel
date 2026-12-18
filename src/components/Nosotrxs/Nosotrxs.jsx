@@ -1,58 +1,97 @@
 import styles from "./Nosotrxs.module.css";
 import Logos from "../Logos/Logos";
-import { FaInstagram, FaTwitter, FaTelegramPlane } from "react-icons/fa";
+import { FaInstagram, FaWhatsapp } from "react-icons/fa";
+import { APP_VERSION } from "../../config/version";
+
+const BASE = import.meta.env.BASE_URL || "/MP-Mardel/";
+const baseUrl = BASE.endsWith("/") ? BASE : `${BASE}/`;
+
 
 const listaDeLogos = [
   {
-    image: "https://static.wixstatic.com/media/0f4ca0_398fde56198244a296fa90ac1d6590f9~mv2.png/v1/fill/w_456,h_456,al_c,q_85,usm_0.66_1.00_0.01,enc_auto/CORREPI.png",
-    link: "https://www.correpi.org/",
-    name: "correpi",
+    image: `${baseUrl}logos/crp-mardel.png`,
+    link: "https://www.instagram.com/correpimdp/",
+    name: "CRP Mar del Plata",
   },
+  {
+    image: `${baseUrl}logos/Logo CNBR.png`,
+    link: "https://www.instagram.com/justicia.por.brandon.romero",
+    name: "Centro Cultural América Libre",
+  },
+  {
+    image: `${baseUrl}logos/Poderosa.Blanco.png`,
+    link: "https://www.instagram.com/centroculturalramonamedina/",
+    name: "La Poderosa",
+  },
+  {
+    image: `${baseUrl}logos/PatriaGrande.png`,
+    link: "https://www.instagram.com/patriagrandemdp",
+    name: "Patria Grande",
+  },
+  {
+    image: `${baseUrl}logos/AmericaLibre.png`,
+    link: "https://www.instagram.com/ccamericalibre",
+    name: "Centro Cultural América Libre",
+  },
+
+
 ];
 
 const Nosotrxs = () => {
   return (
-    <section className={styles.nosotrxsContainer}>
-      
+    <section className={styles.nosotrxsContainer} aria-label="Sobre nosotrxs">
       {/* 1. TÍTULOS GRANDES Y CENTRADOS */}
       <header className={styles.header}>
         <h1 className={styles.mainTitle}>MAPA DE LA POLICÍA</h1>
-        <h3 className={styles.subTitle}>
+        <h2 className={styles.subTitle}>
           Red de cuidados ciudadanos contra la violencia policial
-        </h3>
+        </h2>
       </header>
 
       {/* 2. DESCRIPCIÓN (TEXTO LIMPIO) */}
       <article className={styles.bajadaContainer}>
         <p className={styles.bajada}>
-          El Mapa de la Policía es una herramienta de cuidados ciudadanos para
-          contrarrestar la violencia policial. En un contexto de creciente
-          deterioro social y de un avance represivo que amenaza los consensos
-          democráticos, el Mapa apuesta a la organization desde abajo para
-          denunciar y combatir la crueldad. Nuestra iniciativa parte de una
-          intuición clave: democratizar la información y asumir el compromiso
-          de dar testimonio es hoy un arma fundamental para enfrentar la
-          opacidad de los poderes. Somos una red de personas y organizaciones
-          que queremos construir estrategias novedosas de lucha por los
-          derechos humanos.
-        </p>
+          El <strong>Mapa de la Policía</strong> es una herramienta de cuidados
+        ciudadanos para contrarrestar la violencia policial. En un contexto de
+        creciente deterioro social y de un avance represivo que amenaza los
+        consensos democráticos, el Mapa apuesta a la organización desde abajo
+        para denunciar y combatir la crueldad. Nuestra iniciativa parte de una
+        intuición clave: democratizar la información y asumir el compromiso de
+        dar testimonio es hoy un arma fundamental para enfrentar la opacidad de
+        los poderes. Somos una red de personas y organizaciones que queremos
+        construir estrategias novedosas de lucha por los derechos humanos.
+      </p>
       </article>
 
       {/* 3. REDES SOCIALES */}
-      <section className={styles.redesContainer}>
-        <a href="https://instagram.com/" target="_blank" rel="noreferrer" className={styles.socialCircle} title="Instagram">
-          <FaInstagram />
+      <nav className={styles.redesContainer} aria-label="Redes sociales">
+        <a
+          href="https://www.instagram.com/mapadelapoliciamdp/"
+          target="_blank"
+          rel="noreferrer"
+          className={styles.socialCircle}
+          aria-label="Instagram"
+          title="Instagram"
+        >
+          <FaInstagram aria-hidden="true" />
         </a>
-        <a href="https://twitter.com/" target="_blank" rel="noreferrer" className={styles.socialCircle} title="Twitter">
-          <FaTwitter />
+        <a
+          href="https://wa.me/5492236752615"
+          target="_blank"
+          rel="noreferrer"
+          className={styles.socialCircle}
+          aria-label="WhatsApp"
+          title="WhatsApp"
+        >
+         <FaWhatsapp aria-hidden="true" />
         </a>
-        <a href="https://t.me/" target="_blank" rel="noreferrer" className={styles.socialCircle} title="Telegram Bot">
-          <FaTelegramPlane />
-        </a>
-      </section>
+      </nav>
 
-      {/* 4. ORGANIZACIONES (AHORA EN CÍRCULOS ABAJO DE LAS REDES) */}
-      <section className={styles.organizacionesContainer}>
+      {/* 4. ORGANIZACIONES */}
+      <section
+        className={styles.organizacionesContainer}
+        aria-label="Organizaciones"
+      >
         <div className={styles.logosCircularesWrapper}>
           <Logos logos={listaDeLogos} />
         </div>
@@ -60,9 +99,8 @@ const Nosotrxs = () => {
 
       {/* 5. CIERRE SUTIL */}
       <footer className={styles.footer}>
-        <h4 className={styles.develop}>DESARROLLADA X EDIPO</h4>
+        <p className={styles.version}>{APP_VERSION}</p>
       </footer>
-
     </section>
   );
 };

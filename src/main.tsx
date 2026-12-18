@@ -46,6 +46,9 @@ import Menu from "./components/Menu/Menu";
 import GatilloFacil from "./features/gatilloFacil/GatilloFacil";
 import Ficha from "./features/Fichas/Ficha";
 
+// NotFound
+import NotFound from "./components/NotFound/NotFound";
+
 // ==========================================
 // CONFIGURACIÓN DE ENRUTAMIENTO (HashRouter)
 // ==========================================
@@ -59,18 +62,21 @@ const router = createHashRouter([
       { path: "/form-denuncia", element: <DenunciaForm /> },
       { path: "/terminos-y-condiciones", element: <Terminos /> },
       { path: "/recursos", element: <Recursos /> },
+      { path: "/organizate", element: <Organizate /> },
       { path: "/nosotrxs", element: <Nosotrxs /> },
       { path: "/menu", element: <Menu /> },
-      { path: "/gatillo-facil", element: <GatilloFacil /> },
+      { path: "/letalidad", element: <GatilloFacil /> },
       { path: "/recursos/:dominio", element: <Recurso /> },
 
       // 👇 RUTAS DE REPORTES — antes del comodín
       { path: "/reportes", element: <Reportes /> },
       { path: "/reporte-cero", element: <ReporteCero /> },
 
-      // 👇 comodín SIEMPRE al final
-      { path: "/:enlaceVer", element: <FichaAutorxs /> },
+      // 👇 Rutas dinámicas
       { path: "/ficha/:Contador", element: <Ficha /> },
+
+      // 👇 404 — SIEMPRE al final de todo
+      { path: "*", element: <NotFound /> },
     ],
   },
 ]);

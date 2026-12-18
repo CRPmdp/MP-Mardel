@@ -5,42 +5,69 @@ import { CasosGatilloContext } from "../../routes/Root";
 import Icons from "../../components/Iconos/Icons";
 import styles from "./GatilloFacil.module.css";
 
-
 const GatilloFacil = () => {
   const casesData = useContext(CasosGatilloContext);
+  if (casesData === "loading") {
+    return (
+      <section className={styles.gatilloContainer} aria-live="polite">
+        <p className={styles.statusMessage}>Cargando...</p>
+      </section>
+    );
+  }
 
-  if (casesData === "loading") return <p>Cargando...</p>;
-  if (casesData === null) return <p>Error al obtener los casos.</p>;
+  if (casesData === null || !Array.isArray(casesData.features)) {
+    return (
+      <section className={styles.gatilloContainer} aria-live="polite">
+        <p className={styles.statusMessage}>Error al obtener los casos.</p>
+      </section>
+    );
+  }
+
   const cases = casesData.features;
 
   return (
     <section className={styles.gatilloContainer}>
-      <section className={styles.header}>
-        <h4 className={styles.title}>Muertes por violencia policial ({cases.length} casos)</h4>
+      <header className={styles.header}>
+        <h2 className={styles.title}>
+          Intervenciones Policiales Letales({cases.length} casos)
+        </h2>
         <Icons
-          icon={"reportes"}
+          icon="reportes"
           className={styles.headerIcon}
           iconSize="4rem"
         />
-      </section>
-      <section className={styles.listContainer}>
+      </header>
+
+      <div className={styles.listContainer}>
         <ul className={styles.list}>
-          {cases.map((feature, index) => (
-            <li key={index} className={styles.item}>
-              <div className={styles.itemFullData}>
-                <h3 className={styles.itemName}>{feature.properties.Nombre}</h3>
-                <h3 className={styles.itemData}>
-                  {feature.properties.Edad} años{" "}
-                </h3>
-                <h3 className={styles.itemData}>{feature.properties.Fecha}</h3>
-              </div>
-              <Link to={`/ficha/${feature.properties.Contador}`}>
-                <h3 className={styles.moreButton}>Ver</h3>
-              </Link>
-            </li>
-          ))}
+          {cases.map((feature, index) => {
+            const props = feature?.properties ?? {};
+              const key = props.Contador ?? `${props.Nombre ?? "caso"}-${props.Fecha ?? index}-${index}`;
+
+
+            return (
+              <li key={key} className={styles.item}>
+                <div className={styles.itemFullData}>
+                  <h3 className={styles.itemName}>{props.Nombre}</h3>
+                  {props.Edad !== undefined && props.Edad !== null && (
+                    <p className={styles.itemData}>{props.Edad} años</p>
+                  )}
+                  {props.Fecha && (
+                    <p className={styles.itemData}>{props.Fecha}</p>
+                  )}
+                </div>
+
+                <Link
+                  to={`/ficha/${props.Contador}`}
+                  className={styles.moreButton}
+                >
+                  Ver
+                </Link>
+              </li>
+            );
+          })}
         </ul>
-      </section>
+      </div>
     </section>
   );
 };

@@ -1,4 +1,9 @@
 /* ==========================================================================
+   SelectionOverview.module.css
+   Unificado con variables globales de index.css y blindado para iOS Safari
+   ========================================================================== */
+
+/* ==========================================================================
    1. RESETES Y CONTENEDOR PRINCIPAL (CONFIGURACIÓN CELULAR)
    ========================================================================== */
 .SelectionOverview h3,
@@ -8,25 +13,29 @@
 
 .SelectionOverview {
   position: fixed;
-  /* 🚀 En celulares lo apoyamos abajo y bien centrado horizontalmente */
-  bottom: 220px; 
+  bottom: 180px;
   left: 4vw;
   right: 4vw;
-  top: auto; /* Anulamos el top de 200px para que no flote arriba */
-  
+  top: auto;
+
   z-index: 1000;
   display: flex;
-  /* 🚀 En mobile van hacia abajo (apilados) para aprovechar el ancho */
-  flex-direction: column; 
+  flex-direction: column;
   gap: 10px;
   height: auto;
-  max-height: 45vh; /* Evita que tape todo el mapa si hay mucho texto */
-  overflow-y: auto; /* Si el contenido es largo en un celu chico, permite scroll */
-  
-  font-family: "Ronnia Thin Condensed", sans-serif;
-  pointer-events: none;
-  --current-color: var(--current-color);
-  color: var(--current-color);
+  max-height: 55dvh; /* Usa dvh para que la barra de Safari en iOS no recorte el alto */
+
+  /* ✅ Fix scroll y gestos en iOS Safari */
+  overflow-y: auto;
+  -webkit-overflow-scrolling: touch;
+  overscroll-behavior: contain; /* Evita mover el mapa de atrás al deslizar */
+  touch-action: pan-y;
+  -webkit-user-select: none; /* Evita que al deslizar se seleccione el texto */
+  user-select: none;
+  pointer-events: auto;
+
+  font-family: var(--font-cuerpo);
+  color: var(--current-color, var(--main-font));
 }
 
 /* ==========================================================================
@@ -37,20 +46,19 @@
   height: fit-content;
   min-height: fit-content;
   flex-shrink: 0;
-  background-color: rgba(10, 10, 10, 0.8); /* Le subí un poco la opacidad para que en mobile se lea bien sobre el mapa */
+  background-color: color-mix(in srgb, var(--mapa-negro) 85%, transparent);
   backdrop-filter: blur(11.2px);
   -webkit-backdrop-filter: blur(11.2px);
-  
-  /* 🚀 En mobile toman el 100% del contenedor padre (que mide 92vw) */
-  width: 100%; 
-  box-sizing: border-box; /* Clave para que los padding no ensanchen la tarjeta */
-  border: solid 1px var(--current-color);
+
+  width: 100%;
+  box-sizing: border-box;
+  border: 1px solid var(--current-color, var(--main-font));
   pointer-events: auto;
 }
 
 .comisaria {
   position: relative;
-  max-width: none; /* Quitamos el tope en mobile */
+  max-width: none;
   padding: 1.5rem 1.5rem 0.8rem 0.8rem;
   display: flex;
   flex-direction: column;
@@ -64,25 +72,44 @@
 /* ==========================================================================
    3. TIPOGRAFÍAS Y ELEMENTOS DE TEXTO
    ========================================================================== */
+.authorityTitle {
+  margin: 0 0 0.25rem;
+  font-family: var(--font-subtitulo);
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  opacity: 0.85;
+}
+
+.level {
+  margin: 0;
+  font-family: var(--font-subtitulo);
+  font-size: 0.9rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  opacity: 0.85;
+}
+
 .title {
-  font-family: "Ronnia Bold Condensed", sans-serif;
+  font-family: var(--font-titulo);
   font-size: 1.1rem;
 }
 
 .authority {
-  font-family: "Ronnia Bold Condensed", sans-serif;
+  font-family: var(--font-titulo);
   font-size: 1.1rem;
-  max-width: 100%; /* Que use todo el ancho de la tarjeta en celu */
+  max-width: 100%;
 }
 
 .grade {
+  font-family: var(--font-subtitulo);
   font-size: 0.95rem;
 }
 
 .address,
 .date,
 .phone {
-  font-family: "Ronnia Thin Condensed", sans-serif;
+  font-family: var(--font-cuerpo);
   font-size: 0.95rem;
 }
 
@@ -91,11 +118,11 @@
 }
 
 .age {
-  font-family: "Ronnia Thin Condensed", sans-serif;
+  font-family: var(--font-cuerpo);
 }
 
 .circs {
-  font-family: "Ronnia Thin Condensed", sans-serif;
+  font-family: var(--font-cuerpo);
   margin-top: 1vh;
   padding-bottom: 2vh;
 }
@@ -107,19 +134,25 @@
   width: 100px;
   padding: 6px 12px;
   align-self: center;
-  border: solid 1px var(--current-color);
+  border: 1px solid var(--current-color, var(--main-font));
   border-radius: 14px;
-  color: var(--current-color);
-  box-shadow: 1px 1px 0 1px var(--current-color);
+  color: var(--current-color, var(--main-font));
+  box-shadow: 1px 1px 0 1px var(--current-color, var(--main-font));
+  font-family: var(--font-cuerpo);
   font-size: 1.2rem;
   text-align: center;
   text-decoration: none;
-  transition: all 0.2s ease-in-out;
+  transition:
+    color 0.2s ease-in-out,
+    background-color 0.2s ease-in-out,
+    box-shadow 0.2s ease-in-out;
 }
 
-.moreButton:hover {
+.moreButton:hover,
+.moreButton:focus-visible {
   color: var(--mapa-gris);
-  background-color: var(--current-color);
+  background-color: var(--current-color, var(--main-font));
+  outline: none;
 }
 
 .closeButton {
@@ -131,8 +164,8 @@
   justify-content: center;
   border: none;
   border-radius: 50%;
-  background: none;
-  color: var(--current-color);
+  background: transparent;
+  color: var(--current-color, var(--main-font));
   cursor: pointer;
   font-size: 1.2rem;
 }
@@ -140,38 +173,54 @@
 /* ==========================================================================
    5. MODIFICADORES DE COLOR DINÁMICOS
    ========================================================================== */
-.esComisaria { --current-color: var(--alerta-comisarias) !important; }
-.esGatillo { --current-color: var(--alerta-gatillo) !important; }
-.esReporte { --current-color: var(--alerta-reportes) !important; }
+.SelectionOverview.esComisaria {
+  --current-color: var(--alerta-comisarias);
+}
+
+.SelectionOverview.esGatillo {
+  --current-color: var(--alerta-gatillo);
+}
+
+.SelectionOverview.esReporte {
+  --current-color: var(--alerta-reportes);
+}
 
 /* ==========================================================================
-   6. MEDIA QUERIES (Responsivo Escritorio PC - TU DISEÑO ORIGINAL EXACTO)
+   6. MEDIA QUERIES (Responsivo Escritorio PC)
    ========================================================================== */
 @media (min-width: 1200px) {
   .SelectionOverview {
     top: 200px;
-    right: 100px; /* 🎯 Vuelve a su lugar sincronizado a la derecha */
+    right: 100px;
     left: auto;
     bottom: auto;
-    flex-direction: column; /* En PC se apilan en vertical */
+    flex-direction: column;
     justify-content: flex-start;
     max-height: none;
     overflow-y: visible;
     width: auto;
+    pointer-events: none;
+    user-select: text;
+    -webkit-user-select: text;
+  }
+
+  .comisaria,
+  .autoridadData {
+    width: clamp(240px, 20vw, 340px);
+    max-width: clamp(240px, 20vw, 340px);
   }
 
   .comisaria {
     margin-top: 15px;
-    width: 14vw;
-    max-width: 14vw;
-  }
-
-  .autoridadData {
-    width: 14vw;
-    max-width: 14vw;
   }
 
   .authority {
-    max-width: 30vw;
+    max-width: 100%;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .moreButton {
+    transition: none;
   }
 }

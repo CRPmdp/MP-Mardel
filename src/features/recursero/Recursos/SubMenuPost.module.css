@@ -1,23 +1,28 @@
-.postMenu:hover {
-  background-color: #9e5cdc;
-  color: #232128;
-  padding: 1vh 3vw;
-  margin: 1vh 1vw;
-  border-radius: 14px;
-  border: #9e5cdc;
-  border: solid;
-  border-width: 1px;
-  box-shadow: 0px 0px 0 0px #9e5cdc;
+.postMenu {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  min-height: 7.5rem;
+  padding: 1rem 1.25rem;
+  margin: 0;
+  box-sizing: border-box;
+  background-color: var(--magenta-panel);
+  color: var(--mardel-identidad);
+  font-family: var(--font-cuerpo);
+  border: 1px solid var(--magenta-border);
+  box-shadow: 3px 3px 0 0 var(--magenta-border);
+  cursor: pointer;
+  transition:
+    background-color 0.15s ease,
+    color 0.15s ease,
+    border-color 0.15s ease,
+    box-shadow 0.15s ease;
 }
 
-.postMenu {
-  background-color: #232128;
-  color: #9e5cdc;
-  padding: 1vh 3vw;
-  margin: 1vh 1vw;
-  border-radius: 14px;
-  border: #9e5cdc;
-  border: solid;
-  border-width: 1px;
-  box-shadow: 3px 3px 0 1px #9e5cdc;
+.postMenu:hover {
+  background-color: color-mix(in srgb, var(--mardel-identidad) 18%, var(--magenta-panel));
+  color: var(--main-font);
+  border-color: var(--mardel-identidad);
+  box-shadow: 0 0 18px var(--magenta-glow);
 }

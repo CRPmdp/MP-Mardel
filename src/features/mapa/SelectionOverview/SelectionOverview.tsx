@@ -29,7 +29,7 @@ type SelectionOverviewData = {
   caseId?: string;
   grade?: string;
   authority?: string;
-  authorityTitle?: string; // ← NUEVO: título de la sección superior
+  authorityTitle?: string;
   level?: string;
 };
 
@@ -40,38 +40,41 @@ const getSelectionOverviewDataForCase =
 
     if (caso !== null) {
       if (casoIsCasoDependencia(caso)) {
-        const oficialAsociado = cargos.find((cargo) => {
-          return cargo.C_Dependencia === caso.properties.Nombre;
-        });
+        const oficialAsociado = cargos.find(
+          (cargo) => cargo.C_Dependencia === caso.properties.Nombre,
+        );
 
         return {
           title,
           caseId: caso.properties.Contador,
           level: caso.properties.Dependencia,
-          address: caso.properties.Dirección,
-          phone: caso.properties.Teléfono,
+          address: caso.properties.Direccion,
+          phone: caso.properties.Telefono,
           grade: oficialAsociado?.C_GRADO,
-          // Si querés, podés agregar acá:
           authorityTitle: "Comisario:",
           authority: oficialAsociado?.C_Efectivo_AyN ?? "No cargado",
         };
-      } else if (casoIsCasoGatillo(caso)) {
+      }
+
+      if (casoIsCasoGatillo(caso)) {
         return {
           title,
           date: caso.properties.Fecha,
           caseId: caso.properties.Contador,
           circs: caso.properties.cronica,
           authority: caso.properties.policia_involucrado,
-          authorityTitle: "Efectivo(s) denunciado(s):", // ← NUEVO
+          authorityTitle: "Imputadxs:",
         };
-      } else if (casoIsCasoReportes(caso)) {
+      }
+
+      if (casoIsCasoReportes(caso)) {
         return {
           title,
           date: caso.properties.Fecha,
           circs: caso.properties.cronica,
           caseId: caso.properties.Contador,
           authority: caso.properties.policia_involucrado,
-          authorityTitle: "Efectivo(s) denunciado(s):", // ← NUEVO
+          authorityTitle: "Imputadxs:",
         };
       }
     }
@@ -83,9 +86,25 @@ const SelectionOverview = ({ caso, onClose }: Props) => {
   const cargos = useContext(CargosContext);
 
   if (!caso) return null;
-  if (cargos === "loading") return <p>Cargando...</p>;
+
+  if (cargos === "loading") {
+    return (
+      <section className={styles.SelectionOverview} aria-live="polite">
+        <div className={styles.comisaria}>
+          <p>Cargando...</p>
+        </div>
+      </section>
+    );
+  }
+
   if (cargos === null) {
-    return <p>Ocurrió un error al cargar los datos de la página</p>;
+    return (
+      <section className={styles.SelectionOverview} aria-live="polite">
+        <div className={styles.comisaria}>
+          <p>Ocurrió un error al cargar los datos de la página</p>
+        </div>
+      </section>
+    );
   }
 
   const selectionOverviewData = getSelectionOverviewDataForCase(cargos)(caso);
@@ -99,7 +118,7 @@ const SelectionOverview = ({ caso, onClose }: Props) => {
     caseId,
     grade,
     authority,
-    authorityTitle, // ← NUEVO
+    authorityTitle,
     level,
   } = selectionOverviewData;
 
@@ -109,14 +128,17 @@ const SelectionOverview = ({ caso, onClose }: Props) => {
   if (casoIsCasoReportes(caso)) colorClass = styles.esReporte ?? "";
 
   return (
-    <section className={`${styles.SelectionOverview} ${colorClass}`}>
+    <aside
+      aria-label="Resumen de selección"
+      className={`${styles.SelectionOverview} ${colorClass}`}
+    >
       {/* Sección Superior: Autoridad / Responsables */}
       {(grade || authority) && (
         <section className={styles.autoridadData}>
           {authorityTitle && (
-            <h4 className={styles.authorityTitle}>{authorityTitle}</h4>
+            <h2 className={styles.authorityTitle}>{authorityTitle}</h2>
           )}
-          {grade && <h3 className={styles.grade}>{grade}</h3>}
+          {grade && <p className={styles.grade}>{grade}</p>}
           {authority && (
             <LinesEllipsis
               text={authority}
@@ -126,7 +148,7 @@ const SelectionOverview = ({ caso, onClose }: Props) => {
               trimRight
               basedOn="letters"
               className={styles.authority}
-              component="h2"
+              component="p"
             />
           )}
         </section>
@@ -134,11 +156,17 @@ const SelectionOverview = ({ caso, onClose }: Props) => {
 
       {/* Sección Inferior: Información de la Dependencia o Suceso */}
       <section className={styles.comisaria}>
-        <button type="button" className={styles.closeButton} onClick={onClose}>
-          <IoIosCloseCircleOutline size={20} />
+        <button
+          type="button"
+          className={styles.closeButton}
+          onClick={onClose}
+          aria-label="Cerrar detalle"
+          title="Cerrar"
+        >
+          <IoIosCloseCircleOutline size={20} aria-hidden="true" />
         </button>
 
-        {level && <h3>{level}</h3>}
+        {level && <h3 className={styles.level}>{level}</h3>}
 
         {title && (
           <LinesEllipsis
@@ -176,7 +204,7 @@ const SelectionOverview = ({ caso, onClose }: Props) => {
           </Link>
         )}
       </section>
-    </section>
+    </aside>
   );
 };
 

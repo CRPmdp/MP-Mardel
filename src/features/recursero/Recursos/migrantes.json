@@ -1,24 +1,29 @@
 {
   "posts": [
     {
-      "title": "CAREF",
-      "content": "Asociación civil sin fines de lucro que trabaja por los derechos de las personas migrantes, refugiadas y solicitantes de asilo desde 1973",
-      "Teléfono": "(011) 4613-6162",
-      "link": "https://www.instagram.com/carefargentina/"
-    },
-    {
-      "title": "ACNUR",
-      "content": "Fundación de apoyo migrante",
-      "Email": "info@fundacionacnur.org",
+      "title": "ACNUR ",
+      "subtitle": "Oficina Regional para el Sur de América Latina (Argentina)",
+      "content": "Agencia de la ONU para los Refugiados cuya Oficina Regional para el Sur de América Latina se estableció en 1965 con sede en Buenos Aires y coordina operaciones en Argentina, Bolivia, Chile, Paraguay y Uruguay. Protege a personas refugiadas, solicitantes de asilo, apátridas y otras personas con necesidad de protección internacional (183.000 personas forzadas a huir y apátridas acogidas en Argentina a diciembre de 2025), trabaja junto a CONARE en el acceso al territorio y prevención de devoluciones mediante capacitaciones a personal de migraciones y fuerzas de seguridad, coordina respuesta ante la situación de Venezuela y promueve regularización, integración local, cobertura de necesidades básicas (vivienda, salud, vestimenta), inclusión socioeconómica y apoyo psicosocial o de idiomas en articulación con agencias de la ONU, sociedad civil y socios como CAREF y Fundación MIRARES.",
       "Teléfono": "0800-345-2444",
+      "Email": "info@fundacionacnur.org",
       "link": "https://www.instagram.com/acnurargentina/"
     },
     {
-      "title": "NUEVO PERÚ",
-      "content": "Organización política de migrantes peruanxs en Argentina.         Ubicación: CABA y Buenos Aires",
-      "Email": "movimientonuevoperuargentina@gmail.com",
-      "Teléfono": "11-5962-8430",
-      "link": " https://www.instagram.com/nuevoperubuenosaires/"
+      "title": "Dirección Nacional de Migraciones (DNM) — Sede Central",
+      "direccion": "Av. Antártida Argentina 1355 (C1104ACA), Ciudad Autónoma de Buenos Aires",
+      "content": "Organismo nacional encargado del control del ingreso y egreso de personas al territorio argentino, trámites de radicación, asesoramiento migratorio y gestión de políticas migratorias en todo el país a través de su sede central y su red de delegaciones (incluyendo Mar del Plata). Fue creada el 4 de febrero de 1949 (cumplió 75 años en 2024) y su sede central se ubica en el predio donde funciona el antiguo Hotel de Inmigrantes (Monumento Histórico Nacional) y el Museo de la Inmigración.",
+      "Email": "info@fundacionacnur.org",
+      "Teléfono": "(0054-11) 4317-0200 (conmutador)",
+      "link": "https://www.migraciones.gob.ar/dnm/sede-central.html"
+    },
+    {
+      "title": "Colegio de Abogados del Departamento Judicial Mar del Plata (CAMDP)",
+      "direccion": "Sede Central: Alte. Brown 1958 (B7600FTZ), Mar del Plata; Oficinas Anexo Dr. Juan Carlos París: Alte. Brown 1976; Delegación Balcarce: Calle 15 N° 512 (+54 9 223 565 6355); Delegación Miramar: Calle 28 N° 1040 (+54 9 223-551727)",
+      "content": "Colegio profesional que regula y acompaña el ejercicio de la abogacía en el Departamento Judicial Mar del Plata (regido por la Ley 5177), con funciones de matriculación, control disciplinario a través del Tribunal de Disciplina, formación académica, biblioteca, escritórios/servicios digitales y resolución alternativa de conflictos mediante su Centro de Mediación y Tribunal Arbitral. Brinda atención a la comunidad a través de su Consultorio Jurídico Gratuito (incluyendo atención vinculada a violencia familiar), gestiona instrumentos privados y cuenta con delegaciones en Balcarce y Miramar.    Directorio de contacto, sedes, delegaciones y horarios de atención del Colegio de Abogados del Departamento Judicial Mar del Plata (CUIT 30-53689825-1; atención general de 08:00 a 20:00), con días y franjas horarias específicas para Administración (08:00-14:00), Biblioteca (10:00-14:00), Tribunal Arbitral (09:00-13:00), Tribunal de Disciplina (lunes y jueves de 09:00 a 11:00 para profesionales y denuncias), Consultorio Jurídico Gratuito (09:00-12:00), Bapro Pagos (08:00-14:00), Oficinas de uso profesional con turno previo (08:00-15:00) y Sala de Profesionales (08:00-18:00), además de correos por área y delegaciones en Balcarce y Miramar.",
+      "Email": "info@camdp.org.ar",
+      "Teléfono": "493-9513 / 491-7987\n Gestión de legajos: +54 9 223 5 39-9476 \n Sala de profesionales: +54 9 223 4 23-2020",
+      "WhastApp": " +54 9 223 6 99-7837",
+      "link": "https://camdp.org.ar/wp/ https://camdp.org.ar/wp/index.php/contacto/"
     },
     {
       "title": "LA PODEROSA",
@@ -26,52 +31,36 @@
       "Email": "lagargantapoderosa@gmail.com",
       "link": "https://www.instagram.com/lagargantapoderosa/"
     },
-    {
-      "title": "NI UNA MIGRANTE MENOS",
-      "content": "Colectivo de mujeres migrantes en Argentina",
-      "Email": "niunamigrantemenos@gmail.com",
-      "link": " https://www.instagram.com/niunamigrantemenos/"
+    { 
+      "title": "OIM",
+      "subtitle": "Organización Internacional para las Migraciones",
+      "direccion": "Av. Santa Fe 1460, Piso 5º (CP C1059ABU), Ciudad Autónoma de Buenos Aires, Argentina",
+      "Teléfono": "+54 (11) 4813-3330 / +54 (11) 4816-4596",
+      "content": "Organización intergubernamental del Sistema de las Naciones Unidas creada en 1951 (con presencia en Argentina desde 1953) dedicada a promover una migración humana y ordenada en el marco de la Agenda 2030 y el Pacto Mundial sobre la Migración. En Argentina desarrolla gestión migratoria, respuesta a crisis, cooperación internacional, investigación y datos, lucha contra la trata de personas y la xenofobia, inclusión laboral y apoyo a PYMEs, participación migrante y políticas locales (como planes de acción comunitaria, certificación MigraCiudades, iniciativas de género y migración como #ParticipaciónMigrante y #SomosParte, y articulación con gobiernos locales, organismos estatales y sociedad civil).",
+      "link": "https://argentina.iom.int/es"
     },
     {
-      "title": "ASAMBLEA DE COLOMBIANXS EN BS. AS.",
-      "content": "Agrupación de colombianxs organizados a partir del Paro Nacional del 21N.        Ubicación: CABA y Buenos Aires",
-      "Email": "asambleacolba@gmail.com",
-      "link": " https://www.instagram.com/asambleadecolombianxs/"
-    },
-    {
-      "title": "MOVIMIENTO CENTROAMERICANO 2 DE MARZO",
-      "content": "Agrupación de migrantes que busca visibilizar las luchas y denunciar las problemáticas en nuestra la región centroamericana",
-      "Email": " movimientocentroamericano2m@gmail.com",
-      "link": "https://www.instagram.com/movca2m/"
-    },
-    {
-      "title": "CABILDO DE CHILENXS EN BUENOS AIRES",
-      "content": "Agrupación de chilenxs en Buenos Aires",
-      "Email": "chilenxsenbuenosairescabildo@gmail.com",
-      "link": "https://www.instagram.com/cabildochileba/"
-    },
-    {
-      "title": "ASAMBLEA DE MEXICANXS EN BUENOS AIRES",
-      "content": "Organización de mexicanxs en Argentina",
-      "link": "https://www.instagram.com/asamblea.mexarg/"
-    },
-    {
-      "title": "MIGRANTAS EN RECONQUISTA",
-      "content": "Proyecto de investigación-acción-participativa sobre la realidad de las mujeres trabajadoras migrantes residentes en la cuenca baja del río Reconquista.        Ubicación: CABA y Buenos Aires",
-      "Email": "reconquista.idrc@gmail.com",
-      "link": "https://www.instagram.com/migrantasreconquista/"
-    },
-    {
-      "title": "MIGRANTES X MIGRANTES",
-      "content": "Organización política, social y de investigación desde y para las personas Migrantes y Refugiadas",
-      "link": "https://www.instagram.com/migrantesxmigrantes"
+      "title": "Centro de Integración para Personas Migrantes y Refugiadas ",
+      "subtitle": "Subsecretaría de Derechos Humanos — Provincia de Buenos Aires",
+      "direccion": "Calle 49 N° 481, entre 4 y 5, La Plata, Buenos Aires (noticia publicada en el portal de la Subsecretaría de Derechos Humanos PBA, Av. 53 N° 653 esq. 8, La Plata, 1900)",
+      "content": "Primer Centro de Integración para Personas Migrantes y Refugiadas de la provincia de Buenos Aires, inaugurado en abril de 2022 en una sede de la Subsecretaría de Derechos Humanos bonaerense en La Plata mediante el trabajo conjunto de DDHH de la Nación, la Dirección Nacional de Migraciones y la Subsecretaría de Derechos Humanos provincial, con apoyo de la ONU a través de la Fundación ACNUR Argentina y la OIM Argentina. Brinda orientación, contención y asesoramiento para el ejercicio de derechos migratorios y la resolución de trámites documentales, de salud, educación, laborales o judiciales, además de cursos de español, talleres, capacitaciones y encuentros culturales.",
+      "Teléfono": "(221) - 489 3960 / 0800 666 0943 (24 hs)",
+      "WhastApp": "221 589 5591 (canales de la Subsecretaría de DDHH PBA)",
+      "Email": "privadasdh.gba@gmail.com / denunciasdh@mjus.gba.gob.ar (canales de la Subsecretaría de DDHH PBA)",
+      "link": "https://www.gba.gob.ar/derechoshumanos/noticias/se_inaugur%C3%B3_el_primer_centro_de_integraci%C3%B3n_para_personas_migrantes_y"
     },
     {
       "title": "AMUMRA",
-      "content": "Asociación Civil de Derechos Humanos Mujeres Unidas Migrantes y Refugiadas en Argentina",
-      "Teléfono": "11-6330-0000",
-      "Email": "consultas.amumra@gmail.com",
-      "link": "https://www.instagram.com/amumraddhh/"
+      "subtitle": "Asociación Civil de Derechos Humanos Mujeres Unidas Migrantes y Refugiadas en Argentina",
+      "direccion": "Av. Pueyrredón 19, Piso 2 (atención en oficina de lunes a viernes de 15 a 18.30 hs)",
+      "Teléfono": "Urgencias 24 horas: 11-6330-0000",
+      "content": "Asociación civil de derechos humanos dedicada a la integración social, económica y cultural de mujeres migrantes, refugiadas y sus familias, con enfoques de género, interculturalidad y derechos humanos. Opera como Centro de Derechos Humanos y de Ciudadanía para Migrantes y Refugiadxs y desarrolla información y orientación sobre ingreso/egreso, residencias, DNI de extranjeros y derechos de personas migrantes y refugiadas, red federal, capacitaciones, carpas itinerantes, bolsa de trabajo, Feria Migrante, voluntariado y mesas de diálogo (sobre migración, trabajo, violencias, justicia, refugio, salud, educación y trabajadoras de casas particulares).",
+      "link": "https://amumra.org.ar/"
+    },
+    {
+      "title": "Mapa Digital de Colectividades",
+      "content": "Subrubro Colectividades del Mapa Digital del Municipio de General Pueyrredon que georreferencia asociaciones, centros, clubes y agrupaciones de residentes y comunidades extranjeras en Mar del Plata (abarcando colectividades de Alemania, Armenia, Bolivia, Brasil, Croacia, España, Francia, Grecia, Irlanda, Israel, Italia, Japón, Líbano, México, Perú, Portugal, Uruguay, Venezuela y unión árabe), útil para ubicar redes comunitarias, culturales y de colectividades migrantes en el ámbito local.",
+      "link": "https://appsl.mardelplata.gob.ar/apps/mapa_digital/mapadigital.php?subrubro=112"
     }
   ]
 }

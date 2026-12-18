@@ -3,18 +3,15 @@
    ============================================================ */
 @font-face {
   font-family: "CYN Modulator";
-  src: url("../fonts/CYNModulator-DemiBold.woff2") format("woff2"),
-       url("../fonts/CYNModulator-DemiBold.woff")  format("woff");
+  src: url("./assets/fonts/CYN_ModulatorDemiBold.otf") format("opentype");
   font-weight: 600;
   font-style: normal;
   font-display: swap;
 }
 
-
 @font-face {
   font-family: "CYN Modulator";
-  src: url("../fonts/CYNModulator-Book.woff2") format("woff2"),
-       url("../fonts/CYNModulator-Book.woff")  format("woff");
+  src: url("./assets/fonts/CYN_ModulatorBook.otf") format("opentype");
   font-weight: 400;
   font-style: normal;
   font-display: swap;
@@ -22,69 +19,100 @@
 
 @font-face {
   font-family: "Disket Mono";
-  src: url("../fonts/DisketMono-Regular.woff2") format("woff2"),
-       url("../fonts/DisketMono-Regular.woff")  format("woff");
+  src: url("./assets/fonts/Disket-Mono-Regular.ttf") format("truetype");
   font-weight: 400;
   font-style: normal;
   font-display: swap;
 }
 
 /* ============================================================
-   BASE
+   VARIABLES GLOBALES
+   ============================================================ */
+:root {
+  /* ---------- 1. Colores Principales (Identidad) ---------- */
+  --main-fondo:       #030503;
+  --mardel-identidad: #FF00FF;
+  --verde-cyber:      #00FF2A;
+  --amarillo-cyber:   #FFFF00;
+  --azul-comisarias:  #00FFFF;
+  --main-identidad:   #2cb54d;
+
+  /* ---------- 2. Alertas del Mapa (conectadas a principales) ---------- */
+  --alerta-gatillo:    #FF3B30;
+  --alerta-comisarias: var(--azul-comisarias);
+  --alerta-reportes:   var(--amarillo-cyber);
+  --alerta-seleccion:  var(--mardel-identidad);
+
+  /* ---------- 3. Fuentes y Colores de Texto ---------- */
+  --font-titulo:    "Disket Mono", sans-serif;
+  --font-subtitulo: "Disket Mono", sans-serif;
+  --font-cuerpo:    "Disket Mono", monospace;
+  --font-mono:      var(--font-cuerpo);
+
+  --font-color-titulo:    #f8f8fa;
+  --font-color-subtitulo: var(--mardel-identidad);
+  --font-color-cuerpo:    #f8f8fa;
+  --main-font:            #f8f8fa;
+
+  /* ---------- 4. Sistema Cyber (derivado de --verde-cyber) ---------- */
+  --ficha-cyber:    var(--verde-cyber);
+  --cyber-claro:    #7dffb0;
+  --cyber-tenue:    #5ec97a;
+  --cyber-oscuro:   #021a0f;
+  --cyber-medio:    #00a63c;
+  --cyber-disabled: #2a3a33;
+  --cyber-bg:       #050807;
+  --cyber-panel:    #0a0f0d;
+  --cyber-panel-2:  #0e1612;
+  --cyber-muted:    #7c948a;
+
+  --cyber-glow:   color-mix(in srgb, var(--verde-cyber) 45%, transparent);
+  --cyber-soft:   color-mix(in srgb, var(--verde-cyber) 12%, transparent);
+  --cyber-border: color-mix(in srgb, var(--verde-cyber) 38%, transparent);
+  --cyber-grid:   color-mix(in srgb, var(--verde-cyber) 5%, transparent);
+
+  --cyber-mapa-bg: color-mix(in srgb, var(--verde-cyber) 8%, var(--main-fondo));
+
+  /* ---------- 5. Sistema Magenta (derivado de --mardel-identidad) ---------- */
+  --magenta-claro:  #ff66ff;
+  --magenta-bg:     #12001a;
+  --magenta-panel:  #1a0022;
+
+  --magenta-glow:   color-mix(in srgb, var(--mardel-identidad) 50%, transparent);
+  --magenta-soft:   color-mix(in srgb, var(--mardel-identidad) 12%, transparent);
+  --magenta-border: color-mix(in srgb, var(--mardel-identidad) 45%, transparent);
+  --magenta-grid:   color-mix(in srgb, var(--mardel-identidad) 5%, transparent);
+
+  /* ---------- 6. Sistema Amarillo (derivado de --amarillo-cyber) ---------- */
+  --amarillo-glow: color-mix(in srgb, var(--amarillo-cyber) 55%, transparent);
+  --amarillo-soft: color-mix(in srgb, var(--amarillo-cyber) 15%, transparent);
+
+  /* ---------- 7. Interfaz: Barra Lateral y Menú Herramientas ---------- */
+  --info-bloque: red;
+
+  --fondo-barra-lateral:  #131313;
+  --iconos-barra-lateral: var(--mardel-identidad);
+  --active-barra-lateral: #ffffff;
+
+  --fondo-menu-herramientas:             var(--main-fondo);
+  --fondo-iconos-herramientas:           var(--mardel-identidad);
+  --fondo-seleccion-iconos-herramientas: var(--amarillo-cyber);
+  --color-iconos-herramientas:           var(--main-fondo);
+  --nombre-iconos-herramientas:          var(--amarillo-cyber);
+}
+
+/* ============================================================
+   BASE Y RESET
    ============================================================ */
 body {
   margin: 0;
   padding: 0;
-  background-color: var(--fondo-menu-herramientas);
-  color: var(--nombre-iconos-herramientas);
+  background-color: var(--main-fondo);
+  color: var(--amarillo-cyber);
   font-family: var(--font-cuerpo);
   font-weight: 400;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
-}
-
-/* ============================================================
-   TIPOGRAFÍA POR ETIQUETA
-   ============================================================ */
-h1 {
-  font-family: var(--font-titulo);
-  font-weight: 600;
-  margin: 0 0 0.5em 0;
-  line-height: 1.1;
-}
-
-h2 {
-  font-family: var(--font-subtitulo);
-  font-weight: 400;
-  margin: 0 0 0.5em 0;
-  line-height: 1.2;
-}
-
-h3 {
-  font-family: var(--font-subtitulo);
-  font-weight: 400;
-  margin: 0 0 0.5em 0;
-  line-height: 1.25;
-}
-
-h4 {
-  font-family: var(--font-subtitulo);
-  font-weight: 400;
-  margin: 0 0 0.5em 0;
-  line-height: 1.3;
-}
-
-p {
-  font-family: var(--font-cuerpo);
-  font-weight: 400;
-  line-height: 1.6;
-  margin: 0 0 1em 0;
-}
-
-code, pre, kbd, samp {
-  font-family: var(--font-cuerpo);
-  font-weight: 400;
-  letter-spacing: -0.01em;
 }
 
 main {
@@ -92,13 +120,8 @@ main {
   color: var(--main-font);
 }
 
-ul {
+ul, li {
   list-style: none;
-  margin: 0;
-  padding: 0;
-}
-
-li {
   margin: 0;
   padding: 0;
 }
@@ -109,99 +132,33 @@ a {
 }
 
 /* ============================================================
-   VARIABLES GLOBALES
+   TIPOGRAFÍA
    ============================================================ */
-html {
-  /* ---------- Paleta base Mapa ---------- */
-  --mapa-verde-fluo: #b9ff39;
-  --mapa-violeta:    #7b4baf;
-  --mapa-naranja:    #d94d2c;
-  --mapa-mandarina:  #db8821;
-  --mapa-oscuro:     #231c26;
-  --mapa-negro:      #131313;
-  --mapa-blanco:     #f8f8f8;
-  --mapa-gris:       #232128;
-  --mapa-gris-claro: #504f51;
-  --mapa-rosa:       #FF00FF;
+h1, h2, h3, h4 {
+  margin: 0 0 0.5em;
+}
 
-  /* ---------- Fuentes ---------- */
-  --font-titulo:    "CYN Modulator", sans-serif;
-  --font-subtitulo: "CYN Modulator", sans-serif;
-  --font-cuerpo:    "Disket Mono", monospace;
-  --font-mono:      var(--font-cuerpo); /* alias semántico */
+h1 {
+  font-family: var(--font-titulo);
+  font-weight: 600;
+  line-height: 1.1;
+}
 
-  /* ---------- Colores de fuente ---------- */
-  --font-color-titulo:    #F8F8FA;
-  --font-color-subtitulo: #FF00FF;
-  --font-color-cuerpo:    #F8F8FA;
-  --main-font:            #F8F8FA;
+h2, h3, h4 {
+  font-family: var(--font-subtitulo);
+  font-weight: 400;
+}
 
-  /* ---------- Main ---------- */
-  --main-fondo:     #030503;
-  --main-identidad: #2cb54d; /* verde apagado (uso interno) */
-  --mardel-identidad: #FF00FF;
+h2 { line-height: 1.2; }
+h3 { line-height: 1.25; }
+h4 { line-height: 1.3; }
 
-  /* ============================================================
-     SISTEMA CYBER — verde rector
-     ============================================================ */
-  /* Color rector (ya existía) */
-  --ficha-cyber: #00FF2A;
+p {
+  line-height: 1.6;
+  margin: 0 0 1em;
+}
 
-  /* Verdes estáticos del sistema (armonizan con #00FF2A) */
-  --cyber-claro:    #7dffb0; /* texto secundario y títulos sobre fondo oscuro */
-  --cyber-tenue:    #5ec97a; /* metadatos / fechas / indicadores apagados */
-  --cyber-oscuro:   #021a0f; /* texto e íconos sobre fondo verde puro */
-  --cyber-medio:    #00a63c; /* extremo oscuro para gradientes verdes */
-  --cyber-disabled: #2a3a33; /* bordes / botones deshabilitados */
-
-  /* Superficies oscuras del sistema cyber */
-  --cyber-bg:      #050807;
-  --cyber-panel:   #0a0f0d;
-  --cyber-panel-2: #0e1612;
-  --cyber-muted:   #7c948a;
-
-  /* Derivados dinámicos del verde rector (siguen a --ficha-cyber) */
-  --cyber-glow:   color-mix(in srgb, var(--ficha-cyber) 45%, transparent);
-  --cyber-soft:   color-mix(in srgb, var(--ficha-cyber) 12%, transparent);
-  --cyber-border: color-mix(in srgb, var(--ficha-cyber) 38%, transparent);
-  --cyber-grid:   color-mix(in srgb, var(--ficha-cyber) 5%,  transparent);
-
-  /* ============================================================
-     SISTEMA MAGENTA — magenta rector
-     ============================================================ */
-  --magenta-claro:   #ff66ff;
-  --magenta-bg:      #12001a;
-  --magenta-panel:   #1a0022;
-
-  --magenta-glow:    color-mix(in srgb, var(--mardel-identidad) 50%, transparent);
-  --magenta-soft:    color-mix(in srgb, var(--mardel-identidad) 12%, transparent);
-  --magenta-border:  color-mix(in srgb, var(--mardel-identidad) 45%, transparent);
-  --magenta-grid:    color-mix(in srgb, var(--mardel-identidad) 5%,  transparent);
-
-  /* ============================================================
-     SISTEMA AMARILLO — acento de acción
-     ============================================================ */
-  --amarillo-glow: color-mix(in srgb, var(--alerta-reportes) 55%, transparent);
-  --amarillo-soft: color-mix(in srgb, var(--alerta-reportes) 15%, transparent);
-
-  /* ---------- Colores marcas Mapa ---------- */
-  --alerta-gatillo:     #FF3B30;
-  --alerta-comisarias:  #00FFFF;
-  --alerta-reportes:    #FFFF00;
-  --alerta-seleccion:   #FF00FF;
-
-  /* ---------- Colores datos ---------- */
-  --info-bloque: red;
-
-  /* ---------- Barra lateral ---------- */
-  --fondo-barra-lateral:  #131313;
-  --iconos-barra-lateral: #FF00FF;
-  --active-barra-lateral: #ffffff;
-
-  /* ---------- Menú herramientas ---------- */
-  --fondo-menu-herramientas:            #030503;
-  --fondo-iconos-herramientas:          #FF00FF;
-  --fondo-seleccion-iconos-herramientas:#FFFF00;
-  --color-iconos-herramientas:          #030503;
-  --nombre-iconos-herramientas:         #FFFF00;
+code, pre, kbd, samp {
+  font-family: var(--font-cuerpo);
+  letter-spacing: -0.01em;
 }

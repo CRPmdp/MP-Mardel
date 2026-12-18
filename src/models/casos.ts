@@ -13,8 +13,8 @@ export interface CasoDependencia extends CasoBase {
     Nombre: string;
     Organismo: string;
     Partido: string;
-    Dirección: string;
-    Teléfono: string;
+    Direccion: string;
+    Telefono: string;
     Tel_Judicial: string;
     Tel_Jefe: string;
     Nombre_Anterior: string;

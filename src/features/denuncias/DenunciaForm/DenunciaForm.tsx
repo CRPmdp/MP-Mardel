@@ -1,6 +1,6 @@
 import type { FormEventHandler } from "react";
-import { useState } from "react";
-import { Link } from "react-router-dom";         
+import { useRef, useState } from "react";
+import { Link } from "react-router-dom";
 import { getStorage, ref, uploadBytes } from "firebase/storage";
 import type { FieldValue } from "firebase/firestore";
 import { collection, addDoc, serverTimestamp } from "firebase/firestore";
@@ -39,21 +39,32 @@ const uninitalizedReportFormData: ReportFormData = {
   anonima: false,
 };
 
+const FIELD_LABELS: Partial<Record<keyof ReportFormData, string>> = {
+  nombre: "Tu nombre",
+  telefono: "Tu teléfono",
+  email: "Tu correo electrónico",
+  fecha: "Fecha",
+  hora: "Hora aproximada",
+  lugar: "Lugar del hecho",
+  descripcion: "Descripción del hecho",
+};
+
+const MAX_TOTAL_BYTES = 1024 * 1024 * 1024; // 1 GB
+
 const getRequiredFields = (formData: ReportFormData): (keyof ReportFormData)[] => [
+  ...(formData.anonima ? [] : (["nombre", "telefono", "email"] as const)),
   "fecha",
   "hora",
   "lugar",
   "descripcion",
-  // Los datos personales sólo son obligatorios si la denuncia NO es anónima
-  ...(formData.anonima ? [] : (["nombre", "telefono", "email"] as const)),
 ];
 
 const getUnfilledRequiredFieldsKeys = (formData: ReportFormData) => {
   const requiredKeys = getRequiredFields(formData);
-  return Object.entries(formData)
-    .filter(([key]) => requiredKeys.includes(key as keyof ReportFormData))
-    .filter(([_key, value]) => value === null || value === "")
-    .map(([key]) => key);
+  return requiredKeys.filter((key) => {
+    const value = formData[key];
+    return value === null || (typeof value === "string" && value.trim() === "");
+  });
 };
 
 const DenunciaForm = () => {
@@ -67,26 +78,53 @@ const DenunciaForm = () => {
   const [success, setSuccess] = useState(false);
   const [wasAnonymous, setWasAnonymous] = useState(false);
 
+  const fileInputRef = useRef<HTMLInputElement>(null);
+
   const validateForm = () => {
     const emptyFields = getUnfilledRequiredFieldsKeys(formData);
     if (emptyFields.length > 0) {
+      const labels = emptyFields.map((key) => FIELD_LABELS[key] ?? key);
       setError(
-        `Por favor completa los campos obligatorios: ${emptyFields.join(", ")}`,
+        `Por favor completá los campos obligatorios: ${labels.join(", ")}.`,
       );
       return false;
     }
 
-    // El email sólo se valida si no es anónima
-    if (!formData.anonima) {
-      const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
-      if (!emailRegex.test(formData.email)) {
-        setError("Por favor ingresa un correo electrónico válido.");
+    const trimmedEmail = formData.email.trim();
+    const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+    // Si no es anónima, el email ya pasó el chequeo de vacío; validamos formato.
+    // Si es anónima pero escribió un email, también validamos que esté bien escrito.
+    if (trimmedEmail !== "" && !emailRegex.test(trimmedEmail)) {
+      setError("Por favor ingresá un correo electrónico válido.");
+      return false;
+    }
+
+    // Si es anónima y pidió asesoramiento legal pero no dejó email de contacto
+    if (
+      formData.anonima &&
+      formData.denunciarLegalmente &&
+      trimmedEmail === ""
+    ) {
+      setError(
+        "Para brindarte asesoramiento legal necesitamos que dejes un correo electrónico de contacto en la sección I.",
+      );
+      return false;
+    }
+
+    if (archivos && archivos.length > 0) {
+      const totalSize = Array.from(archivos).reduce(
+        (acc, file) => acc + file.size,
+        0,
+      );
+      if (totalSize > MAX_TOTAL_BYTES) {
+        setError("Los archivos adjuntos superan el límite máximo de 1 GB.");
         return false;
       }
     }
 
     if (!aceptoTerminos) {
-      setError("Debes aceptar los términos y condiciones para continuar.");
+      setError("Debés aceptar los términos y condiciones para continuar.");
       return false;
     }
 
@@ -110,43 +148,51 @@ const DenunciaForm = () => {
         tieneArchivos: boolean;
       } = {
         ...formData,
-        // Si es anónima, borramos cualquier residuo de datos personales
+        // Si es anónima, limpiamos nombre y teléfono, pero conservamos el email opcional si lo dejó
         ...(formData.anonima
-          ? { nombre: "", telefono: "", email: "" }
-          : {}),
+          ? {
+              nombre: "",
+              telefono: "",
+              email: formData.email.trim(),
+            }
+          : {
+              nombre: formData.nombre.trim(),
+              telefono: formData.telefono.trim(),
+              email: formData.email.trim(),
+            }),
         fechaCreacion: serverTimestamp(),
         estado: "nuevo",
         tieneArchivos: (archivos?.length ?? 0) > 0,
       };
 
-      // 1. Primero creamos la denuncia para obtener su ID
+      // 1. Creamos la denuncia para obtener su ID
       const denunciaRef = await addDoc(collection(db, "denuncias"), data);
 
-      // 2. Subir archivos si los hay
+      // 2. Subir archivos en paralelo si los hay
       if (archivos && archivos.length > 0) {
-        for (let i = 0; i < archivos.length; i++) {
-          const archivo = archivos[i];
-          if (archivo) {
-            const storage = getStorage();
-            const filePath = `${denunciaRef.id}/${Date.now()}_${archivo.name}`;
-            const storageRef = ref(storage, `archivos/${filePath}`);
-
-            await uploadBytes(storageRef, archivo);
-          }
-        }
+        const storage = getStorage();
+        const uploads = Array.from(archivos).map((archivo) => {
+          const filePath = `${denunciaRef.id}/${Date.now()}_${archivo.name}`;
+          const storageRef = ref(storage, `archivos/${filePath}`);
+          return uploadBytes(storageRef, archivo);
+        });
+        await Promise.all(uploads);
       }
 
       setWasAnonymous(formData.anonima);
       setSuccess(true);
 
-      // Resetear formulario
+      // Resetear formulario e input file
       setFormData(uninitalizedReportFormData);
       setArchivos(null);
+      if (fileInputRef.current) {
+        fileInputRef.current.value = "";
+      }
       setAceptoTerminos(false);
     } catch (err) {
       console.error("Error al enviar la denuncia:", err);
       setError(
-        "Ocurrió un error al enviar la denuncia. Por favor intenta nuevamente.",
+        "Ocurrió un error al enviar la denuncia. Por favor intentá nuevamente.",
       );
     } finally {
       setIsSending(false);
@@ -173,9 +219,121 @@ const DenunciaForm = () => {
         <h2>Quiero Denunciar</h2>
         <h4>un hecho de violencia policial</h4>
       </div>
-      <form onSubmit={handleSubmit}>
+
+      <form onSubmit={handleSubmit} noValidate>
+        {/* ============================================================
+            SECCIÓN I — TUS DATOS (primero para garantizar anonimato)
+            ============================================================ */}
         <h3>
           <span className={styles["section-number"]}>I</span>
+          Tus datos
+        </h3>
+
+        <div
+          className={`${styles["checkbox-group"]} ${styles["checkbox-highlight"]}`}
+        >
+          <input
+            type="checkbox"
+            id="anonima"
+            checked={formData.anonima}
+            onChange={(e) => {
+              const checked = e.target.checked;
+              setFormData((prev) => ({
+                ...prev,
+                anonima: checked,
+                // Al activar anónima limpiamos nombre y teléfono, pero mantenemos email por si quiere dejarlo
+                ...(checked ? { nombre: "", telefono: "" } : {}),
+              }));
+            }}
+          />
+          <label htmlFor="anonima">
+            <strong>Quiero que mi denuncia sea anónima.</strong> No guardaremos
+            tu nombre ni teléfono.
+          </label>
+        </div>
+
+        {formData.anonima ? (
+          <>
+            <div className={styles["anonimo-note"]}>
+              Tu denuncia se registrará sin datos personales. Si querés recibir
+              asesoramiento legal o que podamos escribirte, podés dejar un
+              correo electrónico opcional acá abajo.
+            </div>
+
+            <div className={styles["form-group"]}>
+              <label htmlFor="email-anonimo">
+                Correo electrónico (opcional)
+              </label>
+              <input
+                id="email-anonimo"
+                type="email"
+                value={formData.email}
+                placeholder="Tu correo electrónico (opcional)"
+                onChange={(e) =>
+                  setFormData((prev) => ({
+                    ...prev,
+                    email: e.target.value,
+                  }))
+                }
+              />
+            </div>
+          </>
+        ) : (
+          <>
+            <div className={styles["form-group"]}>
+              <input
+                type="text"
+                value={formData.nombre}
+                placeholder="Tu nombre completo"
+                onChange={(e) =>
+                  setFormData((prev) => ({
+                    ...prev,
+                    nombre: e.target.value,
+                  }))
+                }
+                required
+              />
+            </div>
+
+            <div className={styles["form-row"]}>
+              <div className={styles["form-group"]}>
+                <input
+                  type="tel"
+                  value={formData.telefono}
+                  placeholder="Tu teléfono"
+                  onChange={(e) =>
+                    setFormData((prev) => ({
+                      ...prev,
+                      telefono: e.target.value,
+                    }))
+                  }
+                  required
+                />
+              </div>
+
+              <div className={styles["form-group"]}>
+                <input
+                  type="email"
+                  value={formData.email}
+                  placeholder="Tu correo electrónico"
+                  onChange={(e) =>
+                    setFormData((prev) => ({
+                      ...prev,
+                      email: e.target.value,
+                    }))
+                  }
+                  required
+                />
+              </div>
+            </div>
+          </>
+        )}
+
+        {/* ============================================================
+            SECCIÓN II — LUGAR Y FECHA
+            ============================================================ */}
+        <h3>
+          <span className={styles["section-number"]}>II</span>
           Lugar y fecha
         </h3>
         <h4>¿Cuándo fue?</h4>
@@ -187,8 +345,8 @@ const DenunciaForm = () => {
               type="date"
               value={formData.fecha}
               onChange={(e) =>
-                setFormData((formData) => ({
-                  ...formData,
+                setFormData((prev) => ({
+                  ...prev,
                   fecha: e.target.value,
                 }))
               }
@@ -202,8 +360,8 @@ const DenunciaForm = () => {
               type="time"
               value={formData.hora}
               onChange={(e) =>
-                setFormData((formData) => ({
-                  ...formData,
+                setFormData((prev) => ({
+                  ...prev,
                   hora: e.target.value,
                 }))
               }
@@ -219,8 +377,8 @@ const DenunciaForm = () => {
             value={formData.lugar}
             placeholder="Especificá el lugar (barrio, calle, esquina, etc.)"
             onChange={(e) =>
-              setFormData((formData) => ({
-                ...formData,
+              setFormData((prev) => ({
+                ...prev,
                 lugar: e.target.value,
               }))
             }
@@ -228,8 +386,11 @@ const DenunciaForm = () => {
           />
         </div>
 
+        {/* ============================================================
+            SECCIÓN III — DESCRIPCIÓN DEL HECHO
+            ============================================================ */}
         <h3>
-          <span className={styles["section-number"]}>II</span>
+          <span className={styles["section-number"]}>III</span>
           Descripción del hecho
         </h3>
         <div className={styles["form-group"]}>
@@ -237,8 +398,8 @@ const DenunciaForm = () => {
             value={formData.descripcion}
             placeholder="Contanos qué pasó con la mayor cantidad de detalle posible"
             onChange={(e) =>
-              setFormData((formData) => ({
-                ...formData,
+              setFormData((prev) => ({
+                ...prev,
                 descripcion: e.target.value,
               }))
             }
@@ -247,17 +408,20 @@ const DenunciaForm = () => {
           />
         </div>
 
+        {/* ============================================================
+            SECCIÓN IV — DATOS DEL AGRESOR
+            ============================================================ */}
         <h3>
-          <span className={styles["section-number"]}>III</span>
+          <span className={styles["section-number"]}>IV</span>
           Datos del agresor
         </h3>
         <div className={styles["form-group"]}>
           <select
             value={formData.agresor ?? ""}
             onChange={(e) =>
-              setFormData((formData) => ({
-                ...formData,
-                agresor: e.target.value,
+              setFormData((prev) => ({
+                ...prev,
+                agresor: e.target.value || null,
               }))
             }
           >
@@ -295,9 +459,9 @@ const DenunciaForm = () => {
             value={formData.identificacion ?? ""}
             placeholder="Identificación (número de placa o distintivo)"
             onChange={(e) =>
-              setFormData((formData) => ({
-                ...formData,
-                identificacion: e.target.value,
+              setFormData((prev) => ({
+                ...prev,
+                identificacion: e.target.value || null,
               }))
             }
           />
@@ -309,109 +473,26 @@ const DenunciaForm = () => {
             value={formData.patente ?? ""}
             placeholder="Patente del móvil (si corresponde)"
             onChange={(e) =>
-              setFormData((formData) => ({
-                ...formData,
-                patente: e.target.value,
+              setFormData((prev) => ({
+                ...prev,
+                patente: e.target.value || null,
               }))
             }
           />
         </div>
 
-        <h3>
-          <span className={styles["section-number"]}>IV</span>
-          Tus datos
-        </h3>
-
-        <div
-          className={`${styles["checkbox-group"]} ${styles["checkbox-highlight"]}`}
-        >
-          <input
-            type="checkbox"
-            id="anonima"
-            checked={formData.anonima}
-            onChange={(e) => {
-              const checked = e.target.checked;
-              setFormData((prev) => ({
-                ...prev,
-                anonima: checked,
-                // Si se activa, limpiamos datos personales para no dejar residuos
-                ...(checked ? { nombre: "", telefono: "", email: "" } : {}),
-              }));
-            }}
-          />
-          <label htmlFor="anonima">
-            <strong>Quiero que mi denuncia sea anónima.</strong> No guardaremos
-            tu nombre, teléfono ni correo electrónico.
-          </label>
-        </div>
-
-        {formData.anonima ? (
-          <div className={styles["anonimo-note"]}>
-            Tu denuncia se registrará sin datos personales. Si más adelante
-            querés que te contactemos, desmarcá esta opción y completá tus
-            datos.
-          </div>
-        ) : (
-          <>
-            <div className={styles["form-group"]}>
-              <input
-                type="text"
-                value={formData.nombre}
-                placeholder="Tu nombre completo"
-                onChange={(e) =>
-                  setFormData((formData) => ({
-                    ...formData,
-                    nombre: e.target.value,
-                  }))
-                }
-                required
-              />
-            </div>
-
-            <div className={styles["form-row"]}>
-              <div className={styles["form-group"]}>
-                <input
-                  type="tel"
-                  value={formData.telefono}
-                  placeholder="Tu teléfono"
-                  onChange={(e) =>
-                    setFormData((formData) => ({
-                      ...formData,
-                      telefono: e.target.value,
-                    }))
-                  }
-                  required
-                />
-              </div>
-
-              <div className={styles["form-group"]}>
-                <input
-                  type="email"
-                  value={formData.email}
-                  placeholder="Tu correo electrónico"
-                  onChange={(e) =>
-                    setFormData((formData) => ({
-                      ...formData,
-                      email: e.target.value,
-                    }))
-                  }
-                  required
-                />
-              </div>
-            </div>
-          </>
-        )}
-
+        {/* ============================================================
+            SECCIÓN V — ARCHIVOS ADJUNTOS
+            ============================================================ */}
         <h3>
           <span className={styles["section-number"]}>V</span>
           Archivos adjuntos
         </h3>
         <div className={styles["form-group"]}>
           <input
+            ref={fileInputRef}
             type="file"
-            onChange={(e) => {
-              setArchivos(e.target.files);
-            }}
+            onChange={(e) => setArchivos(e.target.files)}
             multiple
             accept="video/*,image/*,.pdf,.doc,.docx"
           />
@@ -420,6 +501,9 @@ const DenunciaForm = () => {
           </small>
         </div>
 
+        {/* ============================================================
+            SECCIÓN VI — OPCIONES
+            ============================================================ */}
         <h3>
           <span className={styles["section-number"]}>VI</span>
           Opciones
@@ -431,8 +515,8 @@ const DenunciaForm = () => {
             id="visibilizar"
             checked={formData.visibilizar}
             onChange={(e) =>
-              setFormData((formData) => ({
-                ...formData,
+              setFormData((prev) => ({
+                ...prev,
                 visibilizar: e.target.checked,
               }))
             }
@@ -449,8 +533,8 @@ const DenunciaForm = () => {
             id="denunciarLegalmente"
             checked={formData.denunciarLegalmente}
             onChange={(e) =>
-              setFormData((formData) => ({
-                ...formData,
+              setFormData((prev) => ({
+                ...prev,
                 denunciarLegalmente: e.target.checked,
               }))
             }

@@ -1,54 +1,110 @@
-/* Terminos.module.css */
+/* ============================================================
+   TÉRMINOS Y CONDICIONES — Terminos.module.css
+   Lectura cómoda sobre variables globales de index.css
+   ============================================================ */
 
 .terminosContainer {
   min-height: 100vh;
-  padding: 10vh 6vw;
-  background-color: var(--main-fondo);        /* #232128 */
-  color: var(--font-color-cuerpo);            /* #F8F8F8 */
-  font-family: var(--font-cuerpo);
-  box-sizing: border-box;
   max-width: 100%;
+  padding: 6vh 5vw 10vh;
+  box-sizing: border-box;
+  background-color: var(--main-fondo);
+  color: var(--font-color-cuerpo);
+  font-family: var(--font-cuerpo);
+}
+
+.content {
+  max-width: 68ch;
+  margin: 0 auto;
+  padding: 2.5rem 1.75rem;
+  box-sizing: border-box;
+  background-color: color-mix(in srgb, var(--main-fondo) 88%, var(--font-color-cuerpo) 4%);
+  border: 1px solid color-mix(in srgb, var(--azul-comisarias) 16%, transparent);
+  border-radius: 4px;
+}
+
+.pageTitle {
+  margin: 0 0 2rem 0;
+  padding-bottom: 1rem;
+  font-family: var(--font-titulo);
+  font-weight: 600;
+  font-size: 2rem;
+  line-height: 1.2;
+  letter-spacing: 0.03em;
+  color: var(--font-color-titulo);
+  border-bottom: 1px solid color-mix(in srgb, var(--azul-comisarias) 30%, transparent);
 }
 
 .header {
-  font-family: var(--font-titulo);            /* CYN Modulator DemiBold */
+  margin: 2.5rem 0 0.9rem 0;
+  padding-bottom: 0.45rem;
+  font-family: var(--font-titulo);
   font-weight: 600;
-  font-size: 1.75rem;
-  line-height: 1.3;
-  color: var(--alerta-comisarias);            /* #00FFFF — cian como acento formal */
-  margin: 4vh 0 2vh 0;
-  padding: 0;
-  max-width: 75ch;                            /* ancho de línea legible */
-  border-bottom: 1px solid rgba(0, 255, 255, 0.25);
-  padding-bottom: 1vh;
-}
-
-.header:first-child {
-  margin-top: 0;
+  font-size: 1.35rem;
+  line-height: 1.35;
+  color: color-mix(in srgb, var(--azul-comisarias) 78%, var(--font-color-cuerpo));
+  border-bottom: 1px solid color-mix(in srgb, var(--font-color-cuerpo) 12%, transparent);
+  scroll-margin-top: 6rem;
 }
 
 .text {
-  font-family: var(--font-cuerpo);            /* Disket Mono */
-  font-size: 1rem;
-  line-height: 1.7;
-  color: var(--font-color-cuerpo);
-  margin: 0 0 2vh 0;
+  margin: 0 0 1.35rem 0;
   padding: 0;
-  max-width: 75ch;
-  text-align: left;                           /* justify + mono = ilegible */
+  font-size: 0.95rem;
+  line-height: 1.85;
+  letter-spacing: 0.01em;
+  color: color-mix(in srgb, var(--font-color-cuerpo) 86%, transparent);
+  text-align: left;
+}
+
+.text:last-child {
+  margin-bottom: 0;
+}
+
+.list {
+  list-style: disc;
+  padding-left: 1.5rem;
+  margin: 0 0 1.35rem 0;
+}
+
+.list .text {
+  margin-bottom: 0.85rem;
+}
+
+.list .text:last-child {
+  margin-bottom: 0;
+}
+
+.anchorLink {
+  color: color-mix(in srgb, var(--azul-comisarias) 82%, var(--font-color-cuerpo));
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  transition: color 0.15s ease;
+}
+
+.anchorLink:hover {
+  color: var(--amarillo-cyber);
 }
 
 @media (min-width: 768px) {
   .terminosContainer {
-    padding: 10vh 15vw;
+    padding: 8vh 6vw 12vh;
+  }
+
+  .content {
+    padding: 3.5rem 3.5rem;
+  }
+
+  .pageTitle {
+    font-size: 2.5rem;
   }
 
   .header {
-    font-size: 2rem;
+    font-size: 1.5rem;
   }
 
   .text {
-    font-size: 1.05rem;
-    line-height: 1.75;
+    font-size: 1rem;
+    line-height: 1.9;
   }
 }

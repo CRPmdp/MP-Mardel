@@ -46,7 +46,7 @@ export default function Filtros({ filtros, onToggleFilter }: Props) {
         onClick={() => onToggleFilter("gatillo")}
       >
         <Icons icon={"gatillo_mapa"} className={styles.filterIcon} iconSize={"2rem"} />
-        <h4 className={styles.filterName}>Muertes por la Policia</h4>
+        <h4 className={styles.filterName}>Letalidad</h4>
       </div>
     </div>
   );

@@ -1,11 +1,12 @@
-import { useState, useEffect } from "react";
-import { useParams } from "react-router-dom";
-//componentes
+import { useMemo } from "react";
+import { Link, useParams } from "react-router-dom";
+// componentes
 import Icons from "../../../components/Iconos/Icons";
-//recursos
+// recursos
 import RecursoPost from "./RecursosPost";
 import SubMenuPost from "./SubMenuPost";
-//json fuente
+
+// json fuente
 import migrantesData from "./migrantes.json";
 import ambulantesData from "./ambulantes.json";
 import filmarData from "./filmar.json";
@@ -16,91 +17,81 @@ import guiaData from "./guia.json";
 // css
 import styles from "./RecursosPost.module.css";
 
-/** @typedef {{ title: string; content: string; }} Post */
-/** @typedef {Post & { id: string; }} PostWithId */
+const DOMINIO_CONFIG = {
+  migrantes: { data: migrantesData, subtitle: "RECURSOS PARA MIGRANTES" },
+  ambulantes: { data: ambulantesData, subtitle: "TRABAJADORES/AS AMBULANTES" },
+  filmar: { data: filmarData, subtitle: "CÓMO FILMAR" },
+  genero: { data: generoData, subtitle: "RECURSOS DE GÉNERO" },
+  institucionales: {
+    data: institucionalesData,
+    subtitle: "RECURSOS INSTITUCIONALES",
+  },
+  detencion: { data: detencionData, subtitle: "ANTE DETENCIÓN" },
+  guia: { data: guiaData, subtitle: "GUÍA BÁSICA" },
+};
 
-/** @type {(sentence: string) => string;} */
-const getStringOfFirstLettersOfSentence = (sentence) =>
+const getStringOfFirstLettersOfSentence = (sentence = "") =>
   sentence
     .split(" ")
+    .filter(Boolean)
     .map((wrd) => wrd[0])
-    .filter((w) => w !== undefined)
     .join("");
 
-/**
- *
- * @param {Post[]} posts
- * @returns {PostWithId[]}
- */
-const addUniqueIdentifierToPosts = (posts) =>
+const addUniqueIdentifierToPosts = (posts = []) =>
   posts.map((p, index) => ({
     ...p,
-    id: getStringOfFirstLettersOfSentence(p.title) + index,
+    id: `${getStringOfFirstLettersOfSentence(p.title)}-${index}`,
   }));
 
 const Recurso = () => {
   const { dominio } = useParams();
-  /** @type {[PostWithId[], (p: PostWithId[]) => void]} */
-  const [posts, setPosts] = useState([]);
 
-  // Cargar los datos del archivo JSON correspondiente al dominio
-  useEffect(() => {
-    const cargarPosts = () => {
-      // Elegir el archivo JSON según el dominio
-      let data;
-      switch (dominio) {
-        case "migrantes":
-          data = migrantesData;
-          break;
-        case "ambulantes":
-          data = ambulantesData;
-          break;
-        case "filmar":
-          data = filmarData;
-          break;
-        case "genero":
-          data = generoData;
-          break;
-        case "institucionales":
-          data = institucionalesData;
-          break;
-        case "detencion":
-          data = detencionData;
-          break;
-        case "guia":
-          data = guiaData;
-          break;
-        default:
-          console.error("Dominio no válido");
+  const { posts, subtitle } = useMemo(() => {
+    if (!dominio || !(dominio in DOMINIO_CONFIG)) {
+      if (dominio) {
+        console.error(`Dominio no válido: ${dominio}`);
       }
-      if (data) {
-        setPosts(addUniqueIdentifierToPosts(data.posts));
-      }
-    };
+      return { posts: [], subtitle: "" };
+    }
 
-    cargarPosts();
+    const config = DOMINIO_CONFIG[dominio];
+    const list = Array.isArray(config.data?.posts)
+      ? addUniqueIdentifierToPosts(config.data.posts)
+      : [];
+
+    return { posts: list, subtitle: config.subtitle };
   }, [dominio]);
 
   return (
-    <div className={styles.recurso}>
-      <div className={styles.header}>
-        <div>
-          <Icons icon={dominio} className={styles.icon} iconSize="2.2rem" />
-          <h3 className={styles.title}>{dominio}</h3>
-        </div>
+    <section className={styles.recurso} aria-label={subtitle || dominio || "Recurso"}>
+      <div className={styles.layoutGrid}>
+        <aside className={styles.identityCard}>
+          <span className={styles.icon}>
+            <Icons icon={dominio} iconSize="3rem" />
+          </span>
 
-        <div className={styles.menuContainer}>
-          {posts.map((post, index) => (
-            <SubMenuPost key={index} title={post.title} href={post.id} />
+          <h2 className={styles.title}>{dominio}</h2>
+
+          {subtitle && <p className={styles.subTitle}>{subtitle}</p>}
+
+          <Link to="/recursos" className={styles.backLink}>
+            ← VOLVER A RECURSOS
+          </Link>
+        </aside>
+
+        <nav className={styles.menuContainer} aria-label="Secciones del recurso">
+          {posts.map((post) => (
+            <SubMenuPost key={post.id} title={post.title} href={post.id} />
           ))}
-        </div>
+        </nav>
       </div>
+
       <div className={styles.postContainer}>
-        {posts.map((post, index) => (
-          <RecursoPost key={index} {...post} />
+        {posts.map((post) => (
+          <RecursoPost key={post.id} {...post} />
         ))}
       </div>
-    </div>
+    </section>
   );
 };
 

@@ -2,52 +2,70 @@
   "posts": [
     {
       "title": "FISCALÍAS DE VIOLENCIA DE GÉNERO",
-      "subtitle": "Reciben denuncias:",
-      "Teléfono": "Las 24hs llamando al 0800-333-47225",
+      "subtitle": "Reciben denuncias las 24hs ",
+      "Teléfono": "0800-333-47225",
       "Email": "violenciadegenero@jursoc.unlp.edu.ar",
       "content": "Por teléfono, por la web o te podés dirigir directamente a las fiscalías especializadas en violencia de género. Encontralas en: https://www.mpf.gob.ar/ufem",
       "link": "https://denuncias.fiscalias.gob.ar/"
     },
     {
-      "title": "OFICINA DE VIOLENCIA DOMÉSTICA",
-      "Dirección": "Lavalle 1250 (CABA)",
-      "content": "Atención las 24hs",
-      "link": "https://www.ovd.gov.ar/ovd/"
+      "title": "Listado de organismos públicos",
+      "subtitle":  "UFEM (Unidad Fiscal Especializada en Violencia contra las Mujeres, Ministerio Público Fiscal)",
+      "Dirección": "",
+      "content": "Sección del sitio de la Unidad Fiscal Especializada en Violencia contra las Mujeres (UFEM) del Ministerio Público Fiscal (actualmente consignada como 'En proceso de actualización') que reúne un directorio de organismos públicos, líneas de atención y recursos institucionales vinculados a violencia doméstica, violencia de género y trata de personas (incluyendo OVD, Línea 144, Línea 137, Policía de la Ciudad, Defensoría del Pueblo de CABA, Defensa Pública, Oficina de la Mujer CSJN, CONSAVIG y Línea 145).",
+      "link": "https://www.mpf.gob.ar/ufem/listado-de-organismos-publicos/"
     },
     {
       "title": "Línea 137",
-      "subtitle": "para llamadas telefónicas",
+      "subtitle": "Programa Las Víctimas contra las Violencia",
       "Teléfono": "137",
-      "content": "Brinda atención a víctimas de violencia familiar y sexual. Podes llamar para que te acompañen a radicar la denuncia en cualquiera de estos espacios, para que cuentes con contención y no estés sola. Con la denuncia podés solicitar medidas de protección tales como una restricción perimetral, botón antipánico, exclusión del hogar, entre otras.",
-      "link": "https://www.argentina.gob.ar/tema/violenciayabuso"
+      "WhatsApp": "(54 9 11) 3133-1000",
+      "content": "Servicio de atención, contención, asistencia y acompañamiento para víctimas de violencia familiar y/o sexual, grooming y violencias contra niños, niñas y adolescentes, además de orientación para el acceso a la justicia a través de los Centros de Acceso a la Justicia. Cuenta con un equipo interdisciplinario de psicólogas, trabajadoras sociales y abogados que articula con recursos locales de seguridad y asistencia, realiza seguimiento de salud, procesos judiciales y medidas de protección, y acompaña en gestiones como atención hospitalaria, radicación de denuncias o alojamiento; por convenio también opera en localidades de Misiones y Chaco.",
+      "link": "https://www.argentina.gob.ar/justicia/violencia-familiar-sexual"
     },
     {
       "title": "Línea 144",
-      "subtitle": "para llamadas telefónicas",
+      "subtitle": "",
       "Teléfono": "Comunicate gratis las 24hs a la línea 144.",
-      "content": "Para recibir asesoramiento y consultar por oficinas receptoras de denuncias en otros lugares del país.",
-      "WhatsApp": "1127716463"
+      "WhatsApp": "221 508 5988",
+      "content": "Servicio provincial de atención telefónica y por mensajería (gratuito y confidencial, las 24 horas los 365 días del año) en situaciones de violencia por razones de género en la Provincia de Buenos Aires, en el marco de la Ley 26.485. Brinda información, contención y asesoramiento a través de un equipo interdisciplinario (Derecho, Psicología, Trabajo Social y áreas afines) ante todos los tipos y modalidades de violencia de género contemplados en la Ley 26.485 (física, psicológica, sexual, económica y patrimonial, simbólica, política, doméstica, institucional, laboral, contra la libertad reproductiva, obstétrica, mediática y en el espacio público), derivando las llamadas desde PBA a la sede provincial para conectar con recursos territoriales y articular en el seguimiento con áreas municipales y provinciales (Género, Derechos Humanos, Salud, Educación, Servicios Locales, entre otras).",
+      "link": "https://www.gba.gob.ar/mujeres/linea144"
     },
     {
-      "title": "CENTRO DE JUSTICIA DE LA MUJER Y LGBTIQ+",
-      "Teléfono": "0800-999-68537",
-      "Email": "cjm@jusbaires.gob.ar",
-      "content": "Centros de Atención: La Boca: Av. Pedro de Mendoza 2689 / Microcentro: Av de Mayo 654  / Atención: De lunes a viernes de 9 a 18 hs",
-      "link": "https://cjmujer.gob.ar/"
+      "title": "Programa de Prevención y Asistencia a la Violencia de Género",
+      "subtitle": "Dirección de la Mujer — Municipalidad de General Pueyrredon",
+      "Dirección": "Alberti 1518 (sede de la Dirección de la Mujer; incluye Hogar de Tránsito Doctora Gloria Galé)",
+      "Teléfono": "Línea malva 108 (lunes a viernes de 8 a 20, gratuita)",
+      "content": "Programa de la Dirección de la Mujer del Municipio de General Pueyrredon destinado a prevenir la violencia de género y orientar, asesorar, contener y derivar a mujeres en situación de violencia y personas vinculadas a la temática, con abordaje interdisciplinario (psicológico, jurídico y social) y articulación con áreas municipales, provinciales y ONG. Incluye asistencia psicológica individual, grupos de ayuda mutua, grupo de reflexión para varones que ejercen violencia hacia sus parejas (residentes en General Pueyrredon, derivados del servicio interno o del Poder Judicial), asesoramiento jurídico y asistencia para denuncias en el marco de la Ley 12.569, el Hogar de Tránsito Doctora Gloria Galé para mujeres en situación de alto riesgo con o sin hijos, el taller Noviazgos sin violencia (jóvenes de 15 a 18 años) y la Oficina Descentralizada de la Comisaría de la Mujer y la Familia (lunes a viernes de 10 a 16 en Alberti 1518, para denuncias de violencia familiar bajo Ley Provincial 12.569 y abuso sexual).",
+      "link": "https://www.mardelplata.gob.ar/mujerviolencia"
     },
     {
-      "title": "MINISTERIO PÚBLICO DE LA DEFENSA",
-      "link": "https://www.mpd.gov.ar/index.php/violencia-de-genero"
+      "title": "Violencia de género: ¿Dónde reclamar?",
+      "subtitle": " Defensoría del Pueblo de la Provincia de Buenos Aires",
+      "Dirección": "Sede Central: Calle 50 N° 687, 1900 La Plata, Buenos Aires", 
+      "Teléfono": "0800 222 5262 (24 hs)",
+      "WhatsApp": "221 358 1323",
+      "content": "Guía temática publicada en el portal de la Defensoría del Pueblo de la Provincia de Buenos Aires (21 de abril de 2023) que orienta a personas que atraviesan situaciones de violencia de género, difundiendo su propia atención las 24 horas y su área de Orientación Pericial, junto con canales y recursos de otros organismos (Línea 144, Línea 911 para emergencias o riesgo de vida, Centros Integrales de la Mujer con atención psicológica, social y patrocinio jurídico, Línea 137, UFEM y Programa de Salud Sexual para anticoncepción e interrupción legal del embarazo).",
+      "link": "https://www.defensorba.org.ar/contenido/violencia-de-genero-donde-reclamar"
     },
     {
-      "title": "FISCALÍAS DE GÉNERO CABA",
-      "link": "https://mpfciudad.gob.ar/tematicas/2020-03-09-21-42-38-violencia-de-genero",
-      "Email": "denuncias@fiscalias.gob.ar",
-      "content": "Cuenta con equipos especializados de violencia de género CABA / Denuncia presencial de lunes a viernes de 9 a 20hs."
+      "title": "ASOCIACI",
+      "Dirección": "Mar del Plata, Buenos Aires (sede / Casa de Lucía reportada en Mar del Plata)",
+      "Email": "todessomoslucia@gmail.com",
+      "content": "Iniciativa y asociación civil impulsada a partir del femicidio de Lucía Pérez ocurrido en Mar del Plata en octubre de 2016 (hecho que marcó movilizaciones y paros nacionales de mujeres y reclamos por justicia y contra la violencia de género y la violencia institucional/judicial). Desarrolla acciones de incidencia, acompañamiento, memoria, exigencia de justicia y espacios comunitarios vinculados a la erradicación de las violencias machistas (incluyendo la apertura de la Casa de Lucía en Mar del Plata y articulaciones con observatorios y campañas asociadas).",
+      "link": "https://www.instagram.com/somos.lucia/?hl=es"
     },
     {
-      "title": "ESPACIOS DE CERCANÍA",
-      "content": "Podés buscar asistencia y espacios de denuncia cercanos a tu domicilio en: https://www.argentina.gob.ar/tema/violenciayabuso"
+      "title": "AMI",
+      "subtitle": "Mar del Plata (Asociación Mundo Igualitario / Asociación Mar del Plata Igualitaria)",
+      "Dirección": "Mar del Plata, Buenos Aires (talleres y encuentros reportados en espacios como Vieytes 209 esq. Alem y Centro de Salud N.º 1, Colón y Salta)",
+      "content": "Organización local de Mar del Plata vinculada a la defensa de los derechos humanos y la diversidad sexual y de género, con participación en redes y reclamos colectivos (como cupo laboral travesti trans, derechos de niñeces y adolescencias trans/no hegemónicas y rechazo a la violencia institucional o policial). Ha impulsado talleres presenciales y virtuales para jóvenes/adolescentes de identidades trans o no hegemónicas y para familias, docentes o entornos afectivos, coordinados junto a profesionales y familias, además de redes de asistencia comunitaria.",
+      "link": "https://www.instagram.com/ami.mardelplata/"
+    },
+    {
+      "title": "Asamblea Mostri",
+      "content": "Espacio asambleario y colectivo de Mar del Plata vinculado a los derechos humanos, el transfeminismo y las disidencias sexuales y de género, con participación en convocatorias y marchas antifascistas y antirracistas, actividades culturales y comunitarias en barrios locales y acompañamiento o articulación en casos de violencia institucional, acoso laboral y demandas de diversidad.",
+      "link": "https://www.instagram.com/asambleamostri.mdp/"
     }
   ]
 }

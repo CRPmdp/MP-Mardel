@@ -1,22 +1,8 @@
 /* ============================================================
    DenunciaForm — "Vigilancia Cyberpunk"
-   Paleta: negro terminal + verde neón (--ficha-cyber)
+   Unificado con variables globales de index.css
+   Color rector: --verde-cyber (#00FF2A)
    ============================================================ */
-
-:root {
-  --cyber-black:      #050807;
-  --cyber-panel:      #0a0f0d;
-  --cyber-panel-2:    #0e1612;
-  --cyber-border:     #172a23;
-  --cyber-border-soft:#101c16;
-  --cyber-text:       #d8fff1;
-  --cyber-muted:      #6d8f7f;
-  --cyber-danger:     #ff3366;
-  --cyber-grid:       rgba(34, 255, 136, 0.045);
-
-  /* Verde principal — si tenés --ficha-cyber global, gana ese */
-  --cyber: var(--ficha-cyber, #22ff88);
-}
 
 /* ---------- Contenedor: consola de vigilancia ---------- */
 .denuncia-form-container {
@@ -24,16 +10,15 @@
   margin: 2rem auto 60px auto;
   position: relative;
   background:
-    /* grilla sutil */
     linear-gradient(var(--cyber-grid) 1px, transparent 1px) 0 0 / 100% 32px,
     linear-gradient(90deg, var(--cyber-grid) 1px, transparent 1px) 0 0 / 32px 100%,
     radial-gradient(
       140% 60% at 50% 0%,
-      color-mix(in srgb, var(--cyber) 8%, transparent),
+      color-mix(in srgb, var(--verde-cyber) 8%, transparent),
       transparent 60%
     ),
-    var(--cyber-black);
-  color: var(--cyber-text);
+    var(--cyber-bg);
+  color: var(--main-font);
   border: 1px solid var(--cyber-border);
   clip-path: polygon(
     0 20px, 20px 0,
@@ -43,7 +28,7 @@
   );
   box-shadow:
     inset 0 0 60px rgba(0, 0, 0, 0.6),
-    0 0 40px color-mix(in srgb, var(--cyber) 8%, transparent);
+    0 0 40px color-mix(in srgb, var(--verde-cyber) 8%, transparent);
   overflow: hidden;
 }
 
@@ -54,18 +39,24 @@
   position: absolute;
   width: 28px;
   height: 28px;
-  border: 2px solid var(--cyber);
-  filter: drop-shadow(0 0 6px color-mix(in srgb, var(--cyber) 60%, transparent));
+  border: 2px solid var(--verde-cyber);
+  filter: drop-shadow(0 0 6px var(--cyber-glow));
   pointer-events: none;
   z-index: 2;
 }
+
 .denuncia-form-container::before {
-  top: 6px; left: 6px;
-  border-right: none; border-bottom: none;
+  top: 6px;
+  left: 6px;
+  border-right: none;
+  border-bottom: none;
 }
+
 .denuncia-form-container::after {
-  bottom: 6px; right: 6px;
-  border-left: none; border-top: none;
+  bottom: 6px;
+  right: 6px;
+  border-left: none;
+  border-top: none;
 }
 
 /* ---------- Header: puesto de vigilancia ---------- */
@@ -75,10 +66,14 @@
   background:
     radial-gradient(
       120% 100% at 50% -30%,
-      color-mix(in srgb, var(--cyber) 22%, transparent),
+      color-mix(in srgb, var(--verde-cyber) 22%, transparent),
       transparent 55%
     ),
-    linear-gradient(180deg, #071410 0%, #050807 100%);
+    linear-gradient(
+      180deg,
+      color-mix(in srgb, var(--verde-cyber) 6%, var(--cyber-bg)) 0%,
+      var(--cyber-bg) 100%
+    );
   border-bottom: 1px solid var(--cyber-border);
   overflow: hidden;
 }
@@ -89,13 +84,8 @@
   position: absolute;
   inset: 0 0 auto 0;
   height: 2px;
-  background: linear-gradient(
-    90deg,
-    transparent,
-    var(--cyber),
-    transparent
-  );
-  box-shadow: 0 0 12px var(--cyber);
+  background: linear-gradient(90deg, transparent, var(--verde-cyber), transparent);
+  box-shadow: 0 0 12px var(--verde-cyber);
   animation: cyber-scan 4.5s ease-in-out infinite;
   opacity: 0.9;
 }
@@ -109,10 +99,10 @@
   width: 8px;
   height: 8px;
   border-radius: 50%;
-  background: var(--cyber);
+  background: var(--verde-cyber);
   box-shadow:
-    0 0 10px var(--cyber),
-    0 0 0 4px color-mix(in srgb, var(--cyber) 15%, transparent);
+    0 0 10px var(--verde-cyber),
+    0 0 0 4px var(--cyber-soft);
   animation: cyber-pulse 2s ease-in-out infinite;
 }
 
@@ -120,34 +110,37 @@
   0%, 100% { transform: translateX(-35%); opacity: 0.4; }
   50%      { transform: translateX(35%);  opacity: 1; }
 }
+
 @keyframes cyber-pulse {
-  0%, 100% { box-shadow: 0 0 10px var(--cyber), 0 0 0 4px color-mix(in srgb, var(--cyber) 15%, transparent); }
-  50%      { box-shadow: 0 0 16px var(--cyber), 0 0 0 8px color-mix(in srgb, var(--cyber) 5%, transparent); }
+  0%, 100% { box-shadow: 0 0 10px var(--verde-cyber), 0 0 0 4px var(--cyber-soft); }
+  50%      { box-shadow: 0 0 16px var(--verde-cyber), 0 0 0 8px color-mix(in srgb, var(--verde-cyber) 5%, transparent); }
 }
 
 .denuncia-title h2,
 .denuncia-title h4 {
   text-align: center;
   margin-block: 0.3rem;
-  color: var(--cyber-text);
 }
 
 .denuncia-title h2 {
-  font-weight: 800;
+  font-family: var(--font-titulo);
+  font-weight: 600;
   letter-spacing: 0.04em;
+  color: var(--main-font);
   text-shadow:
-    0 0 8px color-mix(in srgb, var(--cyber) 40%, transparent),
-    0 0 24px color-mix(in srgb, var(--cyber) 20%, transparent);
+    0 0 8px var(--cyber-glow),
+    0 0 24px color-mix(in srgb, var(--verde-cyber) 20%, transparent);
 }
 
 .denuncia-title h4 {
-  color: var(--cyber);
-  font-family: "JetBrains Mono", ui-monospace, "SF Mono", Menlo, monospace;
-  font-weight: 500;
+  color: var(--verde-cyber);
+  font-family: var(--font-mono);
+  font-weight: 400;
   letter-spacing: 0.12em;
   text-transform: uppercase;
   font-size: 0.78rem;
 }
+
 .denuncia-title h4::before { content: "> "; opacity: 0.7; }
 .denuncia-title h4::after  { content: " _"; opacity: 0.7; animation: cyber-blink 1.1s steps(1) infinite; }
 
@@ -156,17 +149,17 @@
 }
 
 /* ---------- Form ---------- */
-form {
+.denuncia-form-container form {
   padding: 2rem 2rem 2.5rem;
   position: relative;
 }
 
-form h3 {
+.denuncia-form-container form h3 {
   display: flex;
   align-items: center;
   gap: 0.7rem;
-  color: var(--cyber-text);
-  font-family: "JetBrains Mono", ui-monospace, "SF Mono", Menlo, monospace;
+  color: var(--main-font);
+  font-family: var(--font-mono);
   font-size: 0.85rem;
   letter-spacing: 0.12em;
   text-transform: uppercase;
@@ -176,20 +169,23 @@ form h3 {
   border-bottom: 1px solid var(--cyber-border);
 }
 
-form h3:first-of-type { margin-top: 0; }
+.denuncia-form-container form h3:first-of-type {
+  margin-top: 0;
+}
 
-form h4 {
+.denuncia-form-container form h4 {
   color: var(--cyber-muted);
-  font-family: "JetBrains Mono", ui-monospace, "SF Mono", Menlo, monospace;
-  font-weight: 500;
+  font-family: var(--font-mono);
+  font-weight: 400;
   margin-top: 1.25rem;
   margin-bottom: 0.6rem;
   font-size: 0.82rem;
   letter-spacing: 0.06em;
 }
-form h4::before {
+
+.denuncia-form-container form h4::before {
   content: "// ";
-  color: var(--cyber);
+  color: var(--verde-cyber);
   opacity: 0.6;
 }
 
@@ -201,32 +197,35 @@ form h4::before {
   flex-shrink: 0;
   width: 30px;
   height: 30px;
-  background: var(--cyber);
-  color: #021a0f;
+  background: var(--verde-cyber);
+  color: var(--cyber-oscuro);
   clip-path: polygon(6px 0, 100% 0, calc(100% - 6px) 100%, 0 100%);
-  font-family: "JetBrains Mono", ui-monospace, monospace;
+  font-family: var(--font-mono);
   font-size: 0.75rem;
-  font-weight: 800;
+  font-weight: 700;
   letter-spacing: 0.04em;
-  box-shadow: 0 0 14px color-mix(in srgb, var(--cyber) 45%, transparent);
+  box-shadow: 0 0 14px var(--cyber-glow);
 }
 
 /* ---------- Inputs: consola terminal ---------- */
-.form-group { margin-bottom: 1.25rem; }
+.form-group {
+  margin-bottom: 1.25rem;
+}
 
 .form-group label {
   display: block;
   margin-bottom: 0.45rem;
-  font-family: "JetBrains Mono", ui-monospace, "SF Mono", Menlo, monospace;
-  font-weight: 500;
+  font-family: var(--font-mono);
+  font-weight: 400;
   color: var(--cyber-muted);
   font-size: 0.75rem;
   letter-spacing: 0.08em;
   text-transform: uppercase;
 }
+
 .form-group label::before {
   content: "> ";
-  color: var(--cyber);
+  color: var(--verde-cyber);
   opacity: 0.7;
 }
 
@@ -239,14 +238,15 @@ form h4::before {
 .form-group select,
 .form-group input[type="file"] {
   width: 100%;
+  box-sizing: border-box;
   padding: 0.85rem 1rem;
   border: 1px solid var(--cyber-border);
-  border-left: 2px solid var(--cyber);
+  border-left: 2px solid var(--verde-cyber);
   border-radius: 0;
-  font-size: 1rem;
-  font-family: "JetBrains Mono", ui-monospace, "SF Mono", Menlo, monospace;
+  font-size: 0.95rem;
+  font-family: var(--font-mono);
   background: var(--cyber-panel);
-  color: var(--cyber-text);
+  color: var(--main-font);
   color-scheme: dark;
   transition:
     border-color 0.2s ease,
@@ -263,7 +263,7 @@ form h4::before {
 .form-group input:hover,
 .form-group textarea:hover,
 .form-group select:hover {
-  border-color: color-mix(in srgb, var(--cyber) 30%, var(--cyber-border));
+  border-color: color-mix(in srgb, var(--verde-cyber) 55%, transparent);
   background: var(--cyber-panel-2);
 }
 
@@ -271,14 +271,14 @@ form h4::before {
 .form-group input:focus,
 .form-group textarea:focus,
 .form-group select:focus {
-  border-color: var(--cyber);
+  border-color: var(--verde-cyber);
   border-left-width: 3px;
   background: var(--cyber-panel-2);
   outline: none;
   box-shadow:
-    0 0 0 1px var(--cyber),
-    0 0 18px color-mix(in srgb, var(--cyber) 35%, transparent),
-    inset 0 0 20px color-mix(in srgb, var(--cyber) 5%, transparent);
+    0 0 0 1px var(--verde-cyber),
+    0 0 18px color-mix(in srgb, var(--verde-cyber) 35%, transparent),
+    inset 0 0 20px var(--cyber-grid);
 }
 
 .form-group textarea {
@@ -290,7 +290,7 @@ form h4::before {
 .form-group select {
   cursor: pointer;
   appearance: none;
-  background-image: url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 12 12'%3E%3Cpath fill='%2322ff88' d='M6 8.825 1.575 4.4 2.4 3.575 6 7.175 9.6 3.575l.825.825z'/%3E%3C/svg%3E");
+  background-image: url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 12 12'%3E%3Cpath fill='%2300FF2A' d='M6 8.825 1.575 4.4 2.4 3.575 6 7.175 9.6 3.575l.825.825z'/%3E%3C/svg%3E");
   background-repeat: no-repeat;
   background-position: right 1rem center;
   padding-right: 2.5rem;
@@ -302,15 +302,16 @@ form h4::before {
   cursor: pointer;
   border-left-width: 1px;
 }
+
 .form-group input[type="file"]::file-selector-button {
   background: transparent;
-  color: var(--cyber);
-  border: 1px solid var(--cyber);
+  color: var(--verde-cyber);
+  border: 1px solid var(--verde-cyber);
   padding: 0.55rem 1rem;
   border-radius: 0;
   cursor: pointer;
   margin-right: 0.85rem;
-  font-weight: 600;
+  font-weight: 400;
   font-family: inherit;
   letter-spacing: 0.06em;
   text-transform: uppercase;
@@ -320,10 +321,11 @@ form h4::before {
     color 0.2s ease,
     box-shadow 0.2s ease;
 }
+
 .form-group input[type="file"]::file-selector-button:hover {
-  background: var(--cyber);
-  color: #021a0f;
-  box-shadow: 0 0 16px color-mix(in srgb, var(--cyber) 50%, transparent);
+  background: var(--verde-cyber);
+  color: var(--cyber-oscuro);
+  box-shadow: 0 0 16px var(--cyber-glow);
 }
 
 /* ---------- Fila de 2 columnas ---------- */
@@ -352,8 +354,8 @@ form h4::before {
 
 .checkbox-group:hover {
   background: var(--cyber-panel-2);
-  border-left-color: var(--cyber);
-  box-shadow: 0 0 12px color-mix(in srgb, var(--cyber) 12%, transparent);
+  border-left-color: var(--verde-cyber);
+  box-shadow: 0 0 12px var(--cyber-soft);
 }
 
 .checkbox-group input[type="checkbox"] {
@@ -361,16 +363,16 @@ form h4::before {
   width: 1.15rem;
   height: 1.15rem;
   margin-top: 0.15rem;
-  accent-color: var(--cyber);
+  accent-color: var(--verde-cyber);
   cursor: pointer;
 }
 
 .checkbox-group label {
   cursor: pointer;
   font-weight: 400;
-  color: var(--cyber-text);
+  color: var(--main-font);
   line-height: 1.45;
-  font-family: "JetBrains Mono", ui-monospace, "SF Mono", Menlo, monospace;
+  font-family: var(--font-mono);
   font-size: 0.85rem;
 }
 
@@ -379,49 +381,55 @@ form h4::before {
   background:
     radial-gradient(
       120% 100% at 0% 0%,
-      color-mix(in srgb, var(--cyber) 14%, transparent),
+      color-mix(in srgb, var(--verde-cyber) 14%, transparent),
       transparent 60%
     ),
     var(--cyber-panel);
-  border: 1px solid color-mix(in srgb, var(--cyber) 55%, transparent);
-  border-left: 3px solid var(--cyber);
+  border: 1px solid color-mix(in srgb, var(--verde-cyber) 55%, transparent);
+  border-left: 3px solid var(--verde-cyber);
   box-shadow:
-    0 0 0 1px color-mix(in srgb, var(--cyber) 10%, transparent),
-    0 0 20px color-mix(in srgb, var(--cyber) 15%, transparent);
+    0 0 0 1px color-mix(in srgb, var(--verde-cyber) 10%, transparent),
+    0 0 20px var(--cyber-soft);
 }
+
 .checkbox-highlight:hover {
   background:
     radial-gradient(
       120% 100% at 0% 0%,
-      color-mix(in srgb, var(--cyber) 22%, transparent),
+      color-mix(in srgb, var(--verde-cyber) 22%, transparent),
       transparent 60%
     ),
     var(--cyber-panel-2);
-  border-color: var(--cyber);
+  border-color: var(--verde-cyber);
 }
-.checkbox-highlight label { color: var(--cyber-muted); }
+
+.checkbox-highlight label {
+  color: var(--cyber-muted);
+}
+
 .checkbox-highlight strong {
-  color: var(--cyber);
+  color: var(--verde-cyber);
   font-weight: 700;
-  text-shadow: 0 0 10px color-mix(in srgb, var(--cyber) 50%, transparent);
+  text-shadow: 0 0 10px var(--cyber-glow);
 }
 
 /* Nota modo anónimo */
 .anonimo-note {
   padding: 1.1rem 1.25rem;
-  background: color-mix(in srgb, var(--cyber) 6%, var(--cyber-panel));
-  border: 1px dashed color-mix(in srgb, var(--cyber) 45%, transparent);
+  background: color-mix(in srgb, var(--verde-cyber) 6%, var(--cyber-panel));
+  border: 1px dashed var(--cyber-border);
   border-radius: 0;
   color: var(--cyber-muted);
-  font-family: "JetBrains Mono", ui-monospace, monospace;
+  font-family: var(--font-mono);
   font-size: 0.85rem;
   line-height: 1.6;
   margin-bottom: 1.25rem;
   text-align: center;
   letter-spacing: 0.02em;
 }
-.anonimo-note::before { content: "[ "; color: var(--cyber); opacity: 0.7; }
-.anonimo-note::after  { content: " ]"; color: var(--cyber); opacity: 0.7; }
+
+.anonimo-note::before { content: "[ "; color: var(--verde-cyber); opacity: 0.7; }
+.anonimo-note::after  { content: " ]"; color: var(--verde-cyber); opacity: 0.7; }
 
 /* ---------- Botón ---------- */
 .form-actions {
@@ -433,13 +441,13 @@ form h4::before {
 .submit-button {
   position: relative;
   background: transparent;
-  color: var(--cyber);
-  border: 2px solid var(--cyber);
+  color: var(--verde-cyber);
+  border: 2px solid var(--verde-cyber);
   padding: 0.9rem 2.5rem;
   border-radius: 0;
-  font-family: "JetBrains Mono", ui-monospace, monospace;
+  font-family: var(--font-mono);
   font-size: 0.9rem;
-  font-weight: 700;
+  font-weight: 400;
   letter-spacing: 0.12em;
   text-transform: uppercase;
   cursor: pointer;
@@ -449,8 +457,8 @@ form h4::before {
     0 100%, 0 10px
   );
   box-shadow:
-    0 0 20px color-mix(in srgb, var(--cyber) 25%, transparent),
-    inset 0 0 20px color-mix(in srgb, var(--cyber) 8%, transparent);
+    0 0 20px color-mix(in srgb, var(--verde-cyber) 25%, transparent),
+    inset 0 0 20px color-mix(in srgb, var(--verde-cyber) 8%, transparent);
   transition:
     background 0.2s ease,
     color 0.2s ease,
@@ -459,11 +467,11 @@ form h4::before {
 }
 
 .submit-button:hover:not(:disabled) {
-  background: var(--cyber);
-  color: #021a0f;
+  background: var(--verde-cyber);
+  color: var(--cyber-oscuro);
   box-shadow:
-    0 0 30px color-mix(in srgb, var(--cyber) 60%, transparent),
-    inset 0 0 20px color-mix(in srgb, var(--cyber) 30%, transparent);
+    0 0 30px color-mix(in srgb, var(--verde-cyber) 60%, transparent),
+    inset 0 0 20px color-mix(in srgb, var(--verde-cyber) 30%, transparent);
   animation: cyber-glitch 0.35s ease;
 }
 
@@ -472,14 +480,13 @@ form h4::before {
 }
 
 .submit-button:disabled {
-  border-color: #2a3a33;
-  color: #4a6058;
+  border-color: var(--cyber-disabled);
+  color: var(--cyber-muted);
   background: transparent;
   box-shadow: none;
   cursor: not-allowed;
 }
 
-/* Glitch sutil al hover */
 @keyframes cyber-glitch {
   0%   { transform: translate(0, 0); }
   20%  { transform: translate(-2px, 1px); }
@@ -491,21 +498,22 @@ form h4::before {
 
 /* ---------- Error ---------- */
 .error-message {
-  background: color-mix(in srgb, var(--cyber-danger) 12%, var(--cyber-black));
-  color: #ffc8d3;
+  background: color-mix(in srgb, var(--alerta-gatillo) 12%, var(--cyber-bg));
+  color: var(--main-font);
   padding: 1rem 1.25rem;
   border-radius: 0;
   margin-bottom: 1.5rem;
-  border-left: 3px solid var(--cyber-danger);
-  font-family: "JetBrains Mono", ui-monospace, monospace;
+  border-left: 3px solid var(--alerta-gatillo);
+  font-family: var(--font-mono);
   font-size: 0.85rem;
   letter-spacing: 0.02em;
-  box-shadow: 0 0 18px color-mix(in srgb, var(--cyber-danger) 25%, transparent);
+  box-shadow: 0 0 18px color-mix(in srgb, var(--alerta-gatillo) 25%, transparent);
   animation: shakeIn 0.4s ease;
 }
+
 .error-message::before {
   content: "! ERROR // ";
-  color: var(--cyber-danger);
+  color: var(--alerta-gatillo);
   font-weight: 700;
 }
 
@@ -524,12 +532,12 @@ form h4::before {
   background:
     radial-gradient(
       120% 100% at 50% 0%,
-      color-mix(in srgb, var(--cyber) 20%, transparent),
+      color-mix(in srgb, var(--verde-cyber) 20%, transparent),
       transparent 60%
     ),
-    var(--cyber-black);
-  border: 1px solid color-mix(in srgb, var(--cyber) 40%, transparent);
-  color: var(--cyber-text);
+    var(--cyber-bg);
+  border: 1px solid var(--cyber-border);
+  color: var(--main-font);
   max-width: 90vw;
   clip-path: polygon(
     0 20px, 20px 0,
@@ -539,7 +547,7 @@ form h4::before {
   );
   box-shadow:
     inset 0 0 60px rgba(0, 0, 0, 0.6),
-    0 0 40px color-mix(in srgb, var(--cyber) 20%, transparent);
+    0 0 40px color-mix(in srgb, var(--verde-cyber) 20%, transparent);
 }
 
 .success-icon {
@@ -550,52 +558,66 @@ form h4::before {
   height: 64px;
   border-radius: 50%;
   background: transparent;
-  color: var(--cyber);
-  border: 2px solid var(--cyber);
-  font-family: "JetBrains Mono", ui-monospace, monospace;
+  color: var(--verde-cyber);
+  border: 2px solid var(--verde-cyber);
+  font-family: var(--font-mono);
   font-size: 2rem;
-  font-weight: 800;
+  font-weight: 700;
   margin-bottom: 1rem;
   box-shadow:
-    0 0 0 6px color-mix(in srgb, var(--cyber) 10%, transparent),
-    0 0 30px color-mix(in srgb, var(--cyber) 45%, transparent),
-    inset 0 0 20px color-mix(in srgb, var(--cyber) 15%, transparent);
-  text-shadow: 0 0 12px var(--cyber);
+    0 0 0 6px var(--cyber-soft),
+    0 0 30px var(--cyber-glow),
+    inset 0 0 20px var(--cyber-soft);
+  text-shadow: 0 0 12px var(--verde-cyber);
 }
 
 .denuncia-success h2 {
+  font-family: var(--font-titulo);
   margin-bottom: 1rem;
-  color: var(--cyber-text);
-  text-shadow: 0 0 14px color-mix(in srgb, var(--cyber) 40%, transparent);
+  color: var(--main-font);
+  text-shadow: 0 0 14px var(--cyber-glow);
 }
 
 .denuncia-success p {
-  font-family: "JetBrains Mono", ui-monospace, monospace;
+  font-family: var(--font-mono);
   font-size: 1rem;
   margin: 0;
   color: var(--cyber-muted);
   letter-spacing: 0.02em;
 }
-.denuncia-success p::before { content: "> "; color: var(--cyber); opacity: 0.7; }
+
+.denuncia-success p::before {
+  content: "> ";
+  color: var(--verde-cyber);
+  opacity: 0.7;
+}
 
 /* ---------- Auxiliares ---------- */
-small {
+.denuncia-form-container small {
   display: block;
   margin-top: 0.5rem;
   color: var(--cyber-muted);
-  font-family: "JetBrains Mono", ui-monospace, monospace;
+  font-family: var(--font-mono);
   font-size: 0.75rem;
   letter-spacing: 0.03em;
 }
 
-.denuncia-form-container textarea {
-  font-family: inherit;
-  font-size: 1.05em;
+.terms-link {
+  color: var(--verde-cyber);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: color 0.15s ease;
+}
+
+.terms-link:hover {
+  color: var(--amarillo-cyber);
 }
 
 /* ---------- Responsive ---------- */
 @media (max-width: 640px) {
-  form { padding: 1.25rem; }
+  .denuncia-form-container form { padding: 1.25rem; }
   .denuncia-title { padding: 2rem 1.25rem 1.75rem; }
   .form-row { grid-template-columns: 1fr; }
   .form-actions { justify-content: stretch; }
@@ -614,17 +636,4 @@ small {
   .submit-button:hover:not(:disabled) {
     animation: none;
   }
-}
-
-.terms-link {
-  color: var(--ficha-cyber);          /* verde cyber del sistema */
-  text-decoration: underline;
-  text-underline-offset: 3px;
-  font-weight: 600;
-  cursor: pointer;
-  transition: color 0.15s ease;
-}
-
-.terms-link:hover {
-  color: var(--fondo-seleccion-iconos-herramientas);   /* amarillo */
 }

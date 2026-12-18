@@ -13,7 +13,7 @@
   --cyber-panel:  #0a0f0d;
   --cyber-bg:     #050807;
   --cyber-text:   #e6f7ec;
-  --mono:         "JetBrains Mono", ui-monospace, "SF Mono", Menlo, monospace;
+  --mono:         var( --font-mono);
 
   position: relative;
   display: flex;

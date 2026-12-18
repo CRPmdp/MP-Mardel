@@ -1,48 +1,39 @@
 /* ============================================================
    RECURSOS — Recursero.module.css
    "Consola magenta + alerta amarilla"
-   Paleta local: #FF00FF (identidad) + #FFFF00 (acción)
+   Unificado con variables globales de index.css
+   Colores rectores: --mardel-identidad (#FF00FF) + --amarillo-cyber (#FFFF00)
    ============================================================ */
 
 /* ============================================================
    BASE (Mobile)
    ============================================================ */
 
-.recursosContainer {
-  /* Paleta local */
-  --magenta:        #ff00ff;
-  --magenta-claro:  #ff66ff;
-  --magenta-glow:   rgba(255, 0, 255, 0.5);
-  --magenta-soft:   rgba(255, 0, 255, 0.12);
-  --magenta-border: rgba(255, 0, 255, 0.5);
-  --magenta-bg:     #12001a;
-  --magenta-panel:  #1a0022;
-  --magenta-grid:   rgba(255, 0, 255, 0.05);
-  --amarillo:       #ffff00;
-  --amarillo-glow:  rgba(255, 255, 0, 0.55);
-  --amarillo-soft:  rgba(255, 255, 0, 0.15);
-  --mono:           "JetBrains Mono", ui-monospace, "SF Mono", Menlo, monospace;
+.mapBlur {
+  display: none;
+}
 
+.recursosContainer {
   position: fixed;
-  inset: 0;
+  inset: 0.75rem 0 76px 0;
   z-index: 3000;
   display: flex;
   flex-direction: column;
   align-items: center;
-  justify-content: center;
-  width: 98vw;
-  height: 90vh;
-  margin: auto;
-  padding: 2vh 1vw;
-  gap: 2vh 0;
+  justify-content: flex-start;
+  width: 96vw;
+  max-height: calc(100vh - 88px);
+  margin: 0 auto;
+  padding: 1rem;
+  gap: 1rem;
+  overflow-y: auto;
+  -webkit-overflow-scrolling: touch;
   box-sizing: border-box;
-  color: var(--amarillo);
+  color: var(--amarillo-cyber);
 
   background:
-    /* grilla sutil magenta */
     linear-gradient(var(--magenta-grid) 1px, transparent 1px) 0 0 / 100% 28px,
     linear-gradient(90deg, var(--magenta-grid) 1px, transparent 1px) 0 0 / 28px 100%,
-    /* halo radial magenta */
     radial-gradient(80% 60% at 50% 40%, var(--magenta-soft), transparent 70%),
     var(--magenta-bg);
 
@@ -61,11 +52,14 @@
 /* ----- Header del módulo ----- */
 .titleContainer {
   position: relative;
-  display: grid;
-  grid-template-columns: 4fr 1fr;
-  width: 95%;
-  height: 35vh;
-  margin: auto;
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 0.75rem;
+  flex-shrink: 0;
+  width: 100%;
+  padding: 1.5rem 1.25rem 1.25rem;
+  box-sizing: border-box;
   background: var(--magenta-panel);
   border: 1px solid var(--magenta-border);
   box-shadow:
@@ -86,8 +80,8 @@
   position: absolute;
   inset: 0 0 auto 0;
   height: 2px;
-  background: linear-gradient(90deg, transparent, var(--magenta), transparent);
-  box-shadow: 0 0 12px var(--magenta);
+  background: linear-gradient(90deg, transparent, var(--mardel-identidad), transparent);
+  box-shadow: 0 0 12px var(--mardel-identidad);
   animation: rec-scan 4.5s ease-in-out infinite;
   opacity: 0.85;
   pointer-events: none;
@@ -98,51 +92,56 @@
   50%      { transform: translateX(25%);  opacity: 1; }
 }
 
+.headerText {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.6rem;
+  z-index: 1;
+}
+
 .headerIcon {
-  align-self: center;
-  justify-self: center;
-  padding: 3vh 8vw;
-  color: var(--amarillo);
+  flex-shrink: 0;
+  color: var(--amarillo-cyber);
   filter: drop-shadow(0 0 10px var(--amarillo-glow));
 }
 
 .title {
-  position: relative;
-  bottom: 10px;
   margin: 0;
-  padding: 10vh 0 0 5vh;
   font-family: var(--font-titulo);
   font-weight: 600;
-  font-size: 40px;
-  color: var(--magenta);
+  font-size: 2rem;
+  line-height: 1.05;
+  color: var(--mardel-identidad);
   text-shadow: 0 0 16px var(--magenta-glow);
 }
 
 .subTitle {
-  position: relative;
   margin: 0;
-  padding-left: 5vh;
-  font-family: var(--font-subtitulo);
+  font-family: var(--font-cuerpo);
   font-weight: 400;
-  font-size: 18px;
-  color: var(--amarillo);
+  font-size: 0.95rem;
+  line-height: 1.4;
+  color: var(--amarillo-cyber);
   text-shadow: 0 0 10px var(--amarillo-glow);
 }
 
-/* Botón "organizate" — acción amarilla */
+/* Botón "ORGANIZATE" — visible y destacado */
 .organizate {
-  position: absolute;
-  top: 23vh;
-  right: 10vw;
-  width: 25vw;
-  height: 3vh;
-  padding: 1vh 1vw;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 0.25rem;
+  padding: 0.6rem 1.2rem;
   font-family: var(--font-subtitulo);
   font-weight: 400;
-  text-align: center;
-  color: var(--amarillo);
-  background: transparent;
-  border: 1px solid var(--amarillo);
+  font-size: 0.9rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  text-decoration: none;
+  color: var(--amarillo-cyber);
+  background: color-mix(in srgb, var(--amarillo-cyber) 10%, transparent);
+  border: 1px solid var(--amarillo-cyber);
   cursor: pointer;
   clip-path: polygon(
     8px 0, 100% 0,
@@ -153,33 +152,41 @@
   transition:
     background 0.2s ease,
     color 0.2s ease,
-    box-shadow 0.2s ease;
+    box-shadow 0.2s ease,
+    transform 0.15s ease;
 }
 
-.organizate:hover {
-  background: var(--amarillo);
+.organizate:hover,
+.organizate:focus-visible {
+  background: var(--amarillo-cyber);
   color: var(--magenta-bg);
-  box-shadow: 0 0 20px var(--amarillo-glow);
+  box-shadow: 0 0 22px var(--amarillo-glow);
+  transform: translateY(-1px);
+  outline: none;
 }
 
-/* ----- Listado de recursos ----- */
+/* ----- Listado de recursos (1 columna en celular) ----- */
 .recursos {
   display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 0.6vh 0.6vw;
-  width: 94%;
-  margin: auto;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 0.7rem;
+  width: 100%;
+  flex-shrink: 0;
 }
 
 .recursoContainer {
   display: grid;
-  grid-template-columns: 3fr 1fr;
-  height: 10vh;
-  margin: 0.6vh 1vw;
+  grid-template-columns: 1fr auto;
+  align-items: center;
+  gap: 0.75rem;
+  min-height: 4rem;
+  padding: 0.75rem 1rem;
+  box-sizing: border-box;
+  text-decoration: none;
   background: var(--magenta-panel);
   border: 1px solid var(--magenta-border);
-  border-left: 3px solid var(--magenta);
-  color: var(--amarillo);
+  border-left: 3px solid var(--mardel-identidad);
+  color: var(--amarillo-cyber);
   cursor: pointer;
   clip-path: polygon(0 8px, 8px 0, 100% 0, 100% 100%, 0 100%);
   transition:
@@ -188,30 +195,31 @@
     box-shadow 0.2s ease;
 }
 
-.recursoContainer:hover {
-  background: color-mix(in srgb, var(--magenta) 18%, var(--magenta-panel));
-  border-color: var(--amarillo);
-  border-left-color: var(--amarillo);
+.recursoContainer:hover,
+.recursoContainer:focus-visible {
+  background: color-mix(in srgb, var(--mardel-identidad) 18%, var(--magenta-panel));
+  border-color: var(--amarillo-cyber);
+  border-left-color: var(--amarillo-cyber);
   box-shadow:
     0 0 20px var(--amarillo-glow),
     inset 0 0 20px var(--amarillo-soft);
+  outline: none;
 }
 
 .icon {
-  margin-top: 2vh;
-  padding: 0 2vw;
-  text-align: right;
-  color: var(--amarillo);
+  display: inline-flex;
+  align-items: center;
+  justify-content: flex-end;
+  color: var(--amarillo-cyber);
   filter: drop-shadow(0 0 6px var(--amarillo-glow));
 }
 
 .iconName {
-  align-self: center;
   margin: 0;
-  padding: 0 3vw;
   font-family: var(--font-cuerpo);
   font-weight: 400;
-  font-size: 1rem;
+  font-size: 0.95rem;
+  line-height: 1.3;
   color: var(--magenta-claro);
   letter-spacing: 0.02em;
   text-shadow: 0 0 8px var(--magenta-glow);
@@ -223,28 +231,33 @@
 
 @media (min-width: 768px) {
   .mapBlur {
-    position: absolute;
+    display: block;
+    position: fixed;
     inset: 0;
     z-index: 2000;
+    pointer-events: none;
     backdrop-filter: blur(10px);
     -webkit-backdrop-filter: blur(11.2px);
-    background-color: rgba(255, 0, 255, 0.08);
+    background-color: var(--magenta-soft);
     box-shadow:
       0 4px 30px rgba(0, 0, 0, 0.1),
-      inset 0 0 80px rgba(255, 0, 255, 0.06);
+      inset 0 0 80px color-mix(in srgb, var(--mardel-identidad) 6%, transparent);
   }
 
   .recursosContainer {
     inset: unset;
-    top: 20vh;
-    left: 15vw;
+    top: 10vh;
+    left: 50%;
+    transform: translateX(-50%);
     z-index: 2500;
-    width: 50vw;
-    height: 35vh;
-    padding: 2vh 1vw;
-    border: 6vh solid var(--magenta);
-    border-right-width: 17vw;
-    background: transparent;
+    justify-content: space-between;
+    width: 72vw;
+    max-width: 1120px;
+    max-height: 82vh;
+    padding: 2.5rem;
+    gap: 2.5rem;
+    border: 6px solid var(--mardel-identidad);
+    background: color-mix(in srgb, var(--magenta-bg) 88%, transparent);
     backdrop-filter: blur(11.2px);
     -webkit-backdrop-filter: blur(11.2px);
     clip-path: none;
@@ -253,81 +266,68 @@
       0 4px 30px rgba(0, 0, 0, 0.3);
   }
 
-  /* Panel de identidad en magenta puro */
+  /* Panel superior / identidad magenta */
   .titleContainer {
-    position: absolute;
-    left: -10px;
-    width: 30vw;
-    height: 40vh;
-    padding-top: 3vh;
-    border: 1px solid var(--magenta);
-    background: linear-gradient(180deg, var(--magenta) 0%, #b800b8 100%);
+    align-items: center;
+    padding: 2.25rem 2.5rem;
+    background: linear-gradient(
+      135deg,
+      var(--mardel-identidad) 0%,
+      color-mix(in srgb, var(--mardel-identidad) 72%, var(--main-fondo)) 100%
+    );
+    border-color: var(--mardel-identidad);
     box-shadow:
       0 0 30px var(--magenta-glow),
       inset 0 0 60px rgba(0, 0, 0, 0.25);
-    clip-path: polygon(0 14px, 14px 0, 100% 0, 100% 100%, 0 100%);
   }
 
   /* Scanline amarilla sobre el bloque magenta */
   .titleContainer::before {
-    background: linear-gradient(90deg, transparent, var(--amarillo), transparent);
-    box-shadow: 0 0 14px var(--amarillo);
+    background: linear-gradient(90deg, transparent, var(--amarillo-cyber), transparent);
+    box-shadow: 0 0 14px var(--amarillo-cyber);
+  }
+
+  .headerText {
+    gap: 0.6rem;
   }
 
   .headerIcon {
-    position: absolute;
-    top: 0;
-    left: 4vw;
-    padding: 0;
     color: var(--magenta-bg);
     filter: drop-shadow(0 0 4px rgba(0, 0, 0, 0.35));
   }
 
   .title {
-    bottom: 0;
-    padding-left: 4vw;
+    font-size: 2.6rem;
     color: var(--magenta-bg);
     text-shadow: 0 0 8px rgba(255, 255, 255, 0.25);
   }
 
   .subTitle {
-    padding: 2vh 0 0 4vw;
     color: var(--magenta-bg);
     text-shadow: none;
   }
 
-  /* Callout lateral amarillo */
+  /* Botón ORGANIZATE bien visible y con contraste alto */
   .organizate {
-    top: 1vh;
-    right: auto;
-    left: 31.2vw;
-    width: 16vw;
-    height: 23vh;
-    max-height: 32vh;
-    padding: 10vh 2vw 0 2vw;
-    border: 1px solid var(--amarillo);
+    margin-top: 0.75rem;
+    padding: 0.7rem 1.5rem;
+    font-size: 1rem;
     background: var(--magenta-panel);
-    box-shadow: 0 0 20px var(--amarillo-soft);
-    font-size: 1.5rem;
-    text-align: left;
-    color: var(--amarillo);
+    color: var(--amarillo-cyber);
+    border: 1px solid var(--amarillo-cyber);
+    box-shadow: 0 0 18px var(--amarillo-soft);
   }
 
-  .organizate:hover {
-    background: var(--amarillo);
+  .organizate:hover,
+  .organizate:focus-visible {
+    background: var(--amarillo-cyber);
     color: var(--magenta-bg);
-    box-shadow: 0 0 30px var(--amarillo-glow);
+    box-shadow: 0 0 28px var(--amarillo-glow);
   }
 
   .recursos {
-    position: absolute;
-    top: 40vh;
-    left: 0;
     grid-template-columns: repeat(6, 1fr);
-    gap: 2vw;
-    width: 100%;
-    padding: 0 2vw;
-    box-sizing: border-box;
+    gap: 1.25rem;
   }
 
   .recursoContainer {
@@ -335,9 +335,9 @@
     flex-direction: column;
     align-items: center;
     justify-content: flex-start;
-    gap: 1vh;
+    gap: 0.85rem;
     height: auto;
-    margin: 0;
+    padding: 0.5rem;
     border: none;
     background: transparent;
     box-shadow: none;
@@ -345,7 +345,8 @@
     clip-path: none;
   }
 
-  .recursoContainer:hover {
+  .recursoContainer:hover,
+  .recursoContainer:focus-visible {
     background: transparent;
     box-shadow: none;
     border-color: transparent;
@@ -354,17 +355,13 @@
   /* Íconos circulares: contorno amarillo con halo */
   .recursoContainer .icon {
     order: 1;
-    display: flex;
-    align-items: center;
     justify-content: center;
-    width: 5rem;
-    height: 5rem;
-    margin: 0;
-    padding: 0;
+    width: 4.5rem;
+    height: 4.5rem;
     border-radius: 50%;
-    border: 2px solid var(--amarillo);
+    border: 2px solid var(--amarillo-cyber);
     background: var(--magenta-panel);
-    color: var(--amarillo);
+    color: var(--amarillo-cyber);
     box-sizing: border-box;
     filter: drop-shadow(0 0 8px var(--amarillo-soft));
     transition:
@@ -374,10 +371,11 @@
       box-shadow 0.15s ease;
   }
 
-  .recursoContainer .icon:hover {
-    background: var(--amarillo);
+  .recursoContainer:hover .icon,
+  .recursoContainer:focus-visible .icon {
+    background: var(--amarillo-cyber);
     color: var(--magenta-bg);
-    border-color: var(--amarillo);
+    border-color: var(--amarillo-cyber);
     box-shadow: 0 0 22px var(--amarillo-glow);
     filter: none;
   }
@@ -385,9 +383,8 @@
   .recursoContainer .iconName {
     order: 2;
     width: 100%;
-    padding: 0;
-    font-size: 0.85rem;
-    line-height: 1.2;
+    font-size: 0.82rem;
+    line-height: 1.25;
     text-align: center;
     color: var(--magenta-claro);
     text-shadow: 0 0 8px var(--magenta-glow);
@@ -396,5 +393,7 @@
 
 /* Accesibilidad */
 @media (prefers-reduced-motion: reduce) {
-  .titleContainer::before { animation: none; }
+  .titleContainer::before {
+    animation: none;
+  }
 }
