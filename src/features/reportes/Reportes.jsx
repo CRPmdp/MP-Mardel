@@ -1,13 +1,17 @@
 import styles from "./Reportes.module.css";
 import { Link } from "react-router-dom";
 
+const BASE = import.meta.env.BASE_URL || "/";
+const baseUrl = BASE.endsWith("/") ? BASE : `${BASE}/`;
+const reporteImageSrc = `${baseUrl}images/reportes/LoboPunk-Investigaciones.png`;
+
 const reportes = [
   {
     id: 0,
     titulo: "Reportes de la violencia policial",
     fecha: "Proximamente",
     urlReporte: "/reporte-cero",
-    portada: "/images/reportes/LoboPunk-Investigaciones.png",
+    portada: reporteImageSrc,
     partes: [
       { titulo: "El mapa de la policia: una necesidad de la ciudad [proximamente]" },
     ],
