@@ -61,7 +61,7 @@ const Denuncias = () => {
                   Si preferís el anonimato podes registrar tu caso sin cargar tus datos personales.
                 </p>
                 <p>
-                  Si preferis, te podes comunicar con nosotros escribiendos a WhatsApp 
+                  Si preferis, te podes comunicar con nosotros escribiendonos a WhatsApp 
             
             <a
               className={styles.orgLink}
