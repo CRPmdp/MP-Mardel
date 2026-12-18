@@ -108,7 +108,7 @@ const Mapa = () => {
 
   return (
     <section className={styles.Mapa}>
-      <LogoMapa nombreCiudad={configActual.nombre} ocultarEnMobile={true} />
+      <LogoMapa ocultarEnMobile={true} />
 
       {/* Componente de Filtros de Capas */}
       <Filtros filtros={filtros} onToggleFilter={handleToggleFilter} />

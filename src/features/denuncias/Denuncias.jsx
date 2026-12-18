@@ -55,17 +55,34 @@ const Denuncias = () => {
             <div className={styles.menu}>
               <div className={styles.buttonContainer}>
                 <p>
-                  El objetivo de este registro es visibilizar el abuso policial,
-                  para fortalecer las redes de cuidado ciudadano. Pero no
-                  implica automáticamente ninguna presentación institucional. En
-                  el caso de que quieras hacer una denuncia legal luego de
-                  llenar este formulario, podemos recomendarte cómo proceder.
+                  Si vos o alguien en tu entorno sufrió violencia institucional: no estás solx.
+                  Registrando tu caso en este mapa ayudas a visibilizar el problema y sumar información para cuidarnos entre todxs. 
+                  Si cargas tu nombre y teléfono podemos contactarnos para acompañarte y brindar asesoramiento legal. 
+                  Si preferís el anonimato podes registrar tu caso sin cargar tus datos personales.
                 </p>
                 <p>
-                  Te pedimos información de contacto, para verificar los hechos.
-                  Por eso nos vamos a comunicar con vos, por el canal que
-                  elijas. Si querés, podés mantener el anonimato. Y solo
-                  publicaremos la fuente, en el caso de que vos nos autorices.
+                  Si preferis, te podes comunicar con nosotros escribiendos a WhatsApp 
+            
+            <a
+              className={styles.orgLink}
+              href="https://wa.me/message/SELDDOFOWCB6K1"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              (+54 9 2236 75-2615) 
+            </a>
+          
+                  {" "}las 24hs del dia o nuestras redes{" "}
+            
+            <a
+              className={styles.orgLink}
+              href="https://www.instagram.com/mapadelapoliciamdp/"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              (mapadelapoliciamdp)
+            </a>
+          .
                 </p>
               </div>
             </div>

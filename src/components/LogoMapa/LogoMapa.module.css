@@ -1,68 +1,35 @@
 .LogoMapa {
   position: absolute;
-  top: 25px;
-  left: 25px;
+  top: 12px;
+  left: 12px;
   z-index: 10;
   text-decoration: none;
   color: var(--mardel-identidad);
-  
-  /* Flexbox consistente: El isotipo a la derecha, los textos a la izquierda */
-  display: flex;
-  flex-direction: row-reverse;
-  align-items: center;
-  gap: 12px;
-}
 
-.textoContainer {
   display: flex;
-  flex-direction: column;
-  justify-content: center;
+  align-items: center;
 }
 
 .isotipo {
-  height: 2.5 rem;
-  flex-shrink: 0; /* 🚀 Clave: impide que el logo se deforme si se achica la pantalla */
+  display: block;
+  height: 2.5rem;
+  width: auto;
+  flex-shrink: 0;
 }
 
-.LogoTitulo {
-  font-size: 18px;
-  font-family: "Ronnia", sans-serif;
-  font-weight: 900;
-  margin: 0;
-  line-height: 1.1;
-}
-
-.LogoSubTitulo {
-  font-size: 12px;
-  margin: 4px 0 0 0;
-  font-family: sans-serif;
-}
-
-/* 📱 Lógica de visibilidad en Mobile (cuando el overview está abierto) */
 @media (max-width: 1000px) {
   .LogoMapa.hiddenOnMobile {
-    display: none !important; /* Desaparece limpiamente sin romper el layout del mapa */
+    display: none !important;
   }
 }
 
-/* 💻 Desktop: Mantiene el mismo orden flex pero escala de tamaño */
 @media (min-width: 1000px) {
   .LogoMapa {
-    left: 12vw;
-    top: 3vh;
+    top: 16px;
+    left: 34px; /* probá 24px–32px si toca el borde del sidebar */
   }
 
   .isotipo {
-    height: 10rem;
-  }
-
-  .LogoTitulo {
-    font-size: 2rem;
-    color: var(--mardel-identidad); 
-  }
-
-  .LogoSubTitulo {
-    font-size: 1rem;
-    color: var(--mardel-identidad); 
+    height: 7rem; /* 7rem sigue tapando bastante; ajustá a gusto */
   }
 }
