@@ -59,7 +59,7 @@ const router = createHashRouter([
     children: [
       { path: "/", element: <App /> },
       { path: "/denuncias", element: <Denuncias /> },
-      { path: "/form-denuncia", element: <DenunciaForm /> },
+      // { path: "/form-denuncia", element: <DenunciaForm /> },
       { path: "/terminos-y-condiciones", element: <Terminos /> },
       { path: "/recursos", element: <Recursos /> },
       { path: "/organizate", element: <Organizate /> },
