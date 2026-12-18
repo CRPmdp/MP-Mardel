@@ -26,7 +26,8 @@
 
 .LogoTitulo {
   font-size: 18px;
-  font-family: "Ronnia Heavy";
+  font-family: "Ronnia", sans-serif;
+  font-weight: 900;
   margin: 0;
   line-height: 1.1;
 }

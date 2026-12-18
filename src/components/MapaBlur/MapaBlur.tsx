@@ -1,4 +1,3 @@
-import { useState } from "react";
 import MapGL from "react-map-gl/maplibre";
 import maplibregl from "maplibre-gl";
 import "maplibre-gl/dist/maplibre-gl.css";
@@ -10,37 +9,32 @@ import { REGIONES_CONFIG } from "../../constants/regiones";
 
 const MapaBlur = () => {
   // 2. Seteamos 'mar-del-plata' como ciudad activa por defecto
-  const [ciudadActiva] = useState("mar-del-plata");
+  const ciudadActiva: keyof typeof REGIONES_CONFIG = "mar-del-plata";
 
   // 3. Obtenemos los datos geográficos de la ciudad seleccionada
   const configActual = REGIONES_CONFIG[ciudadActiva];
 
-  // Si configActual no carga
-  if (!configActual) {
-    return null; 
-  }
-
   return (
     <section id="MapaDev" className={styles.MapaDev}>
-      <Link to="/denuncia">
+      <Link to="/denuncias">
         <div className={styles.emergButton}>
           <h4 className={styles.emerg}>DENUNCIÁ</h4>
         </div>
       </Link>
-      
+
       {/* Esta es la capa CSS que le mete el blur por encima al mapa */}
       <section className={styles.mapBlur}></section>
 
-      <MapGL 
+      <MapGL
         key={ciudadActiva} // Recrea el mapa limpiamente si cambia la ciudad
-        id="mapa" 
-        mapLib={maplibregl} 
+        id="mapa"
+        mapLib={maplibregl}
         initialViewState={{
           longitude: configActual.longitude,
           latitude: configActual.latitude,
-          // Le bajamos 1 punto al zoom original de la ciudad para que se vea 
+          // Le bajamos 1 punto al zoom original de la ciudad para que se vea
           // un toque más alejado y abstracto, ideal para un fondo decorativo
-          zoom: configActual.zoom - 1, 
+          zoom: configActual.zoom - 1,
         }}
         minZoom={configActual.minZoom}
         maxBounds={configActual.maxBounds}

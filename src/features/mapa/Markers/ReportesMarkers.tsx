@@ -1,11 +1,11 @@
 import { Marker } from "react-map-gl/maplibre";
 import styles from "./ReportesMarkers.module.css";
-import type { CasoReportes, DataDeCasos } from "../../../models/casos";
+import type { Caso, CasoReportes, DataDeCasos } from "../../../models/casos";
 import Icons from "../../../components/Iconos/Icons";
 
 type Props = {
   dataDeReportes: DataDeCasos<CasoReportes>;
-  setSelectedCase: (caso: CasoReportes) => void;
+  setSelectedCase: (caso: Caso) => void;
   setMarker: (markerName: string) => void;
   selected: string | null;
 };
@@ -33,7 +33,11 @@ const ReportesMarkers = ({
           setSelectedCase(casoReportes);
         }}
       >
-        <Icons icon={"reportes_mapa"} className={reportesStyle} iconSize={"1rem"} />
+        <Icons
+          icon={"reportes_mapa"}
+          className={reportesStyle}
+          iconSize={"1rem"}
+        />
       </Marker>
     );
   };

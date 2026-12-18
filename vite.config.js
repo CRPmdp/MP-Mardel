@@ -10,13 +10,10 @@ export default defineConfig({
   define: {
     __APP_VERSION__: JSON.stringify(pkg.version),
   },
-  base: "./",
+  base: "/",
   test: {
     globals: true,
   },
-  build: {
-    sourcemap: true
-  }
 });
 
 

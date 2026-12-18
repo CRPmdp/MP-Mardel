@@ -2,12 +2,9 @@ import Icons from "../../components/Iconos/Icons";
 import Mapa from "../mapa/Mapa";
 import styles from "./Denuncias.module.css";
 
-const GOOGLE_FORM_CON_GMAIL_URL =
-  "https://forms.gle/iarnft6vMTuRmcLR8";
+const GOOGLE_FORM_CON_GMAIL_URL = "https://forms.gle/iarnft6vMTuRmcLR8";
 
-// Temporalmente apunta al mismo form hasta tener la versión sin campo de subida de archivos
-const GOOGLE_FORM_SIN_GMAIL_URL =
-  "https://forms.gle/hAwtQn4qiczWX8cm9";
+const GOOGLE_FORM_SIN_GMAIL_URL = "https://forms.gle/hAwtQn4qiczWX8cm9";
 
 const Denuncias = () => {
   return (

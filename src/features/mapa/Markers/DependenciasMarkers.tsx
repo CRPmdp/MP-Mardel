@@ -2,11 +2,11 @@ import { Marker } from "react-map-gl/maplibre";
 import { FaMapMarker } from "react-icons/fa";
 
 import styles from "./DependenciasMarkers.module.css";
-import type { CasoDependencia, DataDeCasos } from "../../../models/casos";
+import type { Caso, CasoDependencia, DataDeCasos } from "../../../models/casos";
 
 type Props = {
   dependencias: DataDeCasos<CasoDependencia>;
-  setSelectedCase: (dep: CasoDependencia) => void;
+  setSelectedCase: (caso: Caso) => void;
   setMarker: (markerName: string) => void;
   selected: string | null;
 };
@@ -19,7 +19,7 @@ const DependenciasMarkers = ({
 }: Props) => {
   const renderMarker = (dependencia: CasoDependencia) => {
     const { properties, geometry } = dependencia;
-    const { Contador, Nombre } = properties;
+    const { Contador } = properties;
     const { coordinates } = geometry;
     const [longitude = 0, latitude = 0] = coordinates;
     const dependenciasStyle = `${styles.dependencias} ${selected === Contador ? styles.selected : ""}`;
@@ -29,7 +29,7 @@ const DependenciasMarkers = ({
         longitude={longitude}
         latitude={latitude}
         onClick={() => {
-          setMarker(Contador);;
+          setMarker(Contador);
           setSelectedCase(dependencia);
         }}
       >

@@ -1,6 +1,7 @@
 module.exports = {
   root: true,
   env: { browser: true, es2020: true },
+  globals: { __APP_VERSION__: "readonly" },
   extends: [
     "eslint:recommended",
     "plugin:react/recommended",
@@ -22,39 +23,39 @@ module.exports = {
   plugins: ["react-refresh", "css-modules"],
   rules: {
     "@typescript-eslint/consistent-type-imports": "error",
-    'react-refresh/only-export-components': [
-      'warn',
+    "react-refresh/only-export-components": [
+      "warn",
       { allowConstantExport: true },
     ],
-    'linebreak-style': 0,
+    "linebreak-style": 0,
     "@typescript-eslint/no-unnecessary-condition": "error",
     "@typescript-eslint/no-unused-vars": [
       "error",
       {
-        "args": "all",
-        "argsIgnorePattern": "^_",
-        "caughtErrors": "all",
-        "caughtErrorsIgnorePattern": "^_",
-        "destructuredArrayIgnorePattern": "^_",
-        "varsIgnorePattern": "^_",
-        "ignoreRestSiblings": true
-      }
+        args: "all",
+        argsIgnorePattern: "^_",
+        caughtErrors: "all",
+        caughtErrorsIgnorePattern: "^_",
+        destructuredArrayIgnorePattern: "^_",
+        varsIgnorePattern: "^_",
+        ignoreRestSiblings: true,
+      },
     ],
     "react/jsx-no-useless-fragment": "error",
-    "react/button-has-type": "error"
+    "react/button-has-type": "error",
   },
   overrides: [
     {
-      "files": ["*.js", "*.jsx"],
-      "rules": {
-        "@typescript-eslint/no-unnecessary-condition": "off"
-      }
+      files: ["*.js", "*.jsx"],
+      rules: {
+        "@typescript-eslint/no-unnecessary-condition": "off",
+      },
     },
     {
-      "files": ["*.ts", "*.tsx"],
-      "rules": {
-        "react/prop-types": "off"
-      }
-    }
-  ]
+      files: ["*.ts", "*.tsx"],
+      rules: {
+        "react/prop-types": "off",
+      },
+    },
+  ],
 };

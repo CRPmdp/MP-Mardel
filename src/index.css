@@ -2,25 +2,41 @@
    FUENTES
    ============================================================ */
 @font-face {
-  font-family: "CYN Modulator";
-  src: url("./assets/fonts/CYN_ModulatorDemiBold.otf") format("opentype");
-  font-weight: 600;
+  font-family: "Ronnia Cond";
+  src: url("/fonts/RonniaCondBold.otf") format("opentype");
+  font-weight: 700;
   font-style: normal;
   font-display: swap;
 }
 
 @font-face {
-  font-family: "CYN Modulator";
-  src: url("./assets/fonts/CYN_ModulatorBook.otf") format("opentype");
-  font-weight: 400;
+  font-family: "Ronnia Cond";
+  src: url("/fonts/RonniaCondLight.otf") format("opentype");
+  font-weight: 300;
   font-style: normal;
   font-display: swap;
 }
 
 @font-face {
-  font-family: "Disket Mono";
-  src: url("./assets/fonts/Disket-Mono-Regular.ttf") format("truetype");
-  font-weight: 400;
+  font-family: "Ronnia Cond";
+  src: url("/fonts/RonniaCondHeavy.otf") format("opentype");
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Ronnia";
+  src: url("/fonts/RonniaLight.otf") format("opentype");
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Ronnia";
+  src: url("/fonts/RonniaHeavy.otf") format("opentype");
+  font-weight: 900;
   font-style: normal;
   font-display: swap;
 }
@@ -44,9 +60,9 @@
   --alerta-seleccion:  var(--mardel-identidad);
 
   /* ---------- 3. Fuentes y Colores de Texto ---------- */
-  --font-titulo:    "Disket Mono", sans-serif;
-  --font-subtitulo: "Disket Mono", sans-serif;
-  --font-cuerpo:    "Disket Mono", monospace;
+  --font-titulo:    "Ronnia Cond", sans-serif;
+  --font-subtitulo: "Ronnia Cond", sans-serif;
+  --font-cuerpo:    "Ronnia", sans-serif;
   --font-mono:      var(--font-cuerpo);
 
   --font-color-titulo:    #f8f8fa;

@@ -12,8 +12,14 @@ const LogoMapa = ({ nombreCiudad, ocultarEnMobile }: Props) => {
     <Link
       to="/nosotrxs"
       className={`${styles.LogoMapa} ${ocultarEnMobile ? styles.hiddenOnMobile : ""}`}
-    > 
-      <img className={styles.isotipo} src="favicon.png" alt="Isotipo" />
+    >
+      <div className={styles.textoContainer}>
+        <span className={styles.LogoTitulo}>MAPA DE LA POLICÍA</span>
+        {nombreCiudad && (
+          <span className={styles.LogoSubTitulo}>{nombreCiudad}</span>
+        )}
+      </div>
+      <img className={styles.isotipo} src="/favicon.png" alt="Isotipo" />
     </Link>
   );
 };

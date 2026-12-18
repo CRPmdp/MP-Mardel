@@ -1,10 +1,6 @@
-import type { FormEventHandler } from "react";
-import { useRef, useState } from "react";
+import type { FormEvent } from "react";
+import { useState } from "react";
 import { Link } from "react-router-dom";
-import { getStorage, ref, uploadBytes } from "firebase/storage";
-import type { FieldValue } from "firebase/firestore";
-import { collection, addDoc, serverTimestamp } from "firebase/firestore";
-import { db } from "../../../../services/firebase.js";
 import styles from "./DenunciaForm.module.css";
 
 type ReportFormData = {
@@ -49,9 +45,9 @@ const FIELD_LABELS: Partial<Record<keyof ReportFormData, string>> = {
   descripcion: "Descripción del hecho",
 };
 
-const MAX_TOTAL_BYTES = 1024 * 1024 * 1024; // 1 GB
-
-const getRequiredFields = (formData: ReportFormData): (keyof ReportFormData)[] => [
+const getRequiredFields = (
+  formData: ReportFormData,
+): (keyof ReportFormData)[] => [
   ...(formData.anonima ? [] : (["nombre", "telefono", "email"] as const)),
   "fecha",
   "hora",
@@ -71,14 +67,8 @@ const DenunciaForm = () => {
   const [formData, setFormData] = useState<ReportFormData>(
     uninitalizedReportFormData,
   );
-  const [isSending, setIsSending] = useState<boolean>(false);
-  const [archivos, setArchivos] = useState<FileList | null>(null);
   const [aceptoTerminos, setAceptoTerminos] = useState(false);
   const [error, setError] = useState("");
-  const [success, setSuccess] = useState(false);
-  const [wasAnonymous, setWasAnonymous] = useState(false);
-
-  const fileInputRef = useRef<HTMLInputElement>(null);
 
   const validateForm = () => {
     const emptyFields = getUnfilledRequiredFieldsKeys(formData);
@@ -112,17 +102,6 @@ const DenunciaForm = () => {
       return false;
     }
 
-    if (archivos && archivos.length > 0) {
-      const totalSize = Array.from(archivos).reduce(
-        (acc, file) => acc + file.size,
-        0,
-      );
-      if (totalSize > MAX_TOTAL_BYTES) {
-        setError("Los archivos adjuntos superan el límite máximo de 1 GB.");
-        return false;
-      }
-    }
-
     if (!aceptoTerminos) {
       setError("Debés aceptar los términos y condiciones para continuar.");
       return false;
@@ -131,87 +110,15 @@ const DenunciaForm = () => {
     return true;
   };
 
-  const handleSubmit: FormEventHandler = async (e) => {
+  const handleSubmit = (e: FormEvent<HTMLFormElement>) => {
     e.preventDefault();
     setError("");
+    if (!validateForm()) return;
 
-    if (!validateForm()) {
-      return;
-    }
-
-    setIsSending(true);
-
-    try {
-      const data: ReportFormData & {
-        fechaCreacion: FieldValue;
-        estado: "nuevo";
-        tieneArchivos: boolean;
-      } = {
-        ...formData,
-        // Si es anónima, limpiamos nombre y teléfono, pero conservamos el email opcional si lo dejó
-        ...(formData.anonima
-          ? {
-              nombre: "",
-              telefono: "",
-              email: formData.email.trim(),
-            }
-          : {
-              nombre: formData.nombre.trim(),
-              telefono: formData.telefono.trim(),
-              email: formData.email.trim(),
-            }),
-        fechaCreacion: serverTimestamp(),
-        estado: "nuevo",
-        tieneArchivos: (archivos?.length ?? 0) > 0,
-      };
-
-      // 1. Creamos la denuncia para obtener su ID
-      const denunciaRef = await addDoc(collection(db, "denuncias"), data);
-
-      // 2. Subir archivos en paralelo si los hay
-      if (archivos && archivos.length > 0) {
-        const storage = getStorage();
-        const uploads = Array.from(archivos).map((archivo) => {
-          const filePath = `${denunciaRef.id}/${Date.now()}_${archivo.name}`;
-          const storageRef = ref(storage, `archivos/${filePath}`);
-          return uploadBytes(storageRef, archivo);
-        });
-        await Promise.all(uploads);
-      }
-
-      setWasAnonymous(formData.anonima);
-      setSuccess(true);
-
-      // Resetear formulario e input file
-      setFormData(uninitalizedReportFormData);
-      setArchivos(null);
-      if (fileInputRef.current) {
-        fileInputRef.current.value = "";
-      }
-      setAceptoTerminos(false);
-    } catch (err) {
-      console.error("Error al enviar la denuncia:", err);
-      setError(
-        "Ocurrió un error al enviar la denuncia. Por favor intentá nuevamente.",
-      );
-    } finally {
-      setIsSending(false);
-    }
-  };
-
-  if (success) {
-    return (
-      <div className={styles["denuncia-success"]}>
-        <div className={styles["success-icon"]}>✓</div>
-        <h2>Gracias por tu denuncia</h2>
-        <p>
-          {wasAnonymous
-            ? "Hemos recibido tu denuncia de forma anónima. Gracias por tu valentía."
-            : "Hemos recibido tu mensaje y nos pondremos en contacto con vos si es necesario."}
-        </p>
-      </div>
+    setError(
+      "Este formulario todavía no recibe denuncias. Para enviar una, usá las opciones disponibles en Denuncias.",
     );
-  }
+  };
 
   return (
     <div className={styles["denuncia-form-container"]}>
@@ -219,6 +126,12 @@ const DenunciaForm = () => {
         <h2>Quiero Denunciar</h2>
         <h4>un hecho de violencia policial</h4>
       </div>
+
+      <p role="status" className={styles["form-unavailable"]}>
+        El envío de este formulario está temporalmente desactivado. Para enviar
+        una denuncia, usá las opciones disponibles en{" "}
+        <Link to="/denuncias">Denuncias</Link>.
+      </p>
 
       <form onSubmit={handleSubmit} noValidate>
         {/* ============================================================
@@ -490,14 +403,13 @@ const DenunciaForm = () => {
         </h3>
         <div className={styles["form-group"]}>
           <input
-            ref={fileInputRef}
             type="file"
-            onChange={(e) => setArchivos(e.target.files)}
             multiple
             accept="video/*,image/*,.pdf,.doc,.docx"
+            disabled
           />
           <small>
-            Podés subir fotos, videos o documentos (máx. 1GB en total)
+            La carga de archivos estará disponible cuando se habilite el envío.
           </small>
         </div>
 
@@ -567,18 +479,14 @@ const DenunciaForm = () => {
           </label>
         </div>
 
-        {error && <div className={styles["error-message"]}>{error}</div>}
+        {error && (
+          <p role="status" className={styles["form-unavailable"]}>
+            {error}
+          </p>
+        )}
         <div className={styles["form-actions"]}>
-          <button
-            type="submit"
-            disabled={isSending}
-            className={styles["submit-button"]}
-          >
-            {isSending
-              ? "Enviando..."
-              : formData.anonima
-                ? "Enviar denuncia anónima"
-                : "Enviar denuncia"}
+          <button type="submit" disabled className={styles["submit-button"]}>
+            Envío desactivado temporalmente
           </button>
         </div>
       </form>

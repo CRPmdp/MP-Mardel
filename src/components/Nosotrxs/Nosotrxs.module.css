@@ -21,7 +21,8 @@
   color: var(--main-font);
   background:
     linear-gradient(var(--magenta-grid) 1px, transparent 1px) 0 0 / 100% 36px,
-    linear-gradient(90deg, var(--magenta-grid) 1px, transparent 1px) 0 0 / 36px 100%,
+    linear-gradient(90deg, var(--magenta-grid) 1px, transparent 1px) 0 0 / 36px
+      100%,
     radial-gradient(80% 60% at 50% 0%, var(--magenta-soft), transparent 70%),
     var(--magenta-bg);
 }
@@ -72,9 +73,11 @@
   border: 1px solid var(--magenta-border);
   border-left: 3px solid var(--mardel-identidad);
   clip-path: polygon(
-    0 8px, 8px 0,
+    0 8px,
+    8px 0,
     100% 0,
-    100% calc(100% - 8px), calc(100% - 8px) 100%,
+    100% calc(100% - 8px),
+    calc(100% - 8px) 100%,
     0 100%
   );
 }
@@ -172,7 +175,11 @@
   padding: 12px !important;
   box-sizing: border-box !important;
 
-  background: color-mix(in srgb, var(--magenta-panel) 80%, transparent) !important;
+  background: color-mix(
+    in srgb,
+    var(--magenta-panel) 80%,
+    transparent
+  ) !important;
   border: 1px solid var(--magenta-border) !important;
   box-shadow: 0 0 14px var(--magenta-soft) !important;
 
@@ -203,7 +210,9 @@
 
   filter: brightness(0) invert(1) !important;
   opacity: 0.92 !important;
-  transition: filter 0.2s ease, opacity 0.2s ease !important;
+  transition:
+    filter 0.2s ease,
+    opacity 0.2s ease !important;
 }
 
 .logosCircularesWrapper a:hover img,
@@ -222,16 +231,6 @@
   width: 100%;
   max-width: 400px;
   text-align: center;
-}
-
-.develop {
-  margin: 0;
-  font-family: var(--font-cuerpo);
-  font-size: 0.7rem;
-  letter-spacing: 0.15em;
-  text-transform: uppercase;
-  color: var(--mardel-identidad);
-  opacity: 0.5;
 }
 
 .version {
